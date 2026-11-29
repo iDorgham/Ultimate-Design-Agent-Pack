@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "mobbin": {
+      "command": "REPLACE_ME",
+      "args": [],
+      "env": {}
+    },
+    "higgsfield": {
+      "command": "REPLACE_ME",
+      "args": [],
+      "env": {}
+    },
+    "inspo": {
+      "command": "REPLACE_ME",
+      "args": [],
+      "env": {}
+    },
+    "awards": {
+      "command": "REPLACE_ME",
+      "args": [],
+      "env": {}
+    }
+  }
+}

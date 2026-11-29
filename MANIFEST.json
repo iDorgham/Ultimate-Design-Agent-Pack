@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "repo": "Ultimate-Design-Agent-Pack",
+  "directories": {
+    "commands": {
+      "target": ".commands",
+      "files": ["brand-master.md", "logo-pro.md", "palette-pro.md", "visual-system.md", "ui-selector.md", "audit.md"]
+    },
+    "workflows": {
+      "target": ".workflows",
+      "files": ["logo-design-leon-lin.md", "ui-ux-professional.md", "complete-branding-project.md", "social-media-automation.md", "website-redesign.md"]
+    },
+    "knowledge-base": {
+      "target": ".skills/knowledge-base",
+      "files": ["video-references.md", "master-skill-index.md", "ui-library-decision-tree.md", "anti-slop-ban-list.md"]
+    },
+    "tutorials": {
+      "target": ".skills/tutorials",
+      "files": ["how-to-use-cook.md", "how-to-use-impeccable.md", "how-to-use-taste-skill.md"]
+    }
+  },
+  "external_skills": [
+    {"id":"@cook","install":"npx skills@latest add TODO/VERIFY-cook","status":"UNVERIFIED"},
+    {"id":"@taste-skill","install":"npx skills@latest add TODO/VERIFY-taste-skill","status":"UNVERIFIED"},
+    {"id":"@impeccable","install":"npx skills@latest add TODO/VERIFY-impeccable","status":"UNVERIFIED"},
+    {"id":"@pick-ui-library","install":"npx skills@latest add TODO/VERIFY-pick-ui-library","status":"UNVERIFIED"},
+    {"id":"@fontpool","install":"npx skills@latest add TODO/VERIFY-fontpool","status":"UNVERIFIED"},
+    {"id":"@algorithmic-art","install":"npx skills@latest add TODO/VERIFY-algorithmic-art","status":"UNVERIFIED"},
+    {"id":"@designer-skills","install":"npx skills@latest add TODO/VERIFY-designer-skills","status":"UNVERIFIED"},
+    {"id":"@webapp-testing","install":"npx skills@latest add TODO/VERIFY-webapp-testing","status":"UNVERIFIED"},
+    {"id":"@scrollcraft","install":"npx skills@latest add TODO/VERIFY-scrollcraft","status":"UNVERIFIED"}
+  ]
+}

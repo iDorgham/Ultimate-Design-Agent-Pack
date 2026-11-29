@@ -1,0 +1,51 @@
+---
+title: Canonical Command Template
+summary: Required structure for portable agent-facing design commands.
+applies-to:
+  - Hermes Agent
+  - Claude Code
+  - Cursor
+description: One-line summary shown in the command menu
+argument-hint: [brand name] [industry] [optional constraints]
+allowed-tools: Read, Write, Edit, Bash, WebSearch
+---
+
+# /command-name
+
+## Role
+
+State the role the agent must adopt and its scope of responsibility.
+
+## Inputs
+
+List required inputs, optional inputs and safe assumptions. Ask the user for missing decisions that materially change the outcome.
+
+## Process
+
+1. Inspect the existing project and constraints before proposing changes.
+2. Gather relevant evidence and references; distinguish observed facts from assumptions.
+3. Produce a concrete plan and obtain user direction when choices are consequential.
+4. Execute in small, reviewable stages and test the result.
+5. Report artifacts, checks performed, open issues and next steps.
+
+## Output format
+
+Specify the artifacts, naming, file formats and explanation expected from this command.
+
+## Quality bar
+
+- Match the supplied brand and project constraints.
+- Use accessible, responsive and maintainable patterns.
+- State evidence for critique and recommendations.
+- Do not claim tests or tool use that did not occur.
+
+## Fallback (skill not installed)
+
+Perform the task manually using the project files, accessible product documentation and explicit checklists. Do not invent the missing skill's capabilities or install identifier.
+
+## Definition of Done
+
+- [ ] Required inputs and constraints are captured.
+- [ ] Output matches the requested format and is complete.
+- [ ] Accessibility, responsiveness and implementation risks are documented.
+- [ ] Validation results and unresolved assumptions are reported.

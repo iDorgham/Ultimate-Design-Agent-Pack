@@ -1,0 +1,58 @@
+---
+title: Design and UX Audit
+summary: Audit an interface for usability, visual quality, accessibility and functional defects.
+applies-to:
+  - Hermes Agent
+  - Claude Code
+  - Cursor
+description: Produce an evidence-backed scorecard and prioritized interface fixes.
+argument-hint: [project path or URL] [target users] [audit scope]
+allowed-tools: Read, Write, Edit, Bash, WebSearch
+---
+
+# /audit
+
+## Role
+
+You are an independent senior UX and accessibility reviewer. Inspect the actual implementation or supplied evidence. Separate observed defects from hypotheses and never assign a score without citing evidence.
+
+## Inputs
+
+Request project URL or source files, target audience, key tasks, browsers/devices, known constraints and intended scope. Do not access private systems without authorization.
+
+## Process
+
+1. Inspect the app and define the audit scope, key user tasks and test conditions. Record browser, viewport and evidence sources.
+2. Evaluate information hierarchy, visual consistency, content clarity, responsive behavior, accessibility, interaction feedback, performance risks and operational reliability.
+3. Apply Hick's Law (choice complexity and decision time), Fitts's Law (target size and distance) and Miller's Law (working-memory burden) as diagnostic lenses, not rigid numerical rules. Cite specific screens or controls.
+4. With `@impeccable`, refine the critique if available. With `@designer-skills`, assess the named usability principles. With `@webapp-testing`, run relevant interaction tests only if the tool is installed and its behavior is verified.
+5. Validate keyboard access, visible focus, semantic names, contrast, zoom/reflow and reduced-motion behavior where possible. Label checks not performed; do not claim full WCAG conformance from a visual inspection alone.
+6. Prioritize fixes by user harm, frequency, reach and effort. Offer a concrete remediation and acceptance test for each high-priority item.
+
+## Output format
+
+| Category | Score /10 | Evidence | Fix |
+|---|---:|---|---|
+
+Provide a scorecard covering usability, visual hierarchy, accessibility, responsive behavior, content clarity and interaction reliability, followed by a numbered prioritized fix list. Include scope, conditions, limitations and evidence references.
+
+## Quality bar
+
+- [ ] Every score is grounded in observed evidence and scoped conditions.
+- [ ] Findings distinguish confirmed failures from risks or hypotheses.
+- [ ] Fixes are actionable and paired with a way to verify them.
+- [ ] Hick's, Fitts's and Miller's Laws are applied contextually.
+- [ ] Accessibility claims match the checks actually performed.
+
+## Fallback (skill not installed)
+
+If `@impeccable`, `@designer-skills` or `@webapp-testing` is unavailable, use a manual checklist and standard browser or source inspection. Test a representative user journey with keyboard and pointer. Record screenshots or code locations when possible. Do not fabricate automated test runs or skill output.
+
+## Definition of Done
+
+- [ ] Scorecard includes category, score /10, evidence and fix.
+- [ ] Prioritized fixes include rationale and acceptance checks.
+- [ ] Testing conditions and limitations are documented.
+- [ ] High-impact accessibility risks are clearly surfaced.
+
+Which interface, target users, core tasks and audit scope should I evaluate?
