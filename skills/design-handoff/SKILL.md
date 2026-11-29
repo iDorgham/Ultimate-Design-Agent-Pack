@@ -4,6 +4,7 @@ description: Prepare a design or frontend implementation for review, production,
 ---
 
 # Design Handoff
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Make the next person's job clear. Inspect the actual deliverables and project structure. Ask who will receive the work, what tools/formats they use, and what decision or release follows. Never claim a file exists until verified.
 

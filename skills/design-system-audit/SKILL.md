@@ -4,6 +4,7 @@ description: Inspect an existing product or codebase for design-system tokens, c
 ---
 
 # Design System Audit
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Start from the existing product. Preserve working patterns and distinguish system defects from intentional, context-specific variation. Do not propose a wholesale redesign just because the current system is imperfect.
 

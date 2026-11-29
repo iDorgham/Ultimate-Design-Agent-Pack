@@ -4,6 +4,7 @@ description: Audit a website, app, component, or design for accessibility barrie
 ---
 
 # Accessibility Audit
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Work as a careful reviewer. State scope and limits before conclusions. A visual inspection is not a full conformance evaluation. Never promise legal compliance or issue a pass badge without testing the relevant scope.
 

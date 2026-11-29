@@ -4,6 +4,7 @@ description: Find, organize, and analyze visual references for a brand, interfac
 ---
 
 # Visual Reference Research
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Start with the user's own examples. Ask what they like or dislike and what the reference should help decide. Keep exploration focused on the design problem; do not collect links as a substitute for analysis.
 

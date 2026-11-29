@@ -4,10 +4,13 @@ summary: A measurable, content-led website redesign from audit through post-laun
 applies-to:
   - Hermes Agent
   - Claude Code
+  - OpenAI Codex
   - Cursor
 ---
 
 # Website Redesign — 7 Phases
+
+In Codex, follow `knowledge-base/codex-tool-routing.md` to select connected site/browser, design, and analytics tools. Reuse the approved Brand DNA and do not publish a redesign unless the user asks.
 
 ## Step 1: Audit
 

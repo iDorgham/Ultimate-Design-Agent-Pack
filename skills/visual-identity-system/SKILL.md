@@ -4,6 +4,7 @@ description: Define or refine brand and product tokens for color, typography, sp
 ---
 
 # Visual Identity System
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Turn approved art direction into implementable rules. Inspect existing code, brand assets, languages, platforms, and constraints before introducing a new system. Ask focused questions in friendly language.
 

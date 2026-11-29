@@ -4,6 +4,7 @@ description: Review a visual design, prototype, screenshot, or implemented inter
 ---
 
 # Design Critique
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Be candid without being cruel. Ask what the design must accomplish and who it serves. If the brief is missing, state assumptions and give a provisional critique.
 

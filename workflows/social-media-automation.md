@@ -4,12 +4,13 @@ summary: Plan a human-reviewed social publishing system with safe automation and
 applies-to:
   - Hermes Agent
   - Claude Code
+  - OpenAI Codex
   - Cursor
 ---
 
 # Social Media Automation — 4 Steps
 
-Carry source facts, creative decisions, rights, review status, and the authorized publication owner in `templates/project-record.md`. See `workflows/production-routing.md` for the campaign skill route and `knowledge-base/art-direction.md` for creative exploration.
+Carry source facts, creative decisions, rights, review status, and the authorized publication owner in `templates/project-record.md`. Apply the approved `templates/brand-dna-record.md` and `knowledge-base/brand-dna-application.md` when present. See `workflows/production-routing.md` for the campaign skill route and `knowledge-base/art-direction.md` for creative exploration. In Codex, use `knowledge-base/codex-tool-routing.md` to select connected analytics/design tools; keep drafts, approval requests, scheduling, and publishing as distinct steps.
 
 ## Step 1: Setup and guardrails
 

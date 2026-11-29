@@ -4,12 +4,13 @@ summary: A stage-gated product interface process from discovery to tested handof
 applies-to:
   - Hermes Agent
   - Claude Code
+  - OpenAI Codex
   - Cursor
 ---
 
 # UI/UX Professional — 9 Steps
 
-Scale the phases to the task. Carry the primary journey, assumptions, selected direction, actual test evidence, and open issues in `templates/project-record.md`; consult `workflows/production-routing.md` for skill routing and `knowledge-base/art-direction.md` for visual exploration.
+Scale the phases to the task. Carry the primary journey, assumptions, selected direction, actual test evidence, and open issues in `templates/project-record.md`; consult `workflows/production-routing.md` for skill routing and `knowledge-base/art-direction.md` for visual exploration. In Codex, use `knowledge-base/codex-tool-routing.md` to pass the same brief and approved Brand DNA through design, browser preview, critique, and handoff.
 
 ## Step 1: Discovery
 

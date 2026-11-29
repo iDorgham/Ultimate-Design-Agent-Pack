@@ -11,7 +11,7 @@ applies-to:
 
 # Brand DNA Pipeline — 7 Stages
 
-Use `templates/brand-dna-record.md` for the review document, `templates/brand-dna.json` for the machine-readable record, and `templates/brand-dna.schema.json` for its contract. The approved pair is the source of truth. This workflow automates repeatable inspection, extraction, and packaging when suitable file, browser, design, or analytics tools are available; it does not assume every link can be fetched or every file can be parsed. Reserve interpretation, approval, and public publishing for accountable humans.
+Use `templates/brand-dna-record.md` for the review document, `templates/brand-dna.json` for the machine-readable record, and `templates/brand-dna.schema.json` for its contract. The approved pair is the source of truth. In Codex, follow `knowledge-base/codex-tool-routing.md` to find supplied assets, inspect authorized links/data, and carry evidence into suitable creation/validation tools. This workflow automates repeatable inspection, extraction, and packaging when suitable file, browser, design, or analytics tools are available; it does not assume every link can be fetched or every file can be parsed. Reserve interpretation, approval, and public publishing for accountable humans.
 
 ## 1. Register evidence
 

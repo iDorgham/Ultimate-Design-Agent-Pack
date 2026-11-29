@@ -52,13 +52,17 @@ class InstallerTests(unittest.TestCase):
             skills = target / '.agents' / 'skills'
             manifest = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
             for name in manifest['directories']['skills']['files']:
-                self.assertTrue((skills / name).is_file(), name)
+                installed = skills / Path(name).parent.name
+                self.assertTrue((installed / 'SKILL.md').is_file(), name)
+                self.assertTrue((installed / 'references' / 'knowledge-base-codex-tool-routing.md').is_file(), name)
             studio = skills / 'design-studio'
             text = (studio / 'SKILL.md').read_text(encoding='utf-8')
             self.assertIn('references/knowledge-base-art-direction.md', text)
             self.assertTrue((studio / 'references' / 'knowledge-base-art-direction.md').is_file())
             route = studio / 'references' / 'workflows-production-routing.md'
             self.assertTrue(route.is_file())
+            for workflow in ('brand-dna-pipeline', 'complete-branding-project', 'logo-design-leon-lin', 'ui-ux-professional', 'website-redesign', 'social-media-automation'):
+                self.assertTrue((studio / 'references' / f'workflows-{workflow}.md').is_file(), workflow)
             route_text = route.read_text(encoding='utf-8')
             self.assertIn('references/templates-project-record.md', route_text)
             self.assertTrue((studio / 'references' / 'templates-project-record.md').is_file())
@@ -71,6 +75,8 @@ class InstallerTests(unittest.TestCase):
                 content = (installed / 'SKILL.md').read_text(encoding='utf-8')
                 self.assertIn('references/knowledge-base-command-routing.md', content, name)
                 self.assertTrue((installed / 'references' / 'knowledge-base-command-routing.md').is_file(), name)
+                self.assertIn('references/knowledge-base-codex-tool-routing.md', content, name)
+                self.assertTrue((installed / 'references' / 'knowledge-base-codex-tool-routing.md').is_file(), name)
             logo = skills / 'logo-pro'
             self.assertTrue((logo / 'references' / 'commands-logo-pro-concepts.md').is_file())
             self.assertTrue((logo / 'references' / 'commands-logo-pro-stress-test.md').is_file())

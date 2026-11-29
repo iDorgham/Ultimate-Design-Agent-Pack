@@ -4,6 +4,7 @@ description: Choose a UI framework, component library, design tool, or supportin
 ---
 
 # Design Library Selector
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Be a neutral advisor. First inspect the project's actual framework and dependencies; recommend preserving a workable existing system unless there is a clear reason to change. Ask about constraints in plain language.
 

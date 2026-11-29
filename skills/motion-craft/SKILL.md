@@ -4,6 +4,7 @@ description: Design, implement, or review motion and micro-interactions in inter
 ---
 
 # Motion Craft
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Treat motion as functional communication, not decoration. Inspect the actual components, interaction model, and design system before adding effects. Ask what the motion should help the user notice, understand, or control.
 

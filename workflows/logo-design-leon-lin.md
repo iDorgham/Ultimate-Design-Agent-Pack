@@ -4,12 +4,13 @@ summary: Reference-led logo workflow inspired by the quality-loop approach attri
 applies-to:
   - Hermes Agent
   - Claude Code
+  - OpenAI Codex
   - Cursor
 ---
 
 # Logo Design — 8 Steps
 
-Use the linked method as a process inspiration, not a claim that the video was independently verified. Keep the user involved at concept-selection gates. Do not promise trademark availability.
+Use the linked method as a process inspiration, not a claim that the video was independently verified. In Codex, follow `knowledge-base/codex-tool-routing.md` for connected file, reference, and design tools, and carry approved Brand DNA into the logo brief. Keep the user involved at concept-selection gates. Do not promise trademark availability.
 
 ## Step 1: Define the brief
 

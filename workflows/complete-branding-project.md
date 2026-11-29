@@ -4,12 +4,13 @@ summary: A full brand program from positioning through launch measurement and re
 applies-to:
   - Hermes Agent
   - Claude Code
+  - OpenAI Codex
   - Cursor
 ---
 
 # Complete Branding Project — 10 Phases
 
-For a small identity task, use only the relevant phases. For a full project, carry the brief, references, selected direction, review evidence, and delivery status in `templates/project-record.md`; see `workflows/production-routing.md` for skill routing and `knowledge-base/art-direction.md` for concept development.
+For a small identity task, use only the relevant phases. For a full project, carry the brief, references, selected direction, review evidence, and delivery status in `templates/project-record.md`; see `workflows/production-routing.md` for skill routing and `knowledge-base/art-direction.md` for concept development. When existing materials are the input, begin with `workflows/brand-dna-pipeline.md`; use `knowledge-base/codex-tool-routing.md` to pick connected Codex tools and preserve evidence through asset creation and review.
 
 ## Step 1: Positioning
 

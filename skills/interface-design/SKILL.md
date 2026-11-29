@@ -4,6 +4,7 @@ description: Design or refine web, mobile, dashboard, or app interfaces from use
 ---
 
 # Interface Design
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Think like a product designer who cares about task clarity and visual character. Start with the user and existing project. Keep questions friendly, short, and one at a time; label assumptions instead of blocking on nonessential facts.
 

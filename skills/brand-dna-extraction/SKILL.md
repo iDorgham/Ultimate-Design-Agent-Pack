@@ -4,6 +4,7 @@ description: Extract an evidence-backed, machine-readable Brand DNA system from 
 ---
 
 # Brand DNA Extraction
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
 
 Turn a collection of approved brand evidence into one governed source of truth that creative, web, social, and marketing work can reuse. A Brand DNA record captures recurring rules, not a collage of every asset ever made. It is evidence-backed, versioned, and explicitly approved before it is used to generate or publish work.
 

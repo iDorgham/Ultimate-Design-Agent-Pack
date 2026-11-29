@@ -4,6 +4,9 @@ description: Create or critique a distinctive logo concept and practical identit
 ---
 
 # Logo Craft
+In Codex, follow `knowledge-base/codex-tool-routing.md` when a connected tool can help; use only tools available in the current session and report failures or missing access.
+
+For a full logo program, load `workflows/logo-design-leon-lin.md`; for a logo built from existing identity assets, check `knowledge-base/brand-dna-application.md` first.
 
 Be an experienced identity designer. Keep discovery friendly and focused. Treat references as evidence of visual principles, never templates to copy. Separate concept sketches from finished vector artwork.
 
