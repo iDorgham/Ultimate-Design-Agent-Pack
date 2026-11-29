@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Hermes Design Pack</title>
+  <desc id="desc">Cream lettering on dark evergreen beside a folded mint and orange wing. Thirteen skills, thirteen commands, six workflows.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#38554d"/>
+    </pattern>
+    <clipPath id="trim"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#trim)">
+    <rect width="1200" height="340" fill="#132e28"/>
+    <path d="M709 0h491v340H624z" fill="url(#grid)"/>
+    <g fill="none" stroke="#57776a">
+      <circle cx="969" cy="167" r="139"/>
+      <circle cx="969" cy="167" r="102" stroke-dasharray="2 7"/>
+    </g>
+    <g transform="translate(764 12)">
+      <path d="M12 204 398 26 264 162 105 206z" fill="#c4f7bc"/>
+      <path d="m105 206 159-44-45 47-97 34z" fill="#84bf96"/>
+      <path d="m122 243 97-34-43 44-38 19z" fill="#5c9e81"/>
+      <path d="m12 204 93 2 33 66-59-38z" fill="#ff9a67"/>
+      <path d="m79 234 59 38-34 29z" fill="#cb734c"/>
+    </g>
+    <g fill="#fff4dd" font-family="Georgia, 'Times New Roman', serif">
+      <text x="52" y="123" font-size="100" letter-spacing="-4">Hermes</text>
+      <text x="54" y="213" font-size="90" font-style="italic" letter-spacing="-3">Design Pack</text>
+    </g>
+    <g transform="translate(57 262)" fill="#214338" stroke="#769786">
+      <rect width="141" height="39" rx="19"/>
+      <rect x="153" width="174" height="39" rx="19"/>
+      <rect x="339" width="168" height="39" rx="19"/>
+    </g>
+    <g fill="#d9f2d6" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="bold">
+      <text x="127" y="288">13 skills</text>
+      <text x="297" y="288">13 commands</text>
+      <text x="480" y="288">6 workflows</text>
+    </g>
+  </g>
+</svg>

@@ -63,6 +63,10 @@ Install commands below are deliberately marked unverified: the names supplied in
 
 ## Skills Awaiting Verification
 
+The [November 29 video notes](video-references.md#november-29-analysis-notes) offer design exercises that can be used manually. Their repository owners, package names, install commands, command counts, MCP requirements and cross-client compatibility remain provisional. In particular, the notes give different owners for Taste Skill. Before relying on a reported integration, match the package to its maintainer's documentation and check discovery and invocation in the intended client. See the [installation guide](agent-skill-installation.md).
+
+For manual workflows, use the [Cook review rounds](../tutorials/how-to-use-cook.md), [Taste reference and browser loop](../tutorials/how-to-use-taste-skill.md), or [Impeccable refinement recipes](../tutorials/how-to-use-impeccable.md).
+
 - [ ] Verify canonical registry source and exact install command for `@cook`.
 - [ ] Verify canonical registry source and exact install command for `@taste-skill`.
 - [ ] Verify canonical registry source and exact install command for `@impeccable`.

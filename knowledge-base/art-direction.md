@@ -31,6 +31,23 @@ Use these dimensions as choices rather than mandatory ingredients. Ask for a dec
 
 Critique concrete artifacts against the brief. Name the location, observable effect and proposed change, then retest after revision. Separate taste preferences from barriers or production failures; a score alone does not establish quality.
 
+The following exercises adapt the [November 29 secondary analyses](video-references.md#november-29-analysis-notes). Choose the exercise that addresses the open design decision.
+
+### Compare directions
+
+- For a type decision, set the same headline, price and body copy in each candidate pairing side by side. Hold the layout constant so differences in fit and emphasis are visible. Once a direction is selected, temporary preview controls can help tune type size or image crop against the real composition. Save the chosen values in the design system. [Type pairing board](../research/videos/DdePLUrzTA4.md) · [Live adjustments](../research/videos/7FU98O0JLHs.md)
+- Before adding motion, capture the static layout. Give a fresh reviewer the brief, target reference and screenshot, and ask them to mark where the implementation diverges. Recheck those locations after revision. [Cook analysis](../research/videos/-bv2xKQzZio.md)
+- Shrink the layout to a thumbnail and ask what draws the eye first, what the eye follows, and where it stops. If decoration draws attention away from the intended action, adjust its scale or the space around the action. Repeat for each supported reading direction. [Composition analysis](../research/videos/GEOmxbCs-c8.md)
+
+### Test a mark's meaning
+
+Show the mark briefly at its intended size, hide it, then ask a viewer to pick it out of a lineup of sector peers. Ask what the shape suggests before explaining the concept. Record mistaken identifications separately from unexpected associations. A mark can be easy to recognize and still communicate the wrong idea. [Recognition exercise](../research/videos/Ad0hBv_VMO0.md) · [Competitor comparison and ambiguous symbols](../research/videos/FtC38UkSVkA.md)
+
+### Check color and motion in context
+
+- When a token pairing fails contrast in use, record its foreground, background and role alongside the tested replacement in the shared palette. Check the replacement on each surface where the token is used. [Palette refinement analysis](../research/videos/Bu4hShtK7o8.md)
+- For generated artwork, save the seed with the generator settings so another designer can recreate the approved variation. Confine animated detail to sections where it helps explain the subject. Compare prices or read dense copy with the effect running, then test the static version on mobile and with reduced motion enabled. [Generative art and motion analysis](../research/videos/85Avki4ihNE.md)
+
 ## Example: neighborhood bakery ordering page
 
 Brief: help nearby customers order fresh bread for pickup; the bakery has documentary photography and a small mobile audience. These are illustrative directions, not researched user findings.

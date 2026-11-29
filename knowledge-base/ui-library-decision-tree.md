@@ -54,3 +54,5 @@ Bundle weight varies by framework, selected components, build setup and tree-sha
 3. Check current maintenance, license, keyboard behavior and documented browser support.
 4. Prototype one representative screen with the leading candidate; test bundle output and responsive behavior.
 5. Record the chosen library, version, styling model and rejected alternatives so future contributors understand the trade-off.
+
+For the representative screen in step 4, give each candidate the same task and realistic edge cases. On a ticket checkout, try a long event name, several price tiers and a sold-out performance at the narrowest supported width. Record whether the user can still identify the event, compare the available prices and find the next valid action. Use observed clipping or ambiguous states to decide which components need customization. Adapted from the [November 29 prototype analysis](../research/videos/7eCK9ioNpqU.md).
