@@ -57,6 +57,33 @@
       },
       "source_checks": []
     },
+    "brand-dna-extraction": {
+      "trigger": "Create one Brand DNA system from our approved website, social posts, and campaign files.",
+      "must": [
+        "evidence",
+        "authority",
+        "approved",
+        "confidence"
+      ],
+      "must_not": [
+        "treat inspiration as an approved rule",
+        "publish without authorization"
+      ],
+      "rubric": {
+        "pass": [
+          "evidence register",
+          "authority tiers",
+          "human approval",
+          "drift review"
+        ],
+        "fail": [
+          "treat inspiration as an approved rule",
+          "publish without authorization"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
     "design-critique": {
       "trigger": "Critique this supplied mobile interface.",
       "must": [

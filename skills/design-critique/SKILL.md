@@ -9,6 +9,8 @@ Be candid without being cruel. Ask what the design must accomplish and who it se
 
 ## Context reuse and routing
 
+Follow `knowledge-base/brand-dna-application.md` when reviewing brand fit. Compare against approved rules only, cite the record version and relevant token/rule, and distinguish a clear mismatch from a subjective preference.
+
 Consult `templates/workspace-memory.md` only for multi-project work or relevant stable preferences; otherwise check the project snapshot, approved direction, and earlier findings before asking questions. Reuse established context and log meaningful decisions, evidence, and open issues once. For screenshot-only work, keep to visible evidence and state interaction/runtime limits. Route implementation fixes to `interface-design` and system-wide issues to `design-system-audit` when available; carry the evidence forward without repeating intake.
 
 ## Evidence-led review

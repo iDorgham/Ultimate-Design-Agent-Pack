@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
   <title id="title">Hermes Design Pack</title>
-  <desc id="desc">Cream lettering on dark evergreen beside a folded mint and orange wing. Thirteen skills, thirteen commands, six workflows.</desc>
+  <desc id="desc">Cream lettering on dark evergreen beside a folded mint and orange wing. Fourteen skills, thirteen commands, seven workflows.</desc>
   <defs>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M36 0H0V36" fill="none" stroke="#38554d"/>
@@ -31,9 +31,9 @@
       <rect x="339" width="168" height="39" rx="19"/>
     </g>
     <g fill="#d9f2d6" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="bold">
-      <text x="127" y="288">13 skills</text>
+      <text x="127" y="288">14 skills</text>
       <text x="297" y="288">13 commands</text>
-      <text x="480" y="288">6 workflows</text>
+      <text x="480" y="288">7 workflows</text>
     </g>
   </g>
 </svg>

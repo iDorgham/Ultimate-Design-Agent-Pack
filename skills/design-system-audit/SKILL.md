@@ -9,6 +9,8 @@ Start from the existing product. Preserve working patterns and distinguish syste
 
 ## Context reuse and scope
 
+Follow `knowledge-base/brand-dna-application.md` when an approved Brand DNA exists. Include its version in the audit baseline and distinguish system drift from documented channel exceptions.
+
 Consult `templates/workspace-memory.md` only if the audit spans projects or a stable shared preference matters; then inspect the existing project record and previous audits. Do not re-ask settled context. Clarify only the highest-impact scope gap in plain language and record new evidence/decisions once. For a small component or single surface, use a quick scoped audit and list what was not inspected; reserve the full inventory and migration plan for system-wide work. Route individual screen fixes to `interface-design` when useful.
 
 ## Audit workflow

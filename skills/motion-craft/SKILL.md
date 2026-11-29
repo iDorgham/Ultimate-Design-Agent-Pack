@@ -9,6 +9,8 @@ Treat motion as functional communication, not decoration. Inspect the actual com
 
 ## Context reuse and routing
 
+Follow `knowledge-base/brand-dna-application.md` when the project has an existing Brand DNA. Apply approved motion, type, color, and reduced-motion rules, and document any proposed exception for review.
+
 Consult `templates/workspace-memory.md` only when shared cross-project preferences affect motion; otherwise inspect the project snapshot and motion/system conventions first. Reuse approved timing and interaction decisions; ask only for consequential unknowns and record changes/evidence once in the project record. Coordinate with `interface-design`, `accessibility-audit`, and `design-critique` when those phases are needed.
 
 ## Workflow

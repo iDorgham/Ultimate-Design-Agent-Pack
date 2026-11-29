@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brand DNA",
+  "description": "Evidence-linked, approval-governed brand rules for creative and marketing work.",
+  "type": "object",
+  "required": ["schemaVersion", "brand", "sources", "principles", "tokens", "voice", "channels", "guardrails", "confidence", "approvals", "changeLog"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "brand": {
+      "type": "object",
+      "required": ["name", "recordVersion", "status"],
+      "properties": {
+        "name": { "type": ["string", "null"] },
+        "recordVersion": { "type": "string" },
+        "status": { "enum": ["draft", "approved", "superseded"] },
+        "owner": { "type": ["string", "null"] },
+        "technicalOwner": { "type": ["string", "null"] },
+        "lastApproved": { "type": ["string", "null"], "format": "date" },
+        "nextReview": { "type": ["string", "null"], "format": "date" }
+      },
+      "additionalProperties": false
+    },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "principles": { "type": "array", "items": { "$ref": "#/$defs/rule" } },
+    "tokens": { "type": "object", "additionalProperties": { "$ref": "#/$defs/token" } },
+    "voice": { "type": "array", "items": { "$ref": "#/$defs/rule" } },
+    "channels": { "type": "object", "additionalProperties": { "$ref": "#/$defs/channel" } },
+    "guardrails": { "type": "array", "items": { "$ref": "#/$defs/rule" } },
+    "confidence": { "type": "object", "required": ["level"], "properties": { "level": { "enum": ["low", "medium", "high"] }, "notes": { "type": "string" } }, "additionalProperties": false },
+    "approvals": { "type": "array", "items": { "type": "object", "required": ["status"], "properties": { "status": { "enum": ["pending", "approved", "rejected"] }, "approver": { "type": ["string", "null"] }, "date": { "type": ["string", "null"], "format": "date" }, "scope": { "type": "string" }, "notes": { "type": "string" } }, "additionalProperties": false } },
+    "changeLog": { "type": "array", "items": { "type": "object", "required": ["version", "date", "change"], "properties": { "version": { "type": "string" }, "date": { "type": "string", "format": "date" }, "change": { "type": "string" }, "evidenceIds": { "$ref": "#/$defs/stringArray" }, "approver": { "type": ["string", "null"] } }, "additionalProperties": false } }
+  },
+  "$defs": {
+    "stringArray": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "source": {
+      "type": "object",
+      "required": ["id", "kind", "location", "authority", "inspection", "rights", "observations"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "enum": ["guideline", "logo", "design-file", "website", "social", "campaign", "marketing-data", "brief", "research", "inspiration", "other"] },
+        "location": { "type": "string" },
+        "owner": { "type": ["string", "null"] },
+        "authority": { "enum": ["tier-1", "tier-2", "tier-3", "tier-4"] },
+        "capturedAt": { "type": ["string", "null"], "format": "date-time" },
+        "inspection": { "enum": ["inspected", "partial", "not-accessible", "not-inspected"] },
+        "rights": { "type": "string" },
+        "privacy": { "enum": ["public", "internal", "confidential", "restricted"] },
+        "marketingContext": {
+          "type": "object",
+          "properties": {
+            "platform": { "type": "string" },
+            "metricDefinitions": { "type": "array", "items": { "type": "string" } },
+            "dateRange": { "type": "string" },
+            "audienceOrSegment": { "type": "string" },
+            "spendOrCampaignContext": { "type": "string" },
+            "attributionLimits": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "observations": { "type": "array", "items": { "type": "object", "required": ["text", "kind"], "properties": { "text": { "type": "string" }, "kind": { "enum": ["fact", "inference", "metric", "unknown"] }, "confidence": { "enum": ["low", "medium", "high"] }, "context": { "type": "string" } }, "additionalProperties": false } }
+      },
+      "additionalProperties": false
+    },
+    "rule": {
+      "type": "object",
+      "required": ["id", "text", "status", "evidenceIds", "confidence"],
+      "properties": {
+        "id": { "type": "string" }, "text": { "type": "string" },
+        "status": { "enum": ["observed", "inferred", "candidate", "approved", "rejected"] },
+        "evidenceIds": { "$ref": "#/$defs/stringArray" }, "confidence": { "enum": ["low", "medium", "high"] },
+        "exceptions": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "token": {
+      "type": "object",
+      "required": ["value", "role", "status", "evidenceIds", "confidence"],
+      "properties": {
+        "value": { "type": ["string", "number", "object", "array", "null"] },
+        "role": { "type": "string" }, "status": { "enum": ["observed", "inferred", "candidate", "approved", "rejected"] },
+        "evidenceIds": { "$ref": "#/$defs/stringArray" }, "confidence": { "enum": ["low", "medium", "high"] },
+        "validation": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "channel": {
+      "type": "object",
+      "properties": {
+        "rules": { "type": "array", "items": { "$ref": "#/$defs/rule" } },
+        "formats": { "type": "array", "items": { "type": "string" } },
+        "safeAreas": { "type": "array", "items": { "type": "string" } },
+        "owner": { "type": ["string", "null"] },
+        "approvalRequired": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

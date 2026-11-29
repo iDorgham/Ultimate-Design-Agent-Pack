@@ -9,6 +9,8 @@ Turn approved art direction into implementable rules. Inspect existing code, bra
 
 ## Context reuse and staged scope
 
+Follow `knowledge-base/brand-dna-application.md` when a Brand DNA record exists. Preserve approved semantic token names and version; treat proposed system changes as a reviewable change to the DNA.
+
 Consult `templates/workspace-memory.md` only when work crosses projects or stable shared preferences apply; then read the approved direction and project record. Reuse settled decisions and ask only for a consequential gap. Record tokens, rationale, measurements, and open checks once. Start with the requested core (for example, color and type); treat icon, imagery, and motion extensions as optional unless the brief needs them. Route critique, accessibility, and implementation handoff to the relevant skills when available.
 
 ## System workflow

@@ -1,4 +1,4 @@
-![Hermes Design Pack. 13 skills, 13 commands, 6 workflows.](docs/assets/hermes-cover.svg)
+![Hermes Design Pack. 14 skills, 13 commands, 7 workflows.](docs/assets/hermes-cover.svg)
 
 # Hermes Design Pack
 
@@ -42,6 +42,16 @@ python scripts/install.py --client codex --scope project --project-root "/path/t
 
 Open the target project and select the **Design Studio** skill using your client's skill picker or invocation syntax. Hermes may request repository trust. File-level packaging is tested. Live discovery and invocation across clients and T3 providers remain provisional. If discovery fails, open the installed `design-studio/SKILL.md` in the agent's context. [Installation reference](knowledge-base/agent-skill-installation.md) · [Client verification](docs/plans/client-verification-plan.md)
 
+#### Codex invocation
+
+Codex loads project skills from `.agents/skills/`. Invoke one directly with its skill name, for example:
+
+```text
+$ui-design Map the mobile booking journey when the usual slot is full. Focus on the flow operation.
+```
+
+For another operation, say it in words: `$logo-pro Develop three logo concepts for this brief.` Codex skills are not shell commands, and the pack's `/ui-design` and `/flow` notation is not a registered Codex slash command. `/skills` opens Codex's skill picker in supported versions; selecting the skill and describing the operation works too. If a skill does not appear after installation, refresh/reopen the project or load `.agents/skills/ui-design/SKILL.md` directly.
+
 <details>
 <summary>Python and shell alternatives</summary>
 
@@ -63,16 +73,17 @@ Expect a proposed flow, the states each step needs, and a **Pipeline guide** sho
 | Improve a product journey | [UI Design](commands/ui-design.md) | Current screens, primary task, technical constraints |
 | Find the highest-impact defects | [Audit](commands/audit.md) | A working page or screenshot and the task it should support |
 | Adapt a brand for a campaign | [Social Brand Kit](skills/social-brand-kit/SKILL.md) | Approved message, assets and target channels |
+| Turn mixed brand material into a reusable system | [Brand DNA Extraction](skills/brand-dna-extraction/SKILL.md) | Approved files, authorized links and a brand owner |
 
 ## Commands and subcommands
 
-A **command** selects a design procedure. A **subcommand** selects an operation within it. Load the matching prompt from `.commands/` or select its installed skill, then send the request in your agent chat. If your client reserves slash syntax, write the same request in words.
+A **command** selects a design procedure. A **subcommand** selects an operation within it. In Codex, invoke the installed skill with `$skill-name` and describe the operation in ordinary words. In other clients, use their skill picker or invocation syntax. The slash notation below is a portable prompt convention; it does not register slash commands in every client. If your client reserves slash syntax, write the same request in words.
 
 ```text
-/ui-design /flow Map the mobile booking journey when the usual slot is full.
+$ui-design Map the mobile booking journey when the usual slot is full. Use the flow operation.
 ```
 
-Here, `/ui-design` selects interface design, `/flow` limits the work to the journey, and the rest supplies the brief. UI Design can use the more detailed UI Flow prompt with the same context. In plain language, “Use UI Design’s flow operation to map mobile booking” requests the same work.
+Here, `$ui-design` invokes the interface design skill, “flow operation” scopes the work to the journey, and the rest supplies the brief. UI Design can use the more detailed UI Flow prompt with the same context. The portable form `/ui-design /flow ...` means the same thing where slash syntax is not intercepted by the client.
 
 ### Chain operations for a larger brief
 

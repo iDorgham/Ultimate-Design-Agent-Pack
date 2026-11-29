@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repo": "Ultimate-Design-Agent-Pack",
   "directories": {
     "commands": {
@@ -24,6 +24,7 @@
       "target": ".workflows",
       "files": [
         "complete-branding-project.md",
+        "brand-dna-pipeline.md",
         "logo-design-leon-lin.md",
         "production-routing.md",
         "social-media-automation.md",
@@ -36,6 +37,7 @@
       "files": [
         "agent-skill-installation.md",
         "anti-slop-ban-list.md",
+        "brand-dna-application.md",
         "art-direction.md",
         "command-routing.md",
         "master-skill-index.md",
@@ -57,13 +59,17 @@
         "command-template.md",
         "project-memory.md",
         "workspace-memory.md",
-        "project-record.md"
+        "project-record.md",
+        "brand-dna-record.md",
+        "brand-dna.json",
+        "brand-dna.schema.json"
       ]
     },
     "skills": {
       "target": ".skills/pack",
       "files": [
         "accessibility-audit/SKILL.md",
+        "brand-dna-extraction/SKILL.md",
         "brand-strategy/SKILL.md",
         "design-critique/SKILL.md",
         "design-handoff/SKILL.md",

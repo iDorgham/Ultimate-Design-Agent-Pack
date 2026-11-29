@@ -15,7 +15,11 @@ def check(root=ROOT):
     manifest = json.loads((root / 'MANIFEST.json').read_text(encoding='utf-8'))
     json.loads((root / 'docs' / 'reference' / 'mcp-config.example.json').read_text(encoding='utf-8'))
     for group in GROUPS:
-        actual = {p.relative_to(root / group).as_posix() for p in (root / group).rglob('*.md')}
+        actual = {
+            p.relative_to(root / group).as_posix()
+            for p in (root / group).rglob('*')
+            if p.is_file()
+        }
         listed = manifest['directories'].get(group, {}).get('files', [])
         if len(listed) != len(set(listed)):
             errors.append(f'{group}: duplicate manifest entries')

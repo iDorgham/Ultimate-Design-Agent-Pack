@@ -1,0 +1,22 @@
+{
+  "$schema": "./brand-dna.schema.json",
+  "schemaVersion": "1.0.0",
+  "brand": {
+    "name": null,
+    "recordVersion": "0.1.0",
+    "status": "draft",
+    "owner": null,
+    "technicalOwner": null,
+    "lastApproved": null,
+    "nextReview": null
+  },
+  "sources": [],
+  "principles": [],
+  "tokens": {},
+  "voice": [],
+  "channels": {},
+  "guardrails": [],
+  "confidence": { "level": "low", "notes": "Unpopulated starter template." },
+  "approvals": [{ "status": "pending", "approver": null, "date": null, "scope": "Initial Brand DNA", "notes": "Owner review required before use as canonical rules." }],
+  "changeLog": [{ "version": "0.1.0", "date": "2026-11-30", "change": "Created draft record from template.", "evidenceIds": [], "approver": null }]
+}

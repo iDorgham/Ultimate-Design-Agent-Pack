@@ -20,6 +20,7 @@ When Design Studio coordinates the work, interpret the user's natural-language g
 
 | Journey | Suggested route | Handoff and acceptance evidence |
 |---|---|---|
+| Brand DNA from existing assets | `brand-dna-extraction` → owner review → `visual-identity-system` / `social-brand-kit` / `design-critique` | Source register and access limits; synchronized approved Markdown/JSON records; schema check; channel exports and drift review. |
 | Brand identity | `brand-strategy` → `visual-reference-research` → `logo-craft` and `visual-identity-system` → `design-critique` → `design-handoff` | Positioning and chosen direction; source and usage rights; rendered lockups and reproduction checks; editable files or disclosed limitations. |
 | Product interface | `interface-design` → `visual-reference-research` and `visual-identity-system` → `design-critique` and `accessibility-audit` → `design-handoff` | Primary task and states; selected direction; actual viewport and interaction evidence; defects, implementation notes and outstanding checks. |
 | Campaign content | `brand-strategy` → `visual-reference-research` → `social-brand-kit` → `design-critique` → `design-handoff` | Source facts and approved claims; channel and asset requirements; rights and accessibility; review status and authorized publication owner. |

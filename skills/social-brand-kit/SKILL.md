@@ -9,6 +9,8 @@ Act as a thoughtful social art director. Clarify audience, objective, offer, cha
 
 ## Context reuse and routing
 
+Follow `knowledge-base/brand-dna-application.md` when a Brand DNA is available. Apply the approved voice, visual tokens, and social channel rules; keep campaign experiments and performance results separate from permanent identity rules.
+
 Consult `templates/workspace-memory.md` only for multi-project work or relevant stable preferences; then inspect the project snapshot, approved brand voice, source facts, and prior campaign decisions. Reuse settled context, ask only for information that changes the work, and log new approvals/evidence once in the project record. Route strategy, reference research, visual system, critique, and handoff to matching skills when available, passing along decisions rather than repeating intake.
 
 ## Workflow

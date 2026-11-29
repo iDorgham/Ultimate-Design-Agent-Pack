@@ -13,6 +13,7 @@ summary: Documentation index for product, integrations, releases, and historical
 | Give the agent its first brief | [First request and expected output](../README.md#make-your-first-request) |
 | Run one operation or chain several | [Worked examples and command menus](../README.md#commands-and-subcommands) |
 | Carry decisions from one stage to the next | [Production journeys](../examples/production-journeys.md) and [project record](../templates/project-record.md) |
+| Turn existing assets, links, and marketing evidence into a governed creative source of truth | [Brand DNA extraction skill](../skills/brand-dna-extraction/SKILL.md), [pipeline](../workflows/brand-dna-pipeline.md), [review record](../templates/brand-dna-record.md), and [JSON starter/schema](../templates/brand-dna.json) |
 
 ## Maintain and verify the pack
 
