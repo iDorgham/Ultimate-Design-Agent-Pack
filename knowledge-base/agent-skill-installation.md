@@ -76,7 +76,7 @@ The Agent Skills specification recommends progressive disclosure and suggests ke
 
 This pack links to upstream sources rather than copying their full skill text. That keeps attribution and licensing with the original authors and prevents the pack from silently distributing stale or incompatible content. Check the repository's license, current skill file, required tools and target-agent support before installing.
 
-Do not paste API keys into `mcp-config.json`, shell history, or a repository. MCP server setup is provider- and client-specific. The example configuration in this repository is illustrative until a provider's official setup guide and package identifier have been verified.
+Do not paste API keys into configuration files, shell history, or a repository. MCP server setup is provider- and client-specific. The illustrative example at `docs/reference/mcp-config.example.json` is not a working configuration; verify the provider's official setup guide and package identifier before use.
 
 ## Sources
 

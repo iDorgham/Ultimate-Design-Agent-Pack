@@ -153,6 +153,8 @@ For a portable installation, load `.skills/pack/design-studio/SKILL.md` or `.com
 
 ## Explore the pack
 
+The repository root is the project and source-package root. The manifest and install wrappers live here; the directories below hold the reusable pack and its supporting material.
+
 | Directory | What's inside |
 |---|---|
 | [skills/](skills/) | Focused instructions for strategy, identity, interfaces, critique, motion, accessibility, and handoff. |
@@ -160,15 +162,15 @@ For a portable installation, load `.skills/pack/design-studio/SKILL.md` or `.com
 | [workflows/](workflows/) | Step-by-step guides for branding, UI/UX, social content, and redesign. |
 | [knowledge-base/](knowledge-base/) | Art direction, references, library selection, and practical design guidance. |
 | [templates/](templates/), [examples/](examples/), and [evaluation/](evaluation/) | Reusable memory and project records, illustrative journeys, and scenario rubrics for all skills and prompts. |
-| [docs/](docs/) | Product requirements, integration plans, and historical source material. |
+| [docs/](docs/) | Product requirements, integration plans, release checklist, example configuration, and historical source material. |
 | [research/](research/) | AI-generated video notes, raw outputs, and provenance guidance. |
 | [scripts/](scripts/), [tests/](tests/), and [evaluation/](evaluation/) | Installer, pack validation, installer tests, and skill/command scenario rubrics. |
 
 ## Project roadmap
 
-The pack is under active development. The portable installer and file-level tests are in place; native client discovery, broader adapters, and real-world creative pilots still need verification. See the [product requirements](docs/product/PRD.md), [audit and improvement plan](docs/plans/improvement-plan.md), and [client integration plans](docs/plans/client-compatibility-plan.md) for progress and acceptance criteria.
+The pack is under active development. The portable installer and file-level tests are in place; native client discovery, broader adapters, and real-world creative pilots still need verification. See the [product requirements](docs/product/PRD.md), [audit and improvement plan](docs/plans/improvement-plan.md), and [client integration plans](docs/plans/client-compatibility-plan.md) for progress and acceptance criteria. The [release checklist](docs/releasing/README.md) describes the evidence to collect before tagging and packaging a release.
 
-Video analyses are AI-generated secondary notes, not verified transcripts. Read [research provenance](research/README.md) and the [video source access audit](research/video-source-audit.md) before relying on their claims. External skill identifiers and the placeholder [MCP configuration](mcp-config.json) require verification before use; never put credentials in the repository.
+Video analyses are AI-generated secondary notes, not verified transcripts. Read [research provenance](research/README.md) and the [video source access audit](research/video-source-audit.md) before relying on their claims. External skill identifiers and the illustrative [MCP configuration](docs/reference/mcp-config.example.json) require verification before use; never put credentials in the repository.
 
 ## Contributing
 

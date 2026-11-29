@@ -13,7 +13,7 @@ GROUPS = ('commands', 'workflows', 'knowledge-base', 'tutorials', 'templates', '
 def check(root=ROOT):
     errors = []
     manifest = json.loads((root / 'MANIFEST.json').read_text(encoding='utf-8'))
-    json.loads((root / 'mcp-config.json').read_text(encoding='utf-8'))
+    json.loads((root / 'docs' / 'reference' / 'mcp-config.example.json').read_text(encoding='utf-8'))
     for group in GROUPS:
         actual = {p.relative_to(root / group).as_posix() for p in (root / group).rglob('*.md')}
         listed = manifest['directories'].get(group, {}).get('files', [])
