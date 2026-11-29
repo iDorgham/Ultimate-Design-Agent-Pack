@@ -55,9 +55,14 @@ class InstallerTests(unittest.TestCase):
                 self.assertTrue((skills / name).is_file(), name)
             studio = skills / 'design-studio'
             text = (studio / 'SKILL.md').read_text(encoding='utf-8')
-            self.assertIn('references/art-direction.md', text)
-            self.assertTrue((studio / 'references' / 'art-direction.md').is_file())
-            self.assertTrue((studio / 'references' / 'production-routing.md').is_file())
+            self.assertIn('references/knowledge-base-art-direction.md', text)
+            self.assertTrue((studio / 'references' / 'knowledge-base-art-direction.md').is_file())
+            route = studio / 'references' / 'workflows-production-routing.md'
+            self.assertTrue(route.is_file())
+            route_text = route.read_text(encoding='utf-8')
+            self.assertIn('references/templates-project-record.md', route_text)
+            self.assertTrue((studio / 'references' / 'templates-project-record.md').is_file())
+            self.assertTrue((skills / 'brand-master' / 'SKILL.md').is_file())
             skill = studio / 'SKILL.md'
             skill.write_text('existing', encoding='utf-8')
             self.assertEqual(subprocess.run(command, capture_output=True).returncode, 0)
@@ -66,9 +71,31 @@ class InstallerTests(unittest.TestCase):
             self.assertEqual(list(skill.parent.glob('SKILL.md.bak.*'))[0].read_text(encoding='utf-8'), 'existing')
 
     def test_native_options_are_explicit(self):
-        for arguments in (['--client', 'codex'], ['--scope', 'project'], ['--client', 'codex', '--scope', 'project', '--project-root', '.', '--dir', '.']):
+        for arguments in (['--client', 'codex'], ['--scope', 'project'], ['--client', 'codex', '--scope', 'project', '--project-root', '.', '--dir', '.'], ['--client', 't3', '--scope', 'project', '--project-root', '.'], ['--provider', 'claude']):
             result = subprocess.run([sys.executable, str(INSTALLER), *arguments], capture_output=True, text=True)
             self.assertNotEqual(result.returncode, 0)
+
+    def test_native_adapter_discovery_paths(self):
+        for client, provider, relative in (('claude', None, '.claude/skills'), ('codex', None, '.agents/skills'), ('hermes', None, '.agents/skills'), ('opencode', None, '.agents/skills'), ('t3', 'claude', '.claude/skills'), ('t3', 'codex', '.agents/skills'), ('t3', 'opencode', '.agents/skills')):
+            with self.subTest(client=client, provider=provider), tempfile.TemporaryDirectory(prefix='pack adapter ') as temp:
+                target = Path(temp)
+                command = [sys.executable, str(INSTALLER), '--client', client, '--scope', 'project', '--project-root', str(target), '--no-skills']
+                if provider:
+                    command.extend(['--provider', provider])
+                preview = subprocess.run(command + ['--dry-run'], capture_output=True, text=True)
+                self.assertEqual(preview.returncode, 0, preview.stderr)
+                self.assertEqual(list(target.iterdir()), [])
+                result = subprocess.run(command, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                root = target / relative
+                self.assertTrue((root / 'design-studio' / 'SKILL.md').is_file())
+                self.assertTrue((root / 'brand-master' / 'SKILL.md').is_file())
+                self.assertTrue((root / 'logo-pro' / 'SKILL.md').is_file())
+                command = (root / 'brand-master' / 'SKILL.md').read_text(encoding='utf-8')
+                self.assertTrue(command.startswith('---\nname: brand-master\n'))
+                self.assertIn('Arguments: [brand name]', command)
+                self.assertIn('invocation syntax documented by the selected client', command)
+                self.assertNotIn('Trigger: /brand-master', command)
 
 
 if __name__ == '__main__':

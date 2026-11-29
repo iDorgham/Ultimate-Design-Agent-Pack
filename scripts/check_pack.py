@@ -23,6 +23,10 @@ def check(root=ROOT):
             errors.append(f'{group}: unlisted file {name}')
         for name in sorted(set(listed) - actual):
             errors.append(f'{group}: missing file {name}')
+    evaluation_files = {p.name for p in (root / 'evaluation').iterdir() if p.is_file()}
+    listed_evaluation = manifest['directories'].get('evaluation', {}).get('files', [])
+    if evaluation_files != set(listed_evaluation):
+        errors.append('evaluation: manifest entries do not match markdown files')
     for skill in (root / 'skills').glob('*/SKILL.md'):
         text = skill.read_text(encoding='utf-8')
         header = re.match(r'\A---\s*\n(.*?)\n---\s*\n', text, re.S)

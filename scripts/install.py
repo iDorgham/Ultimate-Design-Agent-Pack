@@ -2,6 +2,7 @@
 """Install the files enumerated by the pack manifest."""
 import argparse
 import json
+import re
 import shutil
 import sys
 from datetime import datetime
@@ -20,10 +21,93 @@ def safe_path(base, relative):
     return result
 
 
+def split_frontmatter(text):
+    if not text.startswith('---'):
+        return '', text
+    match = re.match(r'\A---\s*\n(.*?)\n---\s*(?:\n|\Z)', text, re.S)
+    if not match:
+        return '', text
+    return match.group(1), text[match.end():]
+
+
+def frontmatter_value(frontmatter, key):
+    match = re.search(rf'(?m)^{re.escape(key)}:\s*(.*?)\s*$', frontmatter)
+    return match.group(1).strip().strip('"\'') if match else ''
+
+
+def native_skill_operations(destination, manifest):
+    """Package canonical skills and command prompts as native skills."""
+    operations = []
+    skill_files = manifest['directories']['skills']['files']
+    for relative in skill_files:
+        src = safe_path(ROOT / 'skills', relative)
+        name = Path(relative).parent.name
+        body = src.read_text(encoding='utf-8')
+        operations.extend(package_skill(src, name, body, destination))
+
+    # Commands and skills are both native, discoverable procedures for these clients.
+    # design-studio already exists as a richer skill and the two command/skill names collide.
+    for relative in manifest['directories']['commands']['files']:
+        name = Path(relative).stem
+        if name == 'design-studio':
+            continue
+        src = safe_path(ROOT / 'commands', relative)
+        frontmatter, body = split_frontmatter(src.read_text(encoding='utf-8'))
+        description = frontmatter_value(frontmatter, 'description') or f'Run the {name} design workflow.'
+        argument_hint = frontmatter_value(frontmatter, 'argument-hint')
+        if argument_hint:
+            description = f'{description} Arguments: {argument_hint}'
+        body = re.sub(r'(?m)^Trigger: /[^\r\n]*\r?\n?', '', body, count=1)
+        body = (
+            f'This portable command prompt is packaged as the native skill `{name}`. '
+            'Use the invocation syntax documented by the selected client, or load it when the user asks for this task in natural language.\n\n'
+            + body.strip()
+        )
+        body = f'---\nname: {name}\ndescription: {description}\n---\n\n{body.strip()}\n'
+        operations.extend(package_skill(src, name, body, destination))
+    return operations
+
+
+def package_skill(src, name, body, destination):
+    """Create a skill and bundle local Markdown references it explicitly names."""
+    operations = []
+    reference_map = {}
+    reference_contents = {}
+    queue = re.findall(r'`([^`]+\.(?:md|json|py|sh|ps1))`', body)
+    while queue:
+        candidate = queue.pop(0)
+        if candidate in reference_map:
+            continue
+        try:
+            reference = safe_path(ROOT, candidate)
+        except ValueError:
+            continue
+        if not reference.is_file():
+            continue
+        # Keep support files local to the installed skill and avoid path collisions.
+        relative = Path(candidate)
+        ref_name = f'{relative.parent.name}-{relative.name}' if str(relative.parent) != '.' else relative.name
+        reference_map[candidate] = f'references/{ref_name}'
+        reference_contents[candidate] = (reference, reference.read_text(encoding='utf-8'))
+        queue.extend(re.findall(r'`([^`]+\.(?:md|json|py|sh|ps1))`', reference_contents[candidate][1]))
+    for original, installed in reference_map.items():
+        body = body.replace(f'`{original}`', f'`{installed}`')
+    for original, (reference, content) in reference_contents.items():
+        for linked, installed in reference_map.items():
+            content = content.replace(f'`{linked}`', f'`{installed}`')
+        ref_dest = safe_path(destination, f'{name}/{reference_map[original]}')
+        operations.append((reference, ref_dest, content.encode('utf-8')))
+    content = body.encode('utf-8')
+    skill_dest = safe_path(destination, f'{name}/SKILL.md')
+    operations.append((src, skill_dest, content))
+    return operations
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dir', help='Existing portable destination directory')
-    parser.add_argument('--client', choices=['codex'], help='Native client adapter (currently Codex only)')
+    parser.add_argument('--client', choices=['claude', 'codex', 'hermes', 'opencode', 't3'], help='Native project-scope adapter')
+    parser.add_argument('--provider', choices=['claude', 'codex', 'opencode'], help='T3 Code provider whose workspace skill format to install')
     parser.add_argument('--scope', choices=['project'], help='Native installation scope')
     parser.add_argument('--project-root', help='Existing project root for native installation')
     parser.add_argument('--dry-run', action='store_true')
@@ -31,44 +115,25 @@ def main(argv=None):
     parser.add_argument('--no-skills', action='store_true', help='Suppress external skill listing')
     args = parser.parse_args(argv)
     if args.client:
+        if args.client == 't3' and not args.provider:
+            parser.error('T3 Code uses a selected provider; add --provider claude, codex, or opencode')
+        if args.client != 't3' and args.provider:
+            parser.error('--provider is only valid with --client t3')
         if args.dir or args.scope != 'project' or not args.project_root:
-            parser.error('native Codex installation requires --scope project and --project-root, and cannot use --dir')
+            parser.error('native installation requires --scope project and --project-root, and cannot use --dir')
         target = Path(args.project_root).resolve()
     else:
-        if args.scope or args.project_root:
-            parser.error('--scope and --project-root require --client')
+        if args.scope or args.project_root or args.provider:
+            parser.error('--scope, --project-root, and --provider require --client')
         target = Path(args.dir or '.').resolve()
     if not target.is_dir():
         raise ValueError(f'Target directory does not exist: {target}')
     manifest = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
     operations = []
-    if args.client == 'codex':
-        destination = safe_path(target, '.agents/skills')
-        support = ('workflows/production-routing.md', 'templates/project-record.md', 'knowledge-base/art-direction.md')
-        for name in manifest['directories']['skills']['files']:
-            src = safe_path(ROOT / 'skills', name)
-            if not src.is_file() or Path(name).name != 'SKILL.md':
-                raise ValueError(f'Invalid skill source: {src}')
-            skill_dir = Path(name).parent
-            if len(skill_dir.parts) != 1:
-                raise ValueError(f'Invalid skill directory: {name}')
-            body = src.read_text(encoding='utf-8')
-            dependencies = [item for item in support if f'`{item}`' in body]
-            # Include cross-referenced support documents as one self-contained bundle.
-            if dependencies:
-                dependencies = list(support)
-            for item in dependencies:
-                body = body.replace(f'`{item}`', f'`references/{Path(item).name}`')
-            operations.append((src, safe_path(destination, name), body.encode('utf-8')))
-            for item in dependencies:
-                reference = safe_path(ROOT, item)
-                if not reference.is_file():
-                    raise ValueError(f'Missing skill reference: {reference}')
-                content = reference.read_text(encoding='utf-8')
-                for linked in support:
-                    content = content.replace(f'`{linked}`', f'`{Path(linked).name}`')
-                dest = safe_path(destination, f'{skill_dir.as_posix()}/references/{reference.name}')
-                operations.append((reference, dest, content.encode('utf-8')))
+    if args.client:
+        adapter = args.provider if args.client == 't3' else args.client
+        destination = safe_path(target, '.claude/skills' if adapter == 'claude' else '.agents/skills')
+        operations = native_skill_operations(destination, manifest)
     else:
         for group, info in manifest['directories'].items():
             source_dir = safe_path(ROOT, group)
@@ -83,6 +148,8 @@ def main(argv=None):
         raise ValueError('Manifest contains duplicate destination paths')
     copied = skipped = 0
     print(f'Hermes Design Pack installer\nTarget: {target}\nMode: {"DRY RUN" if args.dry_run else "INSTALL"}')
+    if args.client == 't3':
+        print(f'T3 Code host; provider format: {args.provider}. Target must be the provider session workspace.')
     for src, dest, content in operations:
         if dest.exists() and not args.force:
             print(f'SKIP   {dest} (exists; use --force)')

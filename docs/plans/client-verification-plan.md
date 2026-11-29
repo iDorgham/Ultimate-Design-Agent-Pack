@@ -5,7 +5,7 @@ summary: Reproducible evidence for native adapters and T3 provider integrations.
 
 # Client Integration Verification and Release Plan
 
-**Status:** Test plan; scenarios below have not yet been run. Record date, operating system, client and provider versions, scope, workspace, command, expected result, actual result and sanitized evidence. Never record secrets or private project content.
+**Status:** Installer packaging, safe dry-run, client path selection, repeat/skip/force backup, and manifest checks have automated test coverage. Native client discovery and skill invocation remain unverified. Record date, operating system, client and provider versions, scope, workspace, command, expected result, actual result and sanitized evidence. Never record secrets or private project content.
 
 ## Automated installer and packaging checks
 

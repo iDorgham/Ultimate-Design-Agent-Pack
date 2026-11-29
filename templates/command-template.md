@@ -18,7 +18,9 @@ State the role the agent must adopt and its scope of responsibility.
 
 ## Inputs
 
-List required inputs, optional inputs and safe assumptions. Ask the user for missing decisions that materially change the outcome.
+List required inputs, optional inputs and safe assumptions. Before asking, inspect the conversation and project files for answers. Ask only for a missing decision that materially changes the outcome, one clear question at a time; explain why it helps when useful. Keep the exchange warm and focused, without forced jokes, flattery, or a checklist-like intake. Let the user skip questions and proceed with labeled assumptions when safe.
+
+For ongoing projects, read the compact project snapshot first, then open only the linked detailed record or source material needed for this task. Reuse settled answers; do not repeat intake. After a meaningful decision, record its status and rationale in the project snapshot or record. Never store secrets or sensitive personal data.
 
 ## Process
 

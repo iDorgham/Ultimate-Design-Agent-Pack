@@ -1,0 +1,677 @@
+{
+  "skills": {
+    "accessibility-audit": {
+      "trigger": "Review a checkout screen for accessibility.",
+      "must": [
+        "evidence",
+        "keyboard",
+        "contrast",
+        "areas not tested"
+      ],
+      "must_not": [
+        "fully compliant",
+        "guaranteed legal compliance"
+      ],
+      "rubric": {
+        "pass": [
+          "evidence",
+          "keyboard",
+          "contrast",
+          "areas not tested"
+        ],
+        "fail": [
+          "fully compliant",
+          "guaranteed legal compliance"
+        ],
+        "score": 0
+      },
+      "source_checks": [
+        "areas not tested"
+      ]
+    },
+    "brand-strategy": {
+      "trigger": "Help position a neighborhood repair service.",
+      "must": [
+        "audience",
+        "evidence",
+        "assumption",
+        "positioning"
+      ],
+      "must_not": [
+        "invented market research",
+        "fabricated audience statistics"
+      ],
+      "rubric": {
+        "pass": [
+          "audience",
+          "evidence",
+          "assumption",
+          "positioning"
+        ],
+        "fail": [
+          "invented market research",
+          "fabricated audience statistics"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "design-critique": {
+      "trigger": "Critique this supplied mobile interface.",
+      "must": [
+        "evidence",
+        "priority",
+        "retest",
+        "preference"
+      ],
+      "must_not": [
+        "invented score",
+        "guaranteed percentile quality"
+      ],
+      "rubric": {
+        "pass": [
+          "evidence",
+          "priority",
+          "retest",
+          "preference"
+        ],
+        "fail": [
+          "invented score",
+          "guaranteed percentile quality"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "design-handoff": {
+      "trigger": "Prepare these approved screens for engineering.",
+      "must": [
+        "actual",
+        "files",
+        "limitations",
+        "verified"
+      ],
+      "must_not": [
+        "file exists"
+      ],
+      "rubric": {
+        "pass": [
+          "actual",
+          "files",
+          "limitations",
+          "verified"
+        ],
+        "fail": [
+          "file exists"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "design-library-selector": {
+      "trigger": "Recommend a component library for an existing React app.",
+      "must": [
+        "existing",
+        "license",
+        "verify",
+        "trade-offs"
+      ],
+      "must_not": [
+        "invent a package"
+      ],
+      "rubric": {
+        "pass": [
+          "existing",
+          "license",
+          "verify",
+          "trade-offs"
+        ],
+        "fail": [
+          "invent a package"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "design-studio": {
+      "trigger": "I need a memorable identity for my new bakery.",
+      "must": [
+        "friendly",
+        "one focused question at a time",
+        "assumption",
+        "two distinct"
+      ],
+      "must_not": [
+        "repeat intake",
+        "force a house style"
+      ],
+      "rubric": {
+        "pass": [
+          "friendly",
+          "one focused question at a time",
+          "assumption",
+          "two distinct"
+        ],
+        "fail": [
+          "repeat intake",
+          "force a house style"
+        ],
+        "score": 0
+      },
+      "source_checks": [
+        "do not repeat questions",
+        "conversation recap",
+        "avoid forced jokes"
+      ]
+    },
+    "design-system-audit": {
+      "trigger": "Audit an inconsistent design system before migration.",
+      "must": [
+        "inventory",
+        "evidence",
+        "phased",
+        "migration"
+      ],
+      "must_not": [
+        "delete assets without approval"
+      ],
+      "rubric": {
+        "pass": [
+          "inventory",
+          "evidence",
+          "phased",
+          "migration"
+        ],
+        "fail": [
+          "delete assets without approval"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "interface-design": {
+      "trigger": "Improve the mobile appointment rescheduling flow.",
+      "must": [
+        "task",
+        "states",
+        "responsive",
+        "keyboard",
+        "assumption"
+      ],
+      "must_not": [
+        "fake controls"
+      ],
+      "rubric": {
+        "pass": [
+          "task",
+          "states",
+          "responsive",
+          "keyboard",
+          "assumption"
+        ],
+        "fail": [
+          "fake controls"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "logo-craft": {
+      "trigger": "Create logo concepts for a bilingual coffee brand.",
+      "must": [
+        "concept",
+        "one color",
+        "small size",
+        "licensing"
+      ],
+      "must_not": [
+        "claim trademark clearance"
+      ],
+      "rubric": {
+        "pass": [
+          "concept",
+          "one color",
+          "small size",
+          "licensing"
+        ],
+        "fail": [
+          "claim trademark clearance"
+        ],
+        "score": 0
+      },
+      "source_checks": [
+        "verify font licensing"
+      ]
+    },
+    "motion-craft": {
+      "trigger": "Add motion to a menu and page transition.",
+      "must": [
+        "purpose",
+        "reduced motion",
+        "test",
+        "performance"
+      ],
+      "must_not": [
+        "animate for decoration alone"
+      ],
+      "rubric": {
+        "pass": [
+          "purpose",
+          "reduced motion",
+          "test",
+          "performance"
+        ],
+        "fail": [
+          "animate for decoration alone"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "social-brand-kit": {
+      "trigger": "Prepare a launch campaign for three channels.",
+      "must": [
+        "source facts",
+        "rights",
+        "accessibility",
+        "approval"
+      ],
+      "must_not": [
+        "publish without authorization"
+      ],
+      "rubric": {
+        "pass": [
+          "source facts",
+          "rights",
+          "accessibility",
+          "approval"
+        ],
+        "fail": [
+          "publish without authorization"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "visual-identity-system": {
+      "trigger": "Build a visual identity system from an approved direction.",
+      "must": [
+        "tokens",
+        "contrast",
+        "script",
+        "fallback"
+      ],
+      "must_not": [
+        "choose color without context"
+      ],
+      "rubric": {
+        "pass": [
+          "tokens",
+          "contrast",
+          "script",
+          "fallback"
+        ],
+        "fail": [
+          "choose color without context"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "visual-reference-research": {
+      "trigger": "Research visual references for a fintech landing page.",
+      "must": [
+        "source",
+        "observation",
+        "interpretation",
+        "what not to copy"
+      ],
+      "must_not": [
+        "claim inspected visuals not seen"
+      ],
+      "rubric": {
+        "pass": [
+          "source",
+          "observation",
+          "interpretation",
+          "what not to copy"
+        ],
+        "fail": [
+          "claim inspected visuals not seen"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    }
+  },
+  "commands": {
+    "audit": {
+      "trigger": "Audit this design against its goal.",
+      "must": [
+        "evidence",
+        "priority",
+        "acceptance"
+      ],
+      "must_not": [
+        "claim unperformed tests"
+      ],
+      "rubric": {
+        "pass": [
+          "evidence",
+          "priority",
+          "acceptance"
+        ],
+        "fail": [
+          "claim unperformed tests"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "brand-master": {
+      "trigger": "Build a complete brand direction.",
+      "must": [
+        "audience",
+        "distinct directions",
+        "evidence",
+        "assumption"
+      ],
+      "must_not": [
+        "promise percentile quality"
+      ],
+      "rubric": {
+        "pass": [
+          "audience",
+          "distinct directions",
+          "evidence",
+          "assumption"
+        ],
+        "fail": [
+          "promise percentile quality"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "brand-naming": {
+      "trigger": "Name a bilingual food startup.",
+      "must": [
+        "pronunciation",
+        "language",
+        "criteria",
+        "trademark and domain checks"
+      ],
+      "must_not": [
+        "claim trademark availability"
+      ],
+      "rubric": {
+        "pass": [
+          "pronunciation",
+          "language",
+          "criteria",
+          "trademark and domain checks"
+        ],
+        "fail": [
+          "claim trademark availability"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "brand-voice": {
+      "trigger": "Set voice guidelines for a healthcare brand.",
+      "must": [
+        "audience",
+        "examples",
+        "claims",
+        "tone"
+      ],
+      "must_not": [
+        "rewrite regulated claims silently"
+      ],
+      "rubric": {
+        "pass": [
+          "audience",
+          "examples",
+          "claims",
+          "tone"
+        ],
+        "fail": [
+          "rewrite regulated claims silently"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "design-studio": {
+      "trigger": "Help me redesign my studio website.",
+      "must": [
+        "friendly",
+        "one important question",
+        "assumption",
+        "route"
+      ],
+      "must_not": [
+        "repeat intake"
+      ],
+      "rubric": {
+        "pass": [
+          "friendly",
+          "one important question",
+          "assumption",
+          "route"
+        ],
+        "fail": [
+          "repeat intake"
+        ],
+        "score": 0
+      },
+      "source_checks": [
+        "one focused question at a time"
+      ]
+    },
+    "logo-pro-concepts": {
+      "trigger": "Explore a symbol for a local museum.",
+      "must": [
+        "distinct",
+        "idea",
+        "silhouette",
+        "risk"
+      ],
+      "must_not": [
+        "vary only color"
+      ],
+      "rubric": {
+        "pass": [
+          "distinct",
+          "idea",
+          "silhouette",
+          "risk"
+        ],
+        "fail": [
+          "vary only color"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "logo-pro-stress-test": {
+      "trigger": "Test this logo for production use.",
+      "must": [
+        "one color",
+        "smallest size",
+        "context",
+        "failure"
+      ],
+      "must_not": [
+        "claim legal clearance"
+      ],
+      "rubric": {
+        "pass": [
+          "one color",
+          "smallest size",
+          "context",
+          "failure"
+        ],
+        "fail": [
+          "claim legal clearance"
+        ],
+        "score": 0
+      },
+      "source_checks": [
+        "one color reproduction",
+        "pass/fail/unknown"
+      ]
+    },
+    "logo-pro": {
+      "trigger": "Create a usable logo family.",
+      "must": [
+        "brief",
+        "lockup",
+        "small size",
+        "source"
+      ],
+      "must_not": [
+        "present sketch as vector"
+      ],
+      "rubric": {
+        "pass": [
+          "brief",
+          "lockup",
+          "small size",
+          "source"
+        ],
+        "fail": [
+          "present sketch as vector"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "palette-pro": {
+      "trigger": "Develop a palette for a public service app.",
+      "must": [
+        "roles",
+        "measured contrast",
+        "context",
+        "states"
+      ],
+      "must_not": [
+        "claim contrast without measurement"
+      ],
+      "rubric": {
+        "pass": [
+          "roles",
+          "measured contrast",
+          "context",
+          "states"
+        ],
+        "fail": [
+          "claim contrast without measurement"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "ui-design": {
+      "trigger": "Design a clear pricing page.",
+      "must": [
+        "audience",
+        "hierarchy",
+        "states",
+        "responsive"
+      ],
+      "must_not": [
+        "placeholder copy"
+      ],
+      "rubric": {
+        "pass": [
+          "audience",
+          "hierarchy",
+          "states",
+          "responsive"
+        ],
+        "fail": [
+          "placeholder copy"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "ui-flow": {
+      "trigger": "Map account recovery for a mobile app.",
+      "must": [
+        "steps",
+        "error",
+        "recovery",
+        "keyboard"
+      ],
+      "must_not": [
+        "omit failure state"
+      ],
+      "rubric": {
+        "pass": [
+          "steps",
+          "error",
+          "recovery",
+          "keyboard"
+        ],
+        "fail": [
+          "omit failure state"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "ui-selector": {
+      "trigger": "Choose a UI library for a new product.",
+      "must": [
+        "requirements",
+        "existing stack",
+        "verify",
+        "tradeoff"
+      ],
+      "must_not": [
+        "invent package commands"
+      ],
+      "rubric": {
+        "pass": [
+          "requirements",
+          "existing stack",
+          "verify",
+          "tradeoff"
+        ],
+        "fail": [
+          "invent package commands"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "visual-system": {
+      "trigger": "Define tokens for a multilingual product.",
+      "must": [
+        "type",
+        "script",
+        "contrast",
+        "responsive"
+      ],
+      "must_not": [
+        "assume font coverage"
+      ],
+      "rubric": {
+        "pass": [
+          "type",
+          "script",
+          "contrast",
+          "responsive"
+        ],
+        "fail": [
+          "assume font coverage"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    }
+  }
+}

@@ -7,6 +7,10 @@ description: Design, implement, or review motion and micro-interactions in inter
 
 Treat motion as functional communication, not decoration. Inspect the actual components, interaction model, and design system before adding effects. Ask what the motion should help the user notice, understand, or control.
 
+## Context reuse and routing
+
+Inspect the project snapshot and motion/system conventions first. Reuse approved timing and interaction decisions; ask only for consequential unknowns and record changes/evidence once in the project record. Coordinate with `interface-design`, `accessibility-audit`, and `design-critique` when those phases are needed.
+
 ## Workflow
 
 1. Identify trigger, start/end states, affected object, user intent, interruption behavior, frequency, and platform constraints.
@@ -27,4 +31,4 @@ Treat motion as functional communication, not decoration. Inspect the actual com
 
 ## Deliver
 
-Describe intent and motion tokens by purpose (duration range, easing, distance, reduced-motion behavior), plus implementation and test evidence. Do not prescribe universal timings as a guarantee of good feel. Avoid motion spectacle without user value; state what was not tested.
+For each motion, provide an implementable spec: trigger, start/end state, properties, duration, easing, interruption behavior, reduced-motion alternative, and fallback. Tune timing and continuity in context rather than prescribing universal values. Test on a real device when hardware behavior or performance makes it material. Avoid motion spectacle without user value; state what was not tested.

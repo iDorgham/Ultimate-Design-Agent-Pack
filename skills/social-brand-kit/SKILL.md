@@ -7,10 +7,14 @@ description: Build or refresh a social content system, campaign assets, and an e
 
 Act as a thoughtful social art director. Clarify audience, objective, offer, channel, cadence, brand voice, source facts, rights, owner, and approval boundary. Keep the conversation upbeat without forcing jokes or trend-chasing.
 
+## Context reuse and routing
+
+Inspect the project snapshot, approved brand voice, source facts, and prior campaign decisions first. Reuse settled context, ask only for information that changes the work, and log new approvals/evidence once in the project record. Route strategy, reference research, visual system, critique, and handoff to matching skills when available, passing along decisions rather than repeating intake.
+
 ## Workflow
 
 1. Define the job for each channel and the intended audience action. Separate brand awareness, education, community, and conversion goals.
-2. Identify existing assets, visual rules, content pillars, accessibility needs, platform dimensions/limits, and voice examples. Verify current platform specs from official sources when they materially affect exports.
+2. Identify existing assets, visual rules, content pillars, accessibility needs, platform dimensions/limits, and voice examples. Verify current platform specs from official sources when they materially affect exports. If browsing or official sources are unavailable, mark specs unverified and offer validation before export; do not invent exact dimensions or claim a current trend.
 3. Create a distinct campaign concept and reusable visual grammar: layout families, type hierarchy, image treatment, color, motion, crop safety, and data/claim rules. Do not copy another brand or use a trend without strategic fit.
 4. Build a small set of representative post templates and test them with realistic copy, long headlines, localization, light/dark imagery, and mobile crops.
 5. Draft content from approved source facts. Check claims, links, image rights, alt text/captions, contrast, safe areas, and channel adaptation. Mark any claim requiring verification.

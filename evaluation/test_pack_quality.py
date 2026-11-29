@@ -1,0 +1,60 @@
+import json
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCENARIOS = json.loads((Path(__file__).parent / 'scenarios.json').read_text(encoding='utf-8'))
+
+
+def normalize(text):
+    text = re.sub(r'[^a-z0-9]+', ' ', text.casefold())
+    return re.sub(r'\btradeoff\b', 'trade offs', text).strip()
+
+
+class PackQualityTests(unittest.TestCase):
+    def test_every_skill_and_command_has_a_scenario(self):
+        for kind, directory, pattern in [('skills', ROOT / 'skills', '*/SKILL.md'), ('commands', ROOT / 'commands', '*.md')]:
+            actual = {p.parent.name if kind == 'skills' else p.stem for p in directory.glob(pattern)}
+            self.assertEqual(actual, set(SCENARIOS[kind]), f'{kind} scenario coverage differs')
+
+    def test_scenario_contracts_are_present(self):
+        for kind, entries in SCENARIOS.items():
+            for name, case in entries.items():
+                path = ROOT / kind / name / 'SKILL.md' if kind == 'skills' else ROOT / kind / f'{name}.md'
+                content = normalize(path.read_text(encoding='utf-8'))
+                for phrase in case.get('source_checks', []):
+                    self.assertIn(normalize(phrase), content, f'{path}: missing source requirement {phrase!r}')
+
+    def test_all_commands_support_natural_language_context_reuse(self):
+        for path in (ROOT / 'commands').glob('*.md'):
+            content = normalize(path.read_text(encoding='utf-8'))
+            self.assertTrue('natural language routing' in content or 'never require slash command syntax' in content,
+                            f'{path}: missing natural-language routing guidance')
+            self.assertIn('project snapshot', content, f'{path}: missing context-reuse guidance')
+
+    def test_specialist_skills_reuse_context_and_route(self):
+        for path in (ROOT / 'skills').glob('*/SKILL.md'):
+            if path.parent.name == 'design-studio':
+                continue  # The orchestrator has its own dedicated routing and memory contract.
+            content = normalize(path.read_text(encoding='utf-8'))
+            self.assertIn('context reuse', content, f'{path}: missing context-reuse guidance')
+            self.assertIn('project record', content, f'{path}: missing handoff guidance')
+
+    def test_all_entries_have_nonempty_scenarios(self):
+        for kind, entries in SCENARIOS.items():
+            for name, case in entries.items():
+                self.assertTrue(case['trigger'].strip(), name)
+                self.assertTrue(case.get('must'), name)
+                self.assertTrue(case['must_not'], name)
+                self.assertTrue(case['rubric'], name)
+
+    def test_scenario_rubrics_have_pass_and_fail_criteria(self):
+        for kind, entries in SCENARIOS.items():
+            for name, case in entries.items():
+                self.assertTrue(case['rubric']['pass'], f'{kind}/{name}: no pass criteria')
+                self.assertTrue(case['rubric']['fail'], f'{kind}/{name}: no fail criteria')
+
+
+if __name__ == '__main__':
+    unittest.main()

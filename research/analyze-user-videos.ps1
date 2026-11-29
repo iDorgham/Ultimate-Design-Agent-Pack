@@ -43,8 +43,13 @@ for ($offset = 0; $offset -lt $pending.Count; $offset += $ThrottleLimit) {
             try {
                 $analysis = & $Executable $Url $Instructions 2>&1 | Out-String
                 $exitCode = $LASTEXITCODE
-                [System.IO.File]::WriteAllText($ResultPath, $analysis, [System.Text.UTF8Encoding]::new($false))
-                [pscustomobject]@{ id = $Id; exit_code = $exitCode; path = $ResultPath; error = '' }
+                if ($exitCode -eq 0) {
+                    [System.IO.File]::WriteAllText($ResultPath, $analysis, [System.Text.UTF8Encoding]::new($false))
+                    [pscustomobject]@{ id = $Id; exit_code = $exitCode; path = $ResultPath; error = '' }
+                }
+                else {
+                    [pscustomobject]@{ id = $Id; exit_code = $exitCode; path = ''; error = $analysis.Trim() }
+                }
             }
             catch {
                 [pscustomobject]@{ id = $Id; exit_code = 1; path = $ResultPath; error = $_.Exception.Message }
@@ -56,7 +61,7 @@ for ($offset = 0; $offset -lt $pending.Count; $offset += $ThrottleLimit) {
     foreach ($job in $jobs) {
         $jobResult = Receive-Job -Job $job -ErrorAction SilentlyContinue
         if ($jobResult) { $results.Add($jobResult) }
-        else { $results.Add([pscustomobject]@{ id = $job.Name -replace '^video-', ''; exit_code = 1; path = ''; error = 'No result was returned by the analyzer process.' }) }
+        else { $results.Add([pscustomobject]@{ id = ($job.Name -replace '^video-', ''); exit_code = 1; path = ''; error = 'No result was returned by the analyzer process.' }) }
         Remove-Job -Job $job -Force -ErrorAction SilentlyContinue
     }
     $batchIds = $batch -join ', '

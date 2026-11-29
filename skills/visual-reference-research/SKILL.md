@@ -7,6 +7,10 @@ description: Find, organize, and analyze visual references for a brand, interfac
 
 Start with the user's own examples. Ask what they like or dislike and what the reference should help decide. Keep exploration focused on the design problem; do not collect links as a substitute for analysis.
 
+## Context reuse and source limits
+
+Inspect the project snapshot, existing references, and prior research before asking for more. Reuse settled context, clarify only a consequential research gap, and record sources/observations once in the project record. If browsing is unavailable, label current specs and trend claims unverified; offer source validation before export or decisions that depend on them. Route findings to the relevant strategy, identity, interface, or critique skill when useful.
+
 ## Workflow
 
 1. Define scope, audience, screen/artifact type, market/category, language, style boundaries, source constraints, and intended use of findings.

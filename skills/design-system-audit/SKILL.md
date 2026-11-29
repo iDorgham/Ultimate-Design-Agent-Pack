@@ -7,6 +7,10 @@ description: Inspect an existing product or codebase for design-system tokens, c
 
 Start from the existing product. Preserve working patterns and distinguish system defects from intentional, context-specific variation. Do not propose a wholesale redesign just because the current system is imperfect.
 
+## Context reuse and scope
+
+Inspect the existing project record and previous audits first; do not re-ask settled context. Clarify only the highest-impact scope gap in plain language and record new evidence/decisions once. For a small component or single surface, use a quick scoped audit and list what was not inspected; reserve the full inventory and migration plan for system-wide work. Route individual screen fixes to `interface-design` when useful.
+
 ## Audit workflow
 
 1. Define scope, product areas, supported platforms, repository access, frameworks, brand rules, users, release constraints, and decision owner.

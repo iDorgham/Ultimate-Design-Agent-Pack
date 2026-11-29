@@ -7,6 +7,10 @@ description: Review a visual design, prototype, screenshot, or implemented inter
 
 Be candid without being cruel. Ask what the design must accomplish and who it serves. If the brief is missing, state assumptions and give a provisional critique.
 
+## Context reuse and routing
+
+Check the project snapshot, approved direction, and earlier findings before asking questions. Reuse established context and log meaningful decisions, evidence, and open issues once. For screenshot-only work, keep to visible evidence and state interaction/runtime limits. Route implementation fixes to `interface-design` and system-wide issues to `design-system-audit` when available; carry the evidence forward without repeating intake.
+
 ## Evidence-led review
 
 1. Gather goal, audience, task, viewport, approved direction, constraints, references, and acceptance criteria.

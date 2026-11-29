@@ -53,15 +53,23 @@ The destination must already exist. Choose another existing project directory wi
 
 Prefer a shell wrapper? Run `bash install.sh --dir . --dry-run` on Unix-like systems or `install.bat --dir . --dry-run` in Windows Command Prompt. In PowerShell, use `./install.bat --dir . --dry-run`. Remove `--dry-run` when ready. The Bash wrapper has not yet been verified in a working Unix environment.
 
-### Using Codex in a project
+### Install native project skills
 
-An **experimental** adapter can copy the pack's skills and supporting references into a project's `.agents/skills/` directory:
+The installer can package the skills and command prompts for project-level discovery in supported clients. Preview the target first:
 
 ```bash
 python scripts/install.py --client codex --scope project --project-root /path/to/project --dry-run
 ```
 
-Replace `/path/to/project` with an existing directory, review the preview, then remove `--dry-run`. Existing files are skipped unless `--force` is supplied. File installation is tested; discovery and invocation in Codex are not yet verified. This adapter does not install the portable command prompts or create slash commands.
+Choose `claude`, `hermes`, or `opencode` in place of `codex` for the corresponding project adapter. Codex, Hermes, and OpenCode use the shared `.agents/skills/` project convention; Claude Code uses `.claude/skills/`. Command prompts are packaged as named skills so they can be discovered and selected in these clients. Existing files are skipped unless `--force` is supplied, which backs up replaced files first. Native discovery and invocation still need smoke tests in each client; use the portable prompts manually if a client does not find them.
+
+Hermes may ask you to trust the repository before loading project skills. T3 Code runs a selected provider in its server-side workspace; install for that provider into the same workspace path:
+
+```bash
+python scripts/install.py --client t3 --provider claude --scope project --project-root /server/workspace/project --dry-run
+```
+
+Use `--provider codex` or `--provider opencode` to match the provider selected in T3. This does not create a T3-specific skill format or install to a local folder that differs from the provider workspace. The T3 host and provider combinations remain unverified until tested in T3.
 
 ## Choose a starting point
 
@@ -73,11 +81,13 @@ Replace `/path/to/project` with an existing directory, review the preview, then 
 | Review a design | [Design Critique](skills/design-critique/SKILL.md) | A screenshot, prototype, or implementation, plus its goal and audience. |
 | Prepare a campaign | [Social Brand Kit](skills/social-brand-kit/SKILL.md) | The audience, message, channel, approved facts, and available assets. |
 
-**In your agent:** Open or paste the relevant `SKILL.md` or [command prompt](commands/) and describe your task. Give the agent access to your project files and references when appropriate. For example:
+**In your agent:** Describe the task in your own words; you do not need to know a slash command. Load the relevant `SKILL.md` or [command prompt](commands/) and give the agent access to your project files and references when appropriate. For example:
 
 > Use the Design Studio skill to improve our appointment-booking flow. Our main users are returning patients on mobile. Review the current project, propose two distinct visual directions, and identify the states and accessibility checks needed before handoff.
 
 Use the [production routing guide](workflows/production-routing.md) for an end-to-end project and the [project record](templates/project-record.md) to carry decisions and evidence between stages. Prompt labels such as `/brand-master` are conventions unless your client actually registers them.
+
+For work that spans multiple sessions, use the [project memory snapshot](templates/project-memory.md): keep a short current brief and next step, record meaningful decisions, and link detailed research and files. Design Studio is instructed to reuse prior answers, check project context before asking, and keep discovery conversational rather than repeating intake.
 
 ## How it works
 
@@ -94,14 +104,14 @@ The process scales to the job: a focused critique can be short; a full identity 
 
 | Environment | Current path |
 |---|---|
-| **Hermes Agent** | Use the Markdown as context; native integration is planned. |
-| **Claude Code** | Use the Markdown as context; native integration is planned. |
-| **OpenAI Codex** | Use the Markdown as context or try the experimental project skill installer above. |
-| **OpenCode** | Use the Markdown as context; native integration is planned. |
-| **T3 Code** | Use the pack through your selected agent provider; provider-specific integration is planned. |
+| **Hermes Agent** | Use the project installer for `.agents/skills/`; trust the repository when Hermes asks. Discovery and invocation still need a live smoke test. |
+| **Claude Code** | Use the project installer for `.claude/skills/`; discovery and invocation still need a live smoke test. |
+| **OpenAI Codex** | Use the project installer for `.agents/skills/`; discovery and invocation still need a live smoke test. |
+| **OpenCode** | Use the project installer for `.agents/skills/`; runtime validation is pending on this machine. |
+| **T3 Code** | Select its Claude, Codex, or OpenCode provider and install into the same server-side project workspace. T3 discovery is not yet verified. |
 | **Other agents and editors** | Load or paste the relevant Markdown using the features your client supports. |
 
-Portable copies are installed under `.commands/`, `.workflows/`, and `.skills/` in your chosen destination. In those copies, repository paths mentioned in guidance may need to be mapped to the installed locations; provide the needed files explicitly if your client cannot resolve them. See the [agent skill installation guide](knowledge-base/agent-skill-installation.md) for additional options and limitations.
+Portable copies are installed under `.commands/`, `.workflows/`, and `.skills/` in your chosen destination. Client metadata and allowed-tool fields are conventions, not a universal schema; adapters may need to map or ignore them. Naming a sibling skill or workflow does not guarantee a client will load or invoke it: make the relevant Markdown available in context and use only tools the client actually provides. In installed copies, repository paths mentioned in guidance may need to be mapped to the installed locations. See the [agent skill installation guide](knowledge-base/agent-skill-installation.md) for additional options and limitations.
 
 ## Explore the pack
 
@@ -111,16 +121,16 @@ Portable copies are installed under `.commands/`, `.workflows/`, and `.skills/` 
 | [commands/](commands/) | Portable prompts for branding, naming, logos, UI design, and audits. |
 | [workflows/](workflows/) | Step-by-step guides for branding, UI/UX, social content, and redesign. |
 | [knowledge-base/](knowledge-base/) | Art direction, references, library selection, and practical design guidance. |
-| [templates/](templates/) and [examples/](examples/) | Reusable records and illustrative project journeys. |
+| [templates/](templates/), [examples/](examples/), and [evaluation/](evaluation/) | Reusable memory and project records, illustrative journeys, and scenario rubrics for all skills and prompts. |
 | [docs/](docs/) | Product requirements, integration plans, and historical source material. |
 | [research/](research/) | AI-generated video notes, raw outputs, and provenance guidance. |
-| [scripts/](scripts/) and [tests/](tests/) | The installer, pack validation, and installer tests. |
+| [scripts/](scripts/), [tests/](tests/), and [evaluation/](evaluation/) | Installer, pack validation, installer tests, and skill/command scenario rubrics. |
 
 ## Project roadmap
 
 The pack is under active development. The portable installer and file-level tests are in place; native client discovery, broader adapters, and real-world creative pilots still need verification. See the [product requirements](docs/product/PRD.md), [audit and improvement plan](docs/plans/improvement-plan.md), and [client integration plans](docs/plans/client-compatibility-plan.md) for progress and acceptance criteria.
 
-Video analyses are AI-generated secondary notes, not verified transcripts. Read [research provenance](research/README.md) before relying on their claims. External skill identifiers and the placeholder [MCP configuration](mcp-config.json) require verification before use; never put credentials in the repository.
+Video analyses are AI-generated secondary notes, not verified transcripts. Read [research provenance](research/README.md) and the [video source access audit](research/video-source-audit.md) before relying on their claims. External skill identifiers and the placeholder [MCP configuration](mcp-config.json) require verification before use; never put credentials in the repository.
 
 ## Contributing
 
@@ -129,6 +139,7 @@ Contributions are welcome: improve a skill, add a reproducible example, validate
 ```bash
 python scripts/check_pack.py
 python -m unittest discover -s tests -v
+python -m unittest discover -s evaluation -p 'test_*.py' -v
 ```
 
 Describe the environments and checks actually used. Keep references, licenses, compatibility claims, and limitations accurate.

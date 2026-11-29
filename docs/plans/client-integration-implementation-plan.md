@@ -5,7 +5,7 @@ summary: Work packages for safe native installation and client-specific adapters
 
 # Client Integration Implementation Plan
 
-**Status:** Development started: the installer includes an experimental project-scoped Codex skill adapter with bundled references. File-level tests exist; native discovery and invocation remain unverified. Other adapters and the broader interface below remain planned. Dependencies and acceptance evidence are defined in the [compatibility plan](client-compatibility-plan.md) and [verification plan](client-verification-plan.md).
+**Status:** Project-scope adapters now package all canonical skills and command prompts as native skills for Claude Code, Codex, Hermes, and OpenCode; T3 supports a selected Claude/Codex/OpenCode provider format in its server workspace. The installer bundles referenced Markdown dependencies and has automated dry-run, skip, backup, and client-path tests. Native discovery/invocation and user-scope installs remain unverified or unimplemented. Dependencies and acceptance evidence are defined in the [compatibility plan](client-compatibility-plan.md) and [verification plan](client-verification-plan.md).
 
 ## 1. Inventory and source contracts
 

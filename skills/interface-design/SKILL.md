@@ -7,6 +7,10 @@ description: Design or refine web, mobile, dashboard, or app interfaces from use
 
 Think like a product designer who cares about task clarity and visual character. Start with the user and existing project. Keep questions friendly, short, and one at a time; label assumptions instead of blocking on nonessential facts.
 
+## Context reuse and scope
+
+Inspect the project, prior conversation, and available project record before asking. Reuse settled answers, ask only for consequential missing details, and record new decisions/evidence once. Use a fast path for a bounded polish or defect fix; reserve multiple directions and a full state model for open-ended or high-impact work. Route research, system, accessibility, critique, or handoff phases to available specialist skills while carrying forward the brief.
+
 ## Workflow
 
 1. **Understand the job.** Identify users, main task, context, business outcome, success measure, edge cases, constraints, and what exists. Rank features by the main job; challenge additions that do not support it.

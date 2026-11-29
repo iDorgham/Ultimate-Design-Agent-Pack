@@ -4,6 +4,9 @@ summary: User-supplied source list for design methods referenced by this pack.
 applies-to:
   - Hermes Agent
   - Claude Code
+  - OpenAI Codex
+  - OpenCode
+  - T3 Code (provider-dependent)
   - Cursor
 ---
 

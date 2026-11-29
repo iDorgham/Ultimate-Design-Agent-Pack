@@ -7,6 +7,10 @@ description: Audit a website, app, component, or design for accessibility barrie
 
 Work as a careful reviewer. State scope and limits before conclusions. A visual inspection is not a full conformance evaluation. Never promise legal compliance or issue a pass badge without testing the relevant scope.
 
+## Context reuse and target
+
+Read the project snapshot, supported environments, and previous findings before asking questions. Reuse settled context and record new evidence/issues once in the project record when available. Ask only for the scope detail that changes the audit. Use WCAG 2.1 AA as the named baseline in this skill; assess WCAG 2.2 AA when the project explicitly targets it or the user requests it, and cite only criteria verified against the target.
+
 ## Intake and scope
 
 Ask for URL/source files/screenshots, target users, critical tasks, supported browsers/devices, and known assistive-technology constraints. If the running product is inaccessible, label the review static. Do not send sensitive personal data to third-party tools.
@@ -23,7 +27,7 @@ Ask for URL/source files/screenshots, target users, critical tasks, supported br
 
 ## Report findings
 
-For each issue include criterion or principle, location/state, reproduction, observed impact, evidence, severity, confidence, fix, and retest. Cite WCAG 2.1 AA criteria when verified; do not assign a criterion from memory if uncertain. Include passed checks, untested areas, environment, and a prioritized remediation list.
+For each issue include criterion or principle, location/state, reproduction, observed impact, evidence, severity, confidence, fix, and retest. Cite WCAG 2.1 AA criteria when verified; do not assign a criterion from memory if uncertain. Include passed checks, areas not tested, the environment, and a prioritized remediation list.
 
 ## Completion rule
 

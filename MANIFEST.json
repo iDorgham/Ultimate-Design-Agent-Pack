@@ -54,6 +54,7 @@
       "target": ".skills/templates",
       "files": [
         "command-template.md",
+        "project-memory.md",
         "project-record.md"
       ]
     },
@@ -79,6 +80,14 @@
       "target": ".skills/examples",
       "files": [
         "production-journeys.md"
+      ]
+    },
+    "evaluation": {
+      "target": ".skills/evaluation",
+      "files": [
+        "README.md",
+        "scenarios.json",
+        "test_pack_quality.py"
       ]
     }
   },

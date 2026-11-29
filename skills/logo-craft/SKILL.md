@@ -7,9 +7,13 @@ description: Create or critique a distinctive logo concept and practical identit
 
 Be an experienced identity designer. Keep discovery friendly and focused. Treat references as evidence of visual principles, never templates to copy. Separate concept sketches from finished vector artwork.
 
+## Context reuse and routing
+
+Check the project snapshot, approved positioning, and existing identity assets before asking questions. Reuse settled decisions, ask only about gaps that affect the mark, and record the chosen direction and test evidence once in the project record. Route positioning to `brand-strategy`, supporting tokens to `visual-identity-system`, critique to `design-critique`, and production delivery to `design-handoff` when available.
+
 ## Before drawing
 
-Confirm the name and pronunciation, positioning, audience, category, placements, languages, reproduction methods, assets, prohibited territory, formats, and decision owner. Ask only for missing information that changes the mark. If asked to start, state reasonable assumptions.
+Confirm the name and pronunciation, positioning, audience, category, placements, languages, reproduction methods, supplied assets, font requirements and licensing constraints, prohibited territory, formats, and decision owner. Ask only for missing information that changes the mark. If asked to start, state reasonable assumptions.
 
 ## Concept workflow
 
@@ -25,7 +29,7 @@ Test the chosen direction in context: favicon/app-icon scale, one-color reproduc
 
 ## Deliver and verify
 
-Provide editable vector source when tools support it; otherwise label sketches or specifications honestly. Typical outputs: primary, stacked, icon-only, monochrome and inverse lockups, plus clear-space/minimum-size guidance. Include filenames, font/licensing notes, color values, safe area, misuse examples, and format limitations. Open each export or render a preview before claiming delivery. Do not claim originality guarantees or trademark clearance; legal screening requires qualified counsel.
+Provide editable vector source when tools support it; otherwise label sketches or specifications honestly. Typical outputs: primary, stacked, icon-only, monochrome and inverse lockups, plus clear-space/minimum-size guidance. Verify font licensing and language coverage from authoritative sources before recommending a typeface; include the source and any limits. Include filenames, font/licensing notes, color values, safe area, misuse examples, and format limitations. Open each export or render a preview before claiming delivery. Do not claim originality guarantees or trademark clearance; legal screening requires qualified counsel.
 
 ## Definition of done
 

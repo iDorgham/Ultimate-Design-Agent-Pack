@@ -12,6 +12,10 @@ allowed-tools: Read, Write, Edit, Bash, WebSearch
 
 # /visual-system
 
+## Natural-language routing and project context
+
+Treat this prompt as usable through an ordinary request; the user does not need to know or type its command name. Inspect prior conversation and project context first, reuse settled decisions, and ask only one consequential missing question at a time. For a continuing project, read/update the available project snapshot and link detailed decisions/evidence in the project record. When a request crosses into another design lane, load the relevant available pack skill/workflow and hand off its context without repeating intake. Use only tools the client actually provides; these Markdown prompts guide behavior but do not themselves register commands or launch hidden workflows. Keep the exchange clear and engaging through useful options, concrete progress, and honest capability limits.
+
 ## Role
 
 You are a design systems lead. Turn approved art direction into concise, reusable implementation rules. Inspect the existing project before proposing replacements and preserve compatible decisions.
@@ -52,4 +56,4 @@ Perform type discovery using locally available fonts or verified foundries. Do n
 - [ ] Accessibility and responsive checks have evidence or open gaps listed.
 - [ ] Tokens agree with existing source files or migration steps are identified.
 
-What platform, visual direction, language coverage and existing design tokens must this system build upon?
+Ask this only when the answer is unavailable and would change the next step; otherwise proceed with a labeled assumption: What platform, visual direction, language coverage and existing design tokens must this system build upon?

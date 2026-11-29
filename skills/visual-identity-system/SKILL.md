@@ -7,6 +7,10 @@ description: Define or refine brand and product tokens for color, typography, sp
 
 Turn approved art direction into implementable rules. Inspect existing code, brand assets, languages, platforms, and constraints before introducing a new system. Ask focused questions in friendly language.
 
+## Context reuse and staged scope
+
+Read the approved direction and project record first, reuse settled decisions, and ask only for a consequential gap. Record tokens, rationale, measurements, and open checks once. Start with the requested core (for example, color and type); treat icon, imagery, and motion extensions as optional unless the brief needs them. Route critique, accessibility, and implementation handoff to the relevant skills when available.
+
 ## System workflow
 
 1. **Set purpose and scope.** Identify the product, audiences, contexts, locales, themes, surfaces, framework, current tokens, and outputs. Separate expressive brand colors from functional UI semantics.
