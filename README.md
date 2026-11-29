@@ -1,164 +1,150 @@
 ---
 title: Hermes Ultimate Design & Branding Agent Pack
-summary: A practical, reference-led kit of agent prompts and workflows for design, branding and UI engineering.
+summary: Reference-led design prompts and workflows for Hermes Agent, Claude, Codex, Cursor, OpenCode and VS Code.
 applies-to:
   - Hermes Agent
-  - Claude Code
+  - Claude
+  - OpenAI Codex
   - Cursor
+  - OpenCode
+  - Visual Studio Code
 ---
 
 # Hermes Ultimate Design & Branding Agent Pack
 
-A production-oriented collection of direct agent prompts, repeatable workflows, design references, decision aids and setup instructions for building distinctive digital products and brand systems. The pack emphasizes evidence-led art direction, intentional visual references, accessibility, iterative critique and implementation quality instead of default templates. Adapt it to your repository and tools rather than blindly copying it into every project.
+**A reference-led design system for AI coding agents.** Build sharper brands, interfaces and digital products with direct prompts, repeatable workflows, accessible design rules and practical handoff guidance.
 
-## Table of Contents
+[![GitHub stars](https://img.shields.io/github/stars/iDorgham/Ultimate-Design-Agent-Pack?style=flat-square)](https://github.com/iDorgham/Ultimate-Design-Agent-Pack/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/iDorgham/Ultimate-Design-Agent-Pack?style=flat-square)](https://github.com/iDorgham/Ultimate-Design-Agent-Pack/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/iDorgham/Ultimate-Design-Agent-Pack?style=flat-square)](https://github.com/iDorgham/Ultimate-Design-Agent-Pack/issues)
+[![License](https://img.shields.io/github/license/iDorgham/Ultimate-Design-Agent-Pack?style=flat-square)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/iDorgham/Ultimate-Design-Agent-Pack?style=flat-square)](https://github.com/iDorgham/Ultimate-Design-Agent-Pack/commits/main)
+![Targets: Hermes Agent, Claude, Codex, Cursor, OpenCode and VS Code](https://img.shields.io/badge/targets-Hermes%20%7C%20Claude%20%7C%20Codex%20%7C%20Cursor%20%7C%20OpenCode%20%7C%20VS%20Code-5267DF?style=flat-square)
 
-```text
-Quick Start
-What's Inside
-Features
-How It Works
-MCP Setup
-Compatibility
-Working with Commands
-Accessibility Expectations
-Reference Use and Intellectual Property
-Installer Behavior
-Troubleshooting
-Contributing
-License
-```
+> **Design with intent.** Start from the brief and visual evidence. Explore distinct directions before implementation. Test the result for accessibility, responsiveness and real-world use.
 
-## Quick Start
+## Contents
 
-This command targets the repository supplied for this task.
+- [What this pack does](#what-this-pack-does)
+- [Quick start](#quick-start)
+- [Supported tools](#supported-tools)
+- [What's inside](#whats-inside)
+- [Design workflow](#design-workflow)
+- [MCP setup](#mcp-setup)
+- [Quality principles](#quality-principles)
+- [Installer options](#installer-options)
+- [Contributing](#contributing)
+- [License](#license)
+
+## What this pack does
+
+The pack combines agent-facing commands, longer project workflows, a design knowledge base and installation helpers. Its goal is to replace generic output with a deliberate process: understand the audience, study references, choose a direction, build incrementally and validate the result.
+
+It is a **portable Markdown prompt pack**, not a plugin or extension for every editor. Prompts can be pasted into a session or copied into a tool's native instruction or command location. Native command discovery varies by product and version; check that tool's documentation before configuring it.
+
+## Quick start
+
+Clone the repository and preview the installer before copying any files.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/iDorgham/Ultimate-Design-Agent-Pack/main/install.sh | bash
-```
-
-To install from a local clone, first preview the operation:
-
-```bash
+git clone https://github.com/iDorgham/Ultimate-Design-Agent-Pack.git
+cd Ultimate-Design-Agent-Pack
 bash install.sh --dir "$HOME" --dry-run
 ```
 
-Apply the install after reviewing its file plan. Existing files are skipped by default; `--force` makes timestamped backups before replacing them.
+Apply the installation after reviewing the plan:
 
 ```bash
 bash install.sh --dir "$HOME"
 ```
 
-On Windows, use Command Prompt and preview before writing files:
+On Windows Command Prompt, preview first:
 
 ```bat
 install.bat --dir "%USERPROFILE%" --dry-run
 ```
 
-## What's Inside
+Existing destination files are skipped by default. Add `--force` only when you intend to replace them; the installer saves timestamped backups first.
 
-| Directory | Contents | When to use it |
+## Supported tools
+
+The prompts and workflows are plain Markdown, so they can be used as context or adapted to each product's instruction mechanism. The included installer writes to shared destinations; it does **not** configure native discovery for every client automatically.
+
+| Tool | Intended use | Integration note |
 |---|---|---|
-| `commands/` | Six task-focused prompts for branding, logos, palettes, visual systems, library selection and audits. | Load one prompt when you need the agent to perform a bounded design task. |
-| `workflows/` | Guided processes for logos, UI/UX, branding, social content and website redesign. | Use when work spans multiple decisions, contributors or review stages. |
-| `knowledge-base/` | Reference catalog, skill inventory, library decision tree and anti-slop criteria. | Consult during planning, tool selection and design review. |
-| `tutorials/` | Practical setup recipes for Cook, Impeccable and Taste Skill. | Use to configure supported tools and understand fallback paths. |
-| `templates/` | Canonical command skeleton and metadata conventions. | Use when adding a portable prompt. |
+| Hermes Agent | Load design prompts and workflow guidance into agent sessions. | Use Markdown files as reusable task instructions; follow your Hermes setup for skill discovery. |
+| Claude | Use command-style prompts and project guidance. | Adapt frontmatter and file placement to the Claude product and version you use. |
+| OpenAI Codex | Use design prompts as task instructions and project guidance. | Copy or reference the relevant Markdown in the supported Codex context workflow. |
+| Cursor | Use prompts during design and implementation work. | Adapt the files to the Cursor rules or command features available in your installed version. |
+| OpenCode | Use the prompts as reusable design instructions. | Follow the installed OpenCode version's agent and command conventions. |
+| Visual Studio Code | Use with a compatible coding agent or extension hosted in VS Code. | VS Code is the editor host; agent features and prompt discovery depend on the extension. |
 
-## Features
+The pack does not claim that each client has been tested with a native installer adapter. Contributions that add and verify per-client installation targets are welcome.
 
-- Generates a brand brief covering audience, positioning, constraints and measurable outcomes.
-- Converts visual references into observations about composition, typography, color and interaction.
-- Produces differentiated logo directions and checks them at favicon, monochrome and production scales.
-- Defines a seven-token semantic color system and documents WCAG AA contrast targets.
-- Establishes typography, spacing, iconography and motion rules as a coherent visual system.
-- Recommends a UI component library from project constraints and explains rejected options.
-- Audits interfaces with evidence-based usability, accessibility and implementation findings.
-- Guides end-to-end projects through checkpoints, critique rounds and handoff criteria.
-- Provides installation previews, collision handling and timestamped backups.
-- Catalogs supplied video references and distinguishes skill identifiers from verified install packages.
+## What's inside
 
-## How It Works
-
-1. **Install:** Inspect the installer plan with `--dry-run`, choose a target directory and install prompts and references.
-2. **Configure MCP:** Review `mcp-config.json`; configure only verified servers and authorized credentials.
-3. **Load a command:** Open the relevant file in `commands/` and provide its requested project inputs.
-4. **Run a workflow:** Follow a guide in `workflows/`, completing stage exit criteria as you proceed.
-5. **Review:** Use `commands/audit.md` to capture evidence, prioritize fixes and check responsive behavior.
-6. **Handoff:** Deliver source assets, decisions, usage notes and actual validation results.
-
-## MCP Setup
-
-`mcp-config.json` is a JSON-shaped starting point for `mobbin`, `higgsfield`, `inspo` and `awards`. Connection details are intentionally set to `REPLACE_ME`; obtain verified commands, arguments and credentials from providers before enabling entries. MCP client schemas differ, so this file may need adaptation. Never commit secrets. Use the client-supported local secret store.
-
-## Compatibility
-
-The prompts are plain Markdown and can be adapted for Hermes Agent, Claude Code and Cursor. Installer output places command files in `.commands/`, workflows in `.workflows/` and reference material in `.skills/`. Agent discovery conventions vary by product and version. Review your chosen agent's current documentation and copy or link files into its supported location where needed. The installer does not silently alter application configuration.
-
-## Safety and Limitations
-
-External skill package handles are not inferred from skill names. The manifest lists identifiers supplied in the brief, but the corresponding registry package owners remain unverified. Do not run placeholder commands. Where a skill is unavailable, use the manual fallback in each relevant command. Verify font and image licenses, accessibility, security, browser support and brand ownership independently. Treat generated design suggestions as proposals, not proof of compliance.
-
-## Working with Commands
-
-Commands are direct prompts intended to be loaded into an agent context. Read the whole prompt before use. Supply real project details and grant only tools appropriate to the task. When a missing choice materially affects the outcome, answer the command's question rather than letting the agent guess.
-
-The prompts are portable Markdown. Copy them into a supported command directory or paste the content into an agent session. Tool names in frontmatter are suggestions for compatible command systems, not a guarantee that every agent recognizes identical metadata. Confirm your agent's command-loading convention before installation.
-
-| Need | Start with | Expected outcome |
+| Directory | Contents | Use it when |
 |---|---|---|
-| Brand or campaign direction | `commands/brand-master.md` | Brief, reference observations, direction approval and critique |
-| Logo system | `commands/logo-pro.md` | Distinct concepts, stress-tested lockups and usage guidance |
-| Accessible colors | `commands/palette-pro.md` | Semantic tokens with contrast findings and code output |
-| Product-wide visual rules | `commands/visual-system.md` | Typography, spacing, icons and motion specifications |
-| Component library choice | `commands/ui-selector.md` | One recommendation and a prototype validation plan |
-| Interface evaluation | `commands/audit.md` | Evidence-backed scorecard and prioritized fixes |
+| [`commands/`](commands/) | Six direct prompts for brand direction, logos, palettes, visual systems, UI library selection and audits. | You need a focused task with clear inputs and a quality checklist. |
+| [`workflows/`](workflows/) | Staged guides for logo design, UI/UX, branding, social content and website redesign. | The work has multiple phases, reviews or handoffs. |
+| [`knowledge-base/`](knowledge-base/) | Video references, skill index, library decision tree and anti-slop criteria. | You need design context, selection criteria or source attribution. |
+| [`tutorials/`](tutorials/) | Practical guidance for Cook, Impeccable and Taste Skill. | You are evaluating an optional external skill or need a manual fallback. |
+| [`templates/`](templates/) | Canonical structure for agent-facing commands. | You are adding a new prompt to the pack. |
+| Repository root | Bash and Windows installers, manifest, MCP example and license. | You are setting up or adapting the pack. |
 
-## Accessibility Expectations
+## Design workflow
 
-Accessibility is a design and testing concern throughout the work, not a final color check. Include keyboard-only operation, visible focus, meaningful names, semantic structure, contrast, zoom and responsive reflow in acceptance criteria. Use screen-reader or automated accessibility tooling when available, and interpret automated results alongside manual task testing. A single successful scan does not certify complete conformance.
+1. **Discover:** Clarify the audience, problem, requirements and constraints.
+2. **Reference:** Inspect visual examples and record the principles worth learning from them.
+3. **Explore:** Offer distinct art directions or concepts before committing to implementation.
+4. **Build:** Implement approved decisions in small, reviewable steps.
+5. **Validate:** Check the real interface for keyboard access, contrast, responsive behavior and task completion.
+6. **Handoff:** Deliver the source, usage notes, test evidence and open issues.
 
-For color decisions, test actual foreground/background pairs, including hover, focus, disabled and error states. For motion, provide a reduced-motion alternative. For generated visual assets, check text alternatives and ensure decorative content does not obscure controls or information.
+Start with [`/brand-master`](commands/brand-master.md) for a broad brand or interface project, or choose a task-specific prompt from the [`commands/`](commands/) directory.
 
-## Reference Use and Intellectual Property
+## MCP setup
 
-Use references to understand transferable principles such as density, alignment, tone and hierarchy. Do not reproduce another company's logo, distinctive artwork or exact page composition. Confirm usage rights for fonts, photographs, icons, illustrations and generated outputs. Preserve source attribution and license notes with deliverables when required.
+[`mcp-config.json`](mcp-config.json) is a JSON-shaped example with entries for `mobbin`, `higgsfield`, `inspo` and `awards`. Connection values are intentionally `REPLACE_ME`. Obtain verified provider instructions and credentials before enabling a server. MCP configuration formats differ between clients, so adapt the example rather than copying it blindly. Never commit secrets.
 
-## Installer Behavior
+## Quality principles
 
-The Bash and Windows installers copy packaged prompts and reference files into the selected target. Existing files are skipped by default. With `--force`, the installer creates timestamped backups before replacing a file. Preview first and inspect the target path carefully. The installer does not configure MCP credentials, alter application settings or execute external skill installs.
+- **Taste over templates:** Tie layout, type and color choices to the product and its audience.
+- **References over vague adjectives:** Describe what a reference does; do not copy its protected expression.
+- **Accessibility throughout:** Check contrast, keyboard operation, focus states, zoom and reduced motion.
+- **Real content over placeholders:** Use realistic copy to test hierarchy and responsive behavior.
+- **Iterate with evidence:** Ask for specific feedback, fix observed issues and retest.
+- **No false claims:** Do not report tests, tool support, package identities or compliance checks that have not been verified.
 
-The manifest is the source of truth for file names and targets when `jq` is available. A small embedded file list supports Bash installations when `jq` is absent. If you add a package file, update the manifest and the fallback list in both installers, then test both paths where possible. Keep paths relative and review changes to installation targets.
+See [`anti-slop-ban-list.md`](knowledge-base/anti-slop-ban-list.md) for concrete visual patterns to question and alternatives to consider.
 
-## Troubleshooting
+## Installer options
 
-| Symptom | Likely cause | What to do |
-|---|---|---|
-| Installer reports a missing source file | Manifest and repository contents differ | Check the filename and directory, then update the manifest and fallback list together. |
-| Existing command is skipped | Destination already contains a file | Review the file; use `--force` only when replacement is intended. |
-| A skill command contains `TODO/VERIFY` | Package identity is not verified | Do not execute it; consult the maintainer before changing the index. |
-| Agent does not discover installed prompts | Its command discovery convention differs | Consult the current agent documentation and copy or link prompts to its supported location. |
-| Contrast or layout is uncertain | Actual pair or viewport was not checked | Test real content at target sizes with appropriate tools. |
-| MCP server does not start | Values are placeholders or schemas differ | Obtain verified provider settings and adapt to the client's configuration format. |
+| Option | Behavior |
+|---|---|
+| `--dir <path>` | Select the destination directory. Defaults to the current working directory. |
+| `--dry-run` | Show the copy plan without creating or changing files. |
+| `--force` | Back up existing files with a timestamp before replacing them. |
+| `--no-skills` | Suppress the external skill install-command listing. |
+
+The installer copies commands into `.commands/`, workflows into `.workflows/`, and references and tutorials into `.skills/`. It does not configure an editor, write credentials or install external skills. Package handles remain unverified in the skill index; do not run placeholder install strings.
+
+## Using the pack across tools
+
+Start from the same Markdown source in this repository, then load or paste the relevant prompt using the client’s own supported workflow. Keep the pack files as the source of truth so edits do not drift between copies.
+
+For project-specific rules, select only the files relevant to the task. A brand strategy session may need `brand-master.md` and the anti-slop guide; a focused accessibility review may need `audit.md` alone. Provide the agent with the project files and context it is allowed to inspect.
+
+The VS Code badge identifies VS Code as a target editing environment, not a separate agent runtime. Actual command behavior depends on the coding agent extension installed in VS Code. The current installer does not create extension-specific configuration files.
+
+Badges at the top show repository metadata and intended client targets. A target badge does not certify native integration, test coverage or endorsement by that product's vendor. Check the compatibility notes above before relying on automatic command discovery.
 
 ## Contributing
 
-Contribute focused improvements with reproducible examples. Keep prompts actionable, add manual fallbacks for external skills, distinguish verified facts from assumptions, and preserve accessible and responsive defaults. Validate Markdown frontmatter, JSON syntax and installer preview behavior before proposing changes. Do not add fabricated package names, URLs, credentials or test results.
+Contribute focused improvements with reproducible examples. When adding a client adapter, document its supported product and version, destination paths, fallback behavior and validation steps. Keep user credentials and client-specific private data out of the repository.
 
-Before sharing a change, review the diff for secrets and client data. Confirm every manifest path exists, test a preview against a disposable target, and note platform limitations. Keep project-specific credentials outside this repository. If a skill package becomes verified, record its trustworthy source and install string in the index and manifest.
+Before submitting a change, check the manifest and installer lists, parse both JSON files, run the available installer preview, and note which tests were actually performed. Do not invent external package identifiers or claim unsupported native integrations.
 
-## Release Checklist
+## License
 
-1. Review the repository diff and confirm that no private information or secrets are present.
-2. Parse `MANIFEST.json` and `mcp-config.json` with a JSON parser.
-3. Check installer syntax and preview against a disposable target.
-4. Confirm README relative links resolve from the repository root.
-5. Verify every external skill source before replacing its unverified marker.
-6. Test a representative command and workflow with the intended agent.
-7. Record real test results, environment and limitations in release notes.
-
-## Repository Layout
-
-The root contains the installer, manifest, MCP example, license and this guide. `commands/` holds agent-facing prompts. `workflows/` contains staged project processes. `knowledge-base/` captures rationale and references. `templates/` defines reusable structure. `tutorials/` explains safe adoption.
-
-Installed files are placed into hidden agent-oriented folders under the selected target; source folders remain unchanged. To remove an installed file, inspect it and remove it manually after confirming it has no local modifications. No uninstall script is provided, and no files are deleted by the installer.
+Released under the [MIT License](LICENSE).
