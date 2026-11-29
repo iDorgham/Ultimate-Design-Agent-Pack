@@ -9,6 +9,8 @@ applies-to:
 
 # Complete Branding Project — 10 Phases
 
+For a small identity task, use only the relevant phases. For a full project, carry the brief, references, selected direction, review evidence, and delivery status in `templates/project-record.md`; see `workflows/production-routing.md` for skill routing and `knowledge-base/art-direction.md` for concept development.
+
 ## Step 1: Positioning
 
 **Goal:** Define audience, category and differentiated value. **Actions:** Gather evidence, interview stakeholders, articulate alternatives and proof. **Prompt to paste:** “Draft a positioning statement from supplied facts; flag unsupported claims.” **Exit criteria:** Decision-makers approve positioning and evidence.

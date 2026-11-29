@@ -35,7 +35,7 @@ Framework-neutral documentation → Docusaurus
 ```
 
 2. Compare shortlisted approaches for framework fit, components required, keyboard/accessibility behavior, customization model, maintenance, licensing, bundle impact and migration cost. Measure output rather than asserting generic bundle-size figures.
-3. Apply this embedded ban list: do not default to beige/cream surfaces, purple-blue gradients, Inter-only typography, three identical feature cards, emoji icons, unstyled rounded/shadow defaults, placeholder copy, centered-everything layouts, generic team high-five stock photos, or gaussian-blur blobs as the sole visual idea. Reject low-contrast text, arbitrary animation, desktop-only composition, fake controls, and library defaults without brand adaptation. For every rejection, explain a purposeful alternative.
+3. Evaluate common defaults such as repeated cards, stock images, gradients, typefaces and decorative effects against the brief. Keep them when they serve the content and audience. Flag low contrast, inaccessible motion, broken responsive behavior and unlabelled nonfunctional controls; explain and test a suitable alternative.
 4. Select exactly one recommendation. Give one concise paragraph explaining why it best fits constraints, then list rejected alternatives and the specific trade-off behind each.
 5. Identify one thin-slice prototype and validation test before broad adoption. Include an accessible keyboard path and a representative responsive screen.
 

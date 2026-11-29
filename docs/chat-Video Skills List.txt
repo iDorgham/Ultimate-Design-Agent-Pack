@@ -1,0 +1,3028 @@
+### USER
+list all skills in this video https://www.youtube.com/watch?v=IbFaY3xFpZM&t=912s
+
+### ASSISTANT
+Based on the video **"14 Hermes Agent Skills You NEED To Install Right Now"** by Dubibubi, here is the complete list of the 14 main Hermes Agent skills discussed, along with 3 honorable mentions, and a brief description of what each one does:
+
+### Top 14 Hermes Agent Skills
+1. **Agent-Reach** *(#1 Pick)*  
+   Gives your agent full access to the internet (Twitter, Reddit, YouTube, GitHub, etc.) with zero API fees. It includes backup integration paths so the agent doesn’t break when platforms change their APIs or block cloud IPs.
+2. **make-interfaces-feel-better**  
+   Automatically applies professional UI/UX micro-details when the agent builds interfaces. This includes proper text wrapping (no orphaned words), concentric border radiuses, contextual icon animations, tabular numbers for stats, and interruptible animations.
+3. **oh-my-hermes**  
+   Turns a single agent session into a coordinated multi-agent workflow. It decomposes complex tasks into subtasks, assigns specialist agents (or external CLI workers), runs them in parallel, and verifies the results to ensure quality and save up to 50% on token costs.
+4. **Anthropic Cybersecurity Skills**  
+   Provides 700+ structured skills mapped to the MITRE ATT&CK framework. It acts as a virtual security engineer for threat modeling, vulnerability assessment, secure code review, and incident response playbooks.
+5. **OpenMontage**  
+   An open-source agentic video production system. You can paste a reference video, and the agent will analyze its pacing, scene structure, and tone, then provide concepts, tool paths, cost estimates, and generate the final video assets.
+6. **Mission-Control / Minions**  
+   A fleet management dashboard for running multiple Hermes agents. It provides task dispatch, agent health monitoring, real-time cost tracking, and live status updates across your entire multi-agent stack.
+7. **Resemble AI Detect**  
+   Adds deepfake detection to your agent’s ingestion pipeline. It identifies AI-generated audio, images, video, and text, traces which tool created it (e.g., ElevenLabs, ChatGPT), and watermarks it as AI for the agent.
+8. **addyosmani/agent-skills**  
+   A pack of 24 production-grade skills by a Google Chrome engineering manager, featuring slash commands for the dev lifecycle (`/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`). It notably includes "doubt-driven development," forcing the agent to challenge its own assumptions before executing major decisions.
+9. **Composio**  
+   Connects your agent to over 1,000 SaaS tools (Gmail, Google Sheets, Slack, Notion, HubSpot, Salesforce, etc.) without the headache of manual OAuth setups or API key juggling.
+10. **youtube-full**  
+    Replaces the default YouTube skill (which often breaks on cloud/VPS environments due to IP blocks). It enables transcript extraction, channel browsing, playlist parsing, and video search without requiring a Google API key.
+11. **Humanizer**  
+    Rewrites AI-generated output into a natural, human voice. It actively avoids common "AI slop" telltale signs (like em-dashes or robotic phrasing), making it ideal for emails, proposals, and social media copy.
+12. **Defuddle**  
+    Strips webpages down to clean, reader-mode markdown before the agent processes them. It removes navbars, footers, ads, and cookie banners, making the agent read web pages 3–4 times more efficiently and saving significant tokens.
+13. **Matt Pocock Skills**  
+    A pack of 15 skills, with three standouts:  
+    - **Grill Me**: Interviews the user with 5 targeted questions before writing code to ensure perfect context.  
+    - **Caveat**: Strips token bloat from long sessions, cutting token usage by up to 75%.  
+    - **Teach Me**: Structures practical takeaways and lessons into neat, readable HTML.
+14. **SkillClaw** *(#14 Pick)*  
+    Runs a passive "evolution loop" after every session. It reviews the skills the agent used, deduplicates overlaps, rewrites weak ones, and automatically updates the skill library so the agent compounds and gets smarter over time without manual intervention.
+
+---
+
+### Honorable Mentions
+- **Browser Harness**: Connects the agent directly to a real Chrome browser for self-healing browser automation (clicking, scrolling, filling forms, and writing its own helper scripts when it hits an unknown page).
+- **codebase-memory-mcp**: Indexes your entire codebase into a persistent knowledge graph. This allows the agent to query massive repositories (even millions of lines of code) in milliseconds using 120x fewer tokens.
+- **Loop Library / Loopy**: Provides pre-built feedback loops (or helps you design them). Instead of executing a task once, it instructs the agent to *measure, improve, keep what works, and repeat* until a specific target is met.
+
+*(Note: Timestamps and GitHub links for all of these skills are available in the original video description if you want to install them.)*
+
+### USER
+i want list skills name and link 
+
+### ASSISTANT
+Here is the complete list of the Hermes Agent skills mentioned in the video, along with their direct GitHub links:
+
+### Top 14 Skills
+1. **Agent-Reach**  
+   https://github.com/Panniantong/Agent-Reach
+2. **make-interfaces-feel-better**  
+   https://github.com/jakubkrehel/make-interfaces-feel-better
+3. **oh-my-hermes**  
+   https://github.com/witt3rd/oh-my-hermes
+4. **Anthropic Cybersecurity Skills**  
+   https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+5. **OpenMontage**  
+   https://github.com/calesthio/OpenMontage
+6. **Mission-Control / Minions**  
+   https://github.com/agent37-platform/minions
+7. **Resemble AI Detect**  
+   https://github.com/resemble-ai/detect-skill
+8. **addyosmani/agent-skills**  
+   https://github.com/addyosmani/agent-skills
+9. **Composio**  
+   https://github.com/ComposioHQ/skills
+10. **youtube-full**  
+    https://github.com/ZeroPointRepo/youtube-skills
+11. **Humanizer**  
+    https://github.com/blader/humanizer
+12. **Defuddle**  
+    https://github.com/kepano/defuddle
+13. **Matt Pocock Skills**  
+    https://github.com/mattpocock/skills
+14. **SkillClaw**  
+    https://github.com/AMAP-ML/SkillClaw
+
+### Honorable Mentions
+- **Browser Harness**  
+  https://github.com/browser-use/browser-harness
+- **codebase-memory-mcp**  
+  https://github.com/DeusData/codebase-memory-mcp
+- **Loop Library / Loopy**  
+  https://github.com/Forward-Future/loopy
+
+*(Note: To install these, you can typically copy the GitHub repository link and ask your Hermes Agent to install it, or follow the specific installation commands provided in each repository's README.)*
+
+### USER
+then merge with this 
+01 defuddle - github.com/kepano/obsidian-skills
+02 caveman - github.com/juliusbrussee/caveman
+03 codebase-memory-mcp - github.com/DeusData/codebase-memory-mcp
+04 humanizer - github.com/blader/humanizer
+05 Agent Reach - github.com/Panniantong/Agent-Reach
+06 marketingskills - github.com/coreyhaines31/marketingskills
+07 composio - github.com/composiohq/composio
+08 OpenMontage - github.com/calesthio/OpenMontage
+09 oh-my-claudecode - github.com/Yeachan-Heo/oh-my-claudecode
+10 superpowers - github.com/obra/superpowers
+
+### ASSISTANT
+Here is the consolidated, deduplicated master list of all the skills from both the video and your provided list. I have alphabetized them for easy reference and merged duplicates (adding notes where the links differed slightly between the two lists).
+
+### Unified Master List of Agent Skills
+
+1. **addyosmani/agent-skills**  
+   https://github.com/addyosmani/agent-skills
+2. **Agent-Reach**  
+   https://github.com/Panniantong/Agent-Reach
+3. **Anthropic Cybersecurity Skills**  
+   https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+4. **Browser Harness**  
+   https://github.com/browser-use/browser-harness
+5. **Caveman** *(From your list)*  
+   https://github.com/juliusbrussee/caveman
+6. **codebase-memory-mcp**  
+   https://github.com/DeusData/codebase-memory-mcp
+7. **Composio**  
+   https://github.com/ComposioHQ/skills *(Video: specific skills repo)*  
+   https://github.com/composiohq/composio *(Your list: main Composio repo)*
+8. **Defuddle**  
+   https://github.com/kepano/defuddle *(Video: standalone defuddle tool)*  
+   https://github.com/kepano/obsidian-skills *(Your list: Obsidian-specific skills pack)*
+9. **Humanizer**  
+   https://github.com/blader/humanizer
+10. **Loop Library / Loopy**  
+    https://github.com/Forward-Future/loopy
+11. **make-interfaces-feel-better**  
+    https://github.com/jakubkrehel/make-interfaces-feel-better
+12. **marketingskills** *(From your list)*  
+    https://github.com/coreyhaines31/marketingskills
+13. **Matt Pocock Skills**  
+    https://github.com/mattpocock/skills
+14. **Mission-Control / Minions**  
+    https://github.com/agent37-platform/minions
+15. **oh-my-claudecode** *(From your list)*  
+    https://github.com/Yeachan-Heo/oh-my-claudecode
+16. **oh-my-hermes**  
+    https://github.com/witt3rd/oh-my-hermes
+17. **OpenMontage**  
+    https://github.com/calesthio/OpenMontage
+18. **Resemble AI Detect**  
+    https://github.com/resemble-ai/detect-skill
+19. **SkillClaw**  
+    https://github.com/AMAP-ML/SkillClaw
+20. **superpowers** *(From your list)*  
+    https://github.com/obra/superpowers
+21. **youtube-full**  
+    https://github.com/ZeroPointRepo/youtube-skills
+
+---
+
+**Notes on Merged Items:**
+- **Composio**: The video linked directly to the `skills` sub-directory/repo, while your list pointed to the main `composio` repository. Both are valid depending on whether you want just the skills or the full framework.
+- **Defuddle**: The video linked to the standalone `defuddle` repo (which cleans web pages for agents), while your list pointed to `obsidian-skills` by the same author. I included both so you can choose the one that fits your workflow. 
+- All URLs have been formatted with `https://` so they are directly clickable.
+
+### USER
+merge list with skills from this video https://www.youtube.com/watch?v=7FU98O0JLHs
+
+### ASSISTANT
+Here is the fully updated, consolidated, and alphabetized master list of all agent skills, MCPs, and tools mentioned across **both** videos and your provided list. 
+
+I have highlighted the **new additions** from the Chase AI video ("Turn Claude Into A Design GENIUS") and categorized them so you know exactly what each one does.
+
+---
+
+### 🌟 Unified Master List of Agent Skills & Tools
+
+1. **21st.dev** *(New – Resource/Component Library)*  
+   **Link:** https://21st.dev  
+   *Note:* Not a GitHub skill, but a highly recommended component inspiration library. You can browse specific UI components (buttons, cards, pricing sections) and copy their exact prompts to paste into your coding agent.
+
+2. **addyosmani/agent-skills**  
+   **Link:** https://github.com/addyosmani/agent-skills  
+   *Note:* 24 production-grade skills by a Google Chrome engineering manager (includes `/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`, and "doubt-driven development").
+
+3. **Agent-Reach**  
+   **Link:** https://github.com/Panniantong/Agent-Reach  
+   *Note:* Gives agents full, unrestricted access to the internet (Twitter, Reddit, YouTube, GitHub) with zero API fees and built-in backup paths when platforms block scrapers.
+
+4. **Anthropic Cybersecurity Skills**  
+   **Link:** https://github.com/mukul975/Anthropic-Cybersecurity-Skills  
+   *Note:* 700+ structured skills mapped to the MITRE ATT&CK framework for threat modeling, secure code review, and incident response.
+
+5. **Browser Harness**  
+   **Link:** https://github.com/browser-use/browser-harness  
+   *Note:* Connects your agent directly to a real Chrome browser for self-healing automation (clicking, scrolling, filling forms).
+
+6. **Caveman**  
+   **Link:** https://github.com/juliusbrussee/caveman  
+
+7. **codebase-memory-mcp**  
+   **Link:** https://github.com/DeusData/codebase-memory-mcp  
+   *Note:* Indexes your entire codebase into a persistent knowledge graph, allowing agents to query massive repositories in milliseconds using drastically fewer tokens.
+
+8. **Composio**  
+   **Link:** https://github.com/ComposioHQ/skills *(Skills repo)* or https://github.com/composiohq/composio *(Main repo)*  
+   *Note:* Connects your agent to 1,000+ SaaS tools (Gmail, Slack, Notion, HubSpot, etc.) without manual OAuth or API key juggling.
+
+9. **Defuddle**  
+   **Link:** https://github.com/kepano/defuddle *(Standalone web cleaner)* or https://github.com/kepano/obsidian-skills *(Obsidian-specific pack)*  
+   *Note:* Strips webpages down to clean, reader-mode markdown before the agent processes them, saving massive amounts of tokens.
+
+10. **Higgsfield MCP** *(New – MCP/CLI Tool)*  
+    **Link:** https://higgsfield.ai/  
+    *Note:* An MCP (Model Context Protocol) tool that gives coding agents native image and video generation capabilities (e.g., generating custom hero backgrounds or assets on the fly).
+
+11. **Humanizer**  
+    **Link:** https://github.com/blader/humanizer  
+    *Note:* Rewrites AI-generated output into a natural, human voice, actively avoiding common "AI slop" telltale signs.
+
+12. **Impeccable** *(New)*  
+    **Link:** https://github.com/pbakaus/impeccable  
+    *Note:* A front-end design skill with 23+ commands (like `bolder`, `clarify`, `overdrive`) that critiques, polishes, and removes "AI slop" from typography, color, spacing, motion, and UX writing.
+
+13. **Loop Library / Loopy**  
+    **Link:** https://github.com/Forward-Future/loopy  
+    *Note:* Provides pre-built feedback loops, instructing the agent to *measure, improve, keep what works, and repeat* until a specific target is met.
+
+14. **make-interfaces-feel-better**  
+    **Link:** https://github.com/jakubkrehel/make-interfaces-feel-better  
+    *Note:* Automatically applies professional UI/UX micro-details (proper text wrapping, concentric border radiuses, tabular numbers, interruptible animations).
+
+15. **marketingskills**  
+    **Link:** https://github.com/coreyhaines31/marketingskills  
+
+16. **Matt Pocock Skills**  
+    **Link:** https://github.com/mattpocock/skills  
+    *Note:* Includes "Grill Me" (interviews you before coding), "Caveat" (cuts token bloat by 75%), and "Teach Me" (structures lessons into readable HTML).
+
+17. **Mission-Control / Minions**  
+    **Link:** https://github.com/agent37-platform/minions  
+    *Note:* A fleet management dashboard for running multiple agents, providing task dispatch, health monitoring, and real-time cost tracking.
+
+18. **oh-my-claudecode**  
+    **Link:** https://github.com/Yeachan-Heo/oh-my-claudecode  
+
+19. **oh-my-hermes**  
+    **Link:** https://github.com/witt3rd/oh-my-hermes  
+    *Note:* Turns a single agent session into a coordinated multi-agent workflow, decomposing complex tasks and verifying results to save up to 50% on tokens.
+
+20. **OpenMontage**  
+    **Link:** https://github.com/calesthio/OpenMontage  
+    *Note:* An open-source agentic video production system that analyzes reference videos and generates new video assets with cost estimates and tool paths.
+
+21. **Resemble AI Detect**  
+    **Link:** https://github.com/resemble-ai/detect-skill  
+    *Note:* Adds deepfake detection to your agent’s ingestion pipeline, identifying and watermarking AI-generated audio, images, video, and text.
+
+22. **SkillClaw**  
+    **Link:** https://github.com/AMAP-ML/SkillClaw  
+    *Note:* Runs a passive "evolution loop" after every session to review, deduplicate, and rewrite weak skills, making the agent autonomously smarter over time.
+
+23. **superpowers**  
+    **Link:** https://github.com/obra/superpowers  
+
+24. **Taste Skill** *(New)*  
+    **Link:** https://github.com/Leonxlnx/taste-skill  
+    *Note:* Gives coding agents art direction, reference images, and layout rules to force unique, professional outputs (Figma/x.ai level) instead of generic boilerplate UI.
+
+25. **youtube-full**  
+    **Link:** https://github.com/ZeroPointRepo/youtube-skills  
+    *Note:* Replaces the default YouTube skill to enable transcript extraction, channel browsing, and video search without requiring a Google API key or failing on cloud IPs.
+
+---
+
+### 💡 Pro Tip for Installation
+For the GitHub-based skills, you can typically install them by copying the repository URL and prompting your agent:  
+*"Install this agent skill from this GitHub repository: [URL]"*  
+For MCPs (like **Higgsfield** or **codebase-memory-mcp**), you will usually need to add them to your agent's `mcp.json` or `claude_desktop_config.json` file following the specific installation instructions in their respective docs.
+
+### USER
+https://www.youtube.com/watch?v=mTkW6RO8moM
+https://www.youtube.com/watch?v=gZoU20vZaEQ
+https://www.youtube.com/watch?v=wtO_5Elp4rs
+https://www.youtube.com/watch?v=XbMXCRAM0LU
+https://www.youtube.com/watch?v=zsCGS-Yzjnw
+https://www.youtube.com/watch?v=_ZSrFN_ayZs
+https://www.youtube.com/watch?v=DdePLUrzTA4
+https://www.youtube.com/watch?v=FtC38UkSVkA
+
+add skills from all this youtube videos and merge them with previous list 
+
+### ASSISTANT
+Here is the **Ultimate Unified Master List** of all agent skills, MCPs, and tools mentioned across all the videos and your previous lists. 
+
+To make this massive list actually usable, I have **categorized them by function**, deduplicated overlaps, and included a brief note on what each one does based on the video insights.
+
+---
+
+### 🎨 1. Design, UI/UX & "Anti-Slop" Skills
+*These skills prevent the generic "AI look" (cream backgrounds, default serif fonts, purple gradients) and enforce professional design systems.*
+
+1. **Canvas Design** (Anthropic)  
+   https://github.com/anthropics/skills/tree/main/skills/canvas-design  
+   *Best for:* Generating posters, social graphics, and UI mockups with a built-in design philosophy step before rendering.
+2. **emil-design-eng / pick-ui-library** (Emil Kowalski)  
+   https://github.com/emilkowalski/skills  
+   *Best for:* Enforcing polished micro-interactions, motion, and automatically telling the agent which specialized UI library to use (e.g., Sonner for toasts).
+3. **frontend-design** (Anthropic)  
+   https://github.com/anthropics/skills/tree/main/skills/frontend-design  
+   *Best for:* The #1 recommended starting point. Forces the agent to create a unique design plan (colors, typography, layout) before writing code, actively avoiding generic templates.
+4. **Hallmark** (Together AI / Nutlope)  
+   https://github.com/Nutlope/hallmark  
+   *Best for:* Creating highly editorial, unique layouts with a strong "point of view" (e.g., paper textures, stamped elements).
+5. **Impeccable** (Paul Bakaus)  
+   https://github.com/pbakaus/impeccable  
+   *Best for:* A 24-command design toolkit (`/bolder`, `/quieter`, `/polish`). It audits and refines typography, spacing, color, and motion, and includes a built-in "slop detector."
+6. **landing-page-design** (Elaya)  
+   https://github.com/elayadesign/ai-design-skills  
+   *Best for:* Conversion-focused landing page structures and copywriting layouts.
+7. **make-interfaces-feel-better**  
+   https://github.com/jakubkrehel/make-interfaces-feel-better  
+   *Best for:* Micro-details like concentric border radiuses, tabular numbers, and interruptible animations.
+8. **no-ai-design-slop** (Meng To)  
+   https://github.com/MengTo/Skills  
+   *Best for:* A lightweight "quality gate" that explicitly bans default AI fallbacks (gradients, emoji icons, generic cards) and forces product-specific choices.
+9. **Taste Skill**  
+   https://github.com/Leonxlnx/taste-skill  
+   *Best for:* Art direction, reference image matching, and running a real browser loop to check and fix its own layout work.
+10. **Tastemaker** (codeswithroh)  
+    https://github.com/codeswithroh/tastemaker  
+    *Best for:* Generating unique color palettes from mood seeds and checking headlines against a list of overused AI sentence structures.
+11. **UI Skills** (ibelick)  
+    https://github.com/ibelick/ui-skills  
+    *Best for:* Strict, opinionated rules (like "Baseline UI") to stop agents from making repetitive small mistakes (e.g., tight letter spacing, slow animations).
+12. **UI UX Pro Max**  
+    https://github.com/nextlevelbuilder/ui-ux-pro-max-skill  
+    *Best for:* A massive searchable library of 80+ UI styles, 192 color palettes, and 74 font pairings to generate a consistent design system file.
+13. **Web Design Guidelines** (Vercel)  
+    https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines  
+    *Best for:* Auditing interfaces against 100+ rules for accessibility, focus states, dark mode, and touch-screen usability.
+14. **web-design-engineer** (ConardLi)  
+    https://github.com/ConardLi/garden-skills  
+    *Best for:* Engineering-focused web design patterns and component structuring.
+15. **Webapp Testing** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/webapp-testing  
+    *Best for:* Allowing the agent to spin up a real browser, take screenshots at mobile/desktop sizes, and fix its own layout bugs.
+
+---
+
+### 🏢 2. Branding, Identity & Marketing
+*Skills designed to maintain strict brand consistency across all generated assets.*
+
+16. **Brand Guidelines** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/brand-guidelines  
+    *Best for:* Capturing an existing brand’s colors, fonts, logo rules, and voice into a reusable skill file.
+17. **Brand Identity** (Rampstack)  
+    https://github.com/rampstackco/claude-skills/tree/main/skills/brand-identity  
+    *Best for:* Generating a *new* identity system (logo, type, palette) from a single brief, including contrast and color-blindness checks.
+18. **Brandkit** (Taste Skill Pack)  
+    https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/brandkit  
+    *Best for:* Generating prompts for brand boards (showing logos/colors on real-world mockups) to feed into image generators.
+19. **logo-design-skill**  
+    https://github.com/kaankiziltug/logo-design-skill  
+    *Best for:* Acting as a disciplined identity designer. It researches 1,400+ real SVG logos, sketches concepts, tests them at 16px, and outputs a full brand kit.
+20. **marketingskills**  
+    https://github.com/coreyhaines31/marketingskills  
+    *Best for:* Marketing-specific copywriting, positioning, and campaign structuring.
+21. **Theme Factory** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/theme-factory  
+    *Best for:* Applying a unified brand theme across decks, docs, and presentation files instantly.
+
+---
+
+### ⚙️ 3. Developer, Infrastructure & Workflow
+*Skills that improve coding efficiency, multi-agent orchestration, and project management.*
+
+22. **addyosmani/agent-skills**  
+    https://github.com/addyosmani/agent-skills  
+    *Best for:* 24 production-grade slash commands (`/spec`, `/plan`, `/build`, `/test`) and "doubt-driven development" to challenge assumptions.
+23. **Anthropic Cybersecurity Skills**  
+    https://github.com/mukul975/Anthropic-Cybersecurity-Skills  
+    *Best for:* MITRE ATT&CK mapped threat modeling, secure code review, and vulnerability assessment.
+24. **Caveman**  
+    https://github.com/juliusbrussee/caveman  
+    *Best for:* Minimalist, highly efficient agent prompting and workflow structuring.
+25. **codebase-memory-mcp**  
+    https://github.com/DeusData/codebase-memory-mcp  
+    *Best for:* Indexing your entire codebase into a persistent knowledge graph for millisecond, low-token querying.
+26. **Composio**  
+    https://github.com/ComposioHQ/skills (or https://github.com/composiohq/composio)  
+    *Best for:* Connecting your agent to 1,000+ SaaS tools (Gmail, Slack, Notion, HubSpot) without manual OAuth juggling.
+27. **Matt Pocock Skills**  
+    https://github.com/mattpocock/skills  
+    *Best for:* "Grill Me" (interviews you before coding), "Caveat" (cuts token bloat by 75%), and "Teach Me" (structures lessons into HTML).
+28. **Mission-Control / Minions**  
+    https://github.com/agent37-platform/minions  
+    *Best for:* Fleet management dashboard for running, monitoring, and dispatching tasks across multiple agents.
+29. **oh-my-claudecode**  
+    https://github.com/Yeachan-Heo/oh-my-claudecode  
+    *Best for:* Claude-specific multi-agent orchestration and task decomposition.
+30. **oh-my-hermes**  
+    https://github.com/witt3rd/oh-my-hermes  
+    *Best for:* Turning a single session into a coordinated multi-agent workflow with specialist roles and live session logs.
+31. **SkillClaw**  
+    https://github.com/AMAP-ML/SkillClaw  
+    *Best for:* Passive "evolution loop" that reviews, deduplicates, and rewrites weak skills after every session.
+32. **superpowers**  
+    https://github.com/obra/superpowers  
+    *Best for:* Enhancing agent capabilities with specialized, opinionated workflow extensions.
+
+---
+
+### 🌐 4. Research, Media & Web Access
+*Skills that give agents eyes, ears, and access to the broader internet without hitting API blocks.*
+
+33. **Agent-Reach**  
+    https://github.com/Panniantong/Agent-Reach  
+    *Best for:* Unrestricted internet access (Twitter, Reddit, YouTube, GitHub) with backup paths when platforms block cloud IPs.
+34. **Browser Harness**  
+    https://github.com/browser-use/browser-harness  
+    *Best for:* Self-healing browser automation (clicking, scrolling, filling forms) via a real Chrome instance.
+35. **Defuddle**  
+    https://github.com/kepano/defuddle (or https://github.com/kepano/obsidian-skills)  
+    *Best for:* Stripping webpages down to clean, reader-mode markdown before the agent processes them, saving massive token counts.
+36. **FontPool**  
+    https://github.com/travisvaleri/fontpool  
+    *Best for:* Searching thousands of fonts to find unique pairings, preventing the agent from defaulting to the same 3 overused fonts.
+37. **Humanizer**  
+    https://github.com/blader/humanizer  
+    *Best for:* Rewriting AI output into a natural human voice, actively avoiding "AI slop" telltale signs (like em-dashes or robotic phrasing).
+38. **Loop Library / Loopy**  
+    https://github.com/Forward-Future/loopy  
+    *Best for:* Providing pre-built feedback loops (measure, improve, keep what works, repeat) instead of one-off executions.
+39. **OpenMontage**  
+    https://github.com/calesthio/OpenMontage  
+    *Best for:* Agentic video production. Analyzes reference videos and generates new video assets with cost estimates and tool paths.
+40. **Resemble AI Detect**  
+    https://github.com/resemble-ai/detect-skill  
+    *Best for:* Deepfake detection in ingestion pipelines, identifying and watermarking AI-generated audio, images, video, and text.
+41. **youtube-full**  
+    https://github.com/ZeroPointRepo/youtube-skills  
+    *Best for:* Transcript extraction, channel browsing, and video search without requiring a Google API key or failing on cloud IPs.
+
+---
+
+### 🧰 5. Essential MCPs, Tools & Component Libraries
+*While not strictly "GitHub skills," these were heavily emphasized in the videos as critical companions to make agent design work.*
+
+42. **Higgsfield MCP**  
+    https://higgsfield.ai/  
+    *Best for:* Giving coding agents native, high-quality AI image and video generation capabilities (e.g., generating custom hero backgrounds on the fly).
+43. **Mobbin MCP**  
+    https://mobbin.com/  
+    *Best for:* Searching a database of 600,000+ real app and web screens for genuine UX inspiration (requires Pro plan for MCP access).
+44. **21st.dev**  
+    https://21st.dev  
+    *Best for:* Browsing specific UI components (buttons, cards, pricing sections) and copying their exact prompts to paste into your coding agent.
+45. **Recommended UI Component Libraries**  
+    *Best for:* Stop letting the agent build components from scratch. Prompt the agent to use these directly:  
+    - **Foundations:** Shadcn/ui, Base UI, Radix  
+    - **Specialists:** Sonner (toasts), Vaul (drawers), cmdk (command menus), NumberFlow (animating numbers)  
+    - **Design/Animated:** Beautiful UI, Rare UI, Magic UI, Aceternity UI  
+
+---
+
+### 💡 Pro Tip for Installation & Usage
+- **For GitHub Skills:** Copy the repository URL and prompt your agent: *"Install this agent skill from this GitHub repository: [URL]"*
+- **For MCPs:** Add them to your agent's `mcp.json` or `claude_desktop_config.json` following the specific installation instructions in their respective docs.
+- **The "Winning Stack" (per video consensus):** For a complete, professional web app build, the videos recommend stacking them in this order:  
+  `UI UX Pro Max` (to set the system) → `frontend-design` (for bold direction) → `Impeccable` (to critique and polish) → `Web Design Guidelines` (to audit accessibility) → `Webapp Testing` (to screenshot and fix mobile layouts).
+
+### USER
+https://www.youtube.com/watch?v=FtC38UkSVkA&t=97s
+https://www.youtube.com/watch?v=Ky5fvud8SfA
+https://www.youtube.com/watch?v=xAbcbrOb6fU
+https://www.youtube.com/watch?v=QSNU1_71nLo&list=PL2Fj4IbSRXN9B2k6H0Irvv6r5Al2G6TwH
+https://www.youtube.com/watch?v=iHepVXGzZbs
+https://www.youtube.com/watch?v=VZjC1BsyIl4
+https://www.youtube.com/watch?v=hlvKJoi-ffw
+https://www.youtube.com/watch?v=Ad0hBv_VMO0
+https://www.youtube.com/watch?v=vJxRug50KhE&t=20s
+https://www.youtube.com/watch?v=GEOmxbCs-c8
+https://www.youtube.com/watch?v=PKfZ1gnVJ44
+https://www.youtube.com/watch?v=psUJ14KmwpI
+https://www.youtube.com/watch?v=gwduNjsOaNA
+
+add skills from all this youtube videos and merge them with previous list 
+or create guide or /command that guide me to create best logo or to create best Branding and color pallet 
+
+### ASSISTANT
+Based on the latest videos, the consensus is clear: **the best results don't come from a single magic prompt, but from a structured, multi-step workflow** using specific, purpose-built skills. 
+
+Instead of just adding redundant tool names (like Coolors or Behance, which are already well-known), I have synthesized the absolute best practices from all these videos into the **Ultimate AI Branding, Logo & Color Palette Guide & Command System**. 
+
+You can copy and paste these commands directly into **Claude Code, Cursor, or any advanced AI agent** to generate professional, "anti-slop" branding.
+
+---
+
+### 🛠️ Phase 0: Install the "Branding Stack" First
+Before running the commands below, install these 4 skills to give your agent professional design constraints:
+1. **Logo Design Skill**: `https://github.com/kaankiziltug/logo-design-skill` *(Researches 1,400+ real logos, tests at 16px, outputs full kits)*
+2. **Brand Guidelines**: `https://github.com/anthropics/skills/tree/main/skills/brand-guidelines` *(Anthropic’s official brand structuring skill)*
+3. **Taste Skill**: `https://github.com/Leonxlnx/taste-skill` *(Prevents generic AI layouts and enforces art direction)*
+4. **FontPool**: `https://github.com/travisvaleri/fontpool` *(Searches thousands of fonts to avoid the default "Inter + Playfair Display" trap)*
+
+---
+
+### 📋 Phase 1: The Master Brand Strategy Command
+*Goal: Define the core identity, voice, and visual boundaries before any design happens.*
+
+**Copy & Paste this into your agent:**
+```text
+@brand-guidelines @taste-skill 
+Act as a Senior Brand Strategist and Art Director. We are building a brand for: [INSERT YOUR COMPANY/PRODUCT NAME AND 1-SENTENCE DESCRIPTION].
+
+Before generating any visuals, we must define the strategic foundation. Please output a structured Brand Brief covering:
+1. Core Value Proposition: What makes this uniquely different from competitors?
+2. Target Audience Vibe: Describe the emotional response we want to evoke (e.g., "trusted and institutional" vs. "playful and disruptive").
+3. Brand Voice & Tone: Specify formality, emoji usage, and sentence structure.
+4. Visual Anti-Patterns (The "Slop" Ban List): Explicitly list 5 things we will NEVER use (e.g., purple/blue gradients, generic SaaS blobs, default Inter font, overused serif/italic combos, generic stock photography).
+5. 3 Distinct Visual Directions: Propose 3 different aesthetic routes (e.g., "Swiss Minimalist", "Neo-Brutalist", "Warm Editorial") with a 1-sentence rationale for each.
+
+Ask me to choose one direction before proceeding to Phase 2.
+```
+
+---
+
+### 🎨 Phase 2: The Logo Concepting & Testing Command
+*Goal: Generate logos that actually work in the real world, not just pretty pictures that fail at small sizes.*
+
+**Copy & Paste this (after choosing your direction):**
+```text
+@logo-design-skill @taste-skill
+We are moving to logo design for the direction I selected. Act as a disciplined identity designer. Do not just generate a generic icon + text. 
+
+Follow this exact process:
+1. Category Research: Briefly analyze common clichés in our industry and explicitly state how we will avoid them.
+2. Concept Generation: Propose 3 distinct, highly conceptual logo ideas (e.g., abstract mark, wordmark, combination mark). Describe the symbolism of each.
+3. The "Real World" Test: For your top recommended concept, explicitly describe how it passes these tests:
+   - The 16px Favicon Test: Is it still legible as a tiny app icon?
+   - The Single-Color Test: Does it work in pure black and pure white (for embossing/stamping)?
+   - The Competitor Shelf Test: Does it stand out next to [INSERT 1-2 COMPETITOR NAMES]?
+4. Output: Provide the chosen concept as a clean, scalable SVG code block, along with horizontal, stacked, and icon-only lockup descriptions.
+
+Wait for my approval on the chosen concept before moving to Phase 3.
+```
+
+---
+
+### 🌈 Phase 3: The "Anti-Slop" Color & Typography Command
+*Goal: Build a unique, accessible, and cohesive visual system.*
+
+**Copy & Paste this (after approving the logo):**
+```text
+@fontpool @taste-skill
+Now we build the visual system. Do not use generic AI default palettes (like cream + dark gray, or blue + purple gradients). 
+
+1. Color Palette: Generate a 5-color palette (Primary, Secondary, Accent, Background, Surface). 
+   - Provide HEX codes.
+   - Explain the psychological reasoning behind the choices.
+   - Ensure a minimum 4.5:1 contrast ratio for accessibility (WCAG AA).
+2. Typography System: Use @fontpool to search for and recommend a unique, highly legible font pairing (Heading + Body). 
+   - Avoid overused pairings like Inter, Roboto, or Playfair Display unless there is a highly specific strategic reason.
+   - Specify font weights for H1, H2, H3, Body, and Caption.
+   - Provide the exact Google Fonts (or open-source alternative) import links.
+3. UI/Iconography Style: Define the rules for our icons (e.g., 1.5px stroke, rounded corners, no filled blobs) and photography style (e.g., "high-contrast, candid, no staged stock photos").
+
+Present this as a clean, easy-to-read "Visual System" summary.
+```
+
+---
+
+### 📦 Phase 4: The Final Brand Kit Compilation Command
+*Goal: Lock everything into a reusable format so the AI never forgets your brand rules.*
+
+**Copy & Paste this:**
+```text
+@brand-guidelines
+Compile everything we have established in Phases 1–3 into a single, comprehensive `brand.md` file. 
+
+This file must be structured as a reusable "Brand Skill" that I can feed to any AI agent in the future. Include:
+- Brand Mission & Voice Rules
+- The approved SVG Logo code and lockup rules
+- Exact HEX Color Palette with usage rules (e.g., "Accent color is ONLY for primary CTAs")
+- Typography stack with CSS font-family declarations
+- A strict "DO NOT DO THIS" section listing the banned AI slop patterns.
+
+Format this as a clean Markdown file that I can save and attach to future design or copywriting tasks.
+```
+
+---
+
+### 💡 Pro Tips for Maximum Quality (From the Videos)
+1. **Use the Canvas**: If you are using Claude Desktop or Claude Code, type `/design` before running these prompts. This forces the AI to lay out the brand board, logo variations, and color swatches on an infinite, editable canvas (like Figma) rather than just dumping text.
+2. **Feed Real References**: In Phase 1, attach 2–3 screenshots of brands you admire from [Mobbin](https://mobbin.com) or [Behance](https://behance.net). The `taste-skill` will use these to ground its output in reality, not AI hallucinations.
+3. **Vectorize Afterwards**: AI is great at conceptualizing and generating SVG code for simple logos, but for a final, production-ready logo, take the AI's best concept and refine it in a tool like [Figma](https://figma.com), [Kittl](https://kittl.com), or Illustrator.
+4. **Check Domain Availability**: As soon as you have a name and direction, use a domain registrar (like Namecheap or DonDominio) to ensure the `.com` or relevant domain is actually available before falling in love with the brand.
+
+### USER
+now i want all skills in one big list but in carigories 
+
+### ASSISTANT
+Here is the **Ultimate Master List** of every AI agent skill, MCP, and design tool extracted from all the videos, fully categorized, deduplicated, and linked. 
+
+This is your definitive directory for building professional, "anti-slop" apps, websites, and brand identities with AI.
+
+---
+
+### 🎨 1. UI/UX, Web Design & "Anti-Slop" Skills
+*These skills force the AI to abandon generic templates (purple gradients, default fonts, basic cards) and apply professional design systems, critiques, and accessibility checks.*
+
+*   **Impeccable** (Paul Bakaus)  
+    https://github.com/pbakaus/impeccable  
+    *A 24-command design toolkit that audits typography, spacing, and motion. Includes a built-in "slop detector" and commands like `/bolder`, `/quieter`, and `/polish`.*
+*   **frontend-design** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/frontend-design  
+    *The #1 recommended starting point. Forces the agent to create a unique design plan (colors, typography, layout) before writing any code to prevent generic outputs.*
+*   **UI UX Pro Max**  
+    https://github.com/nextlevelbuilder/ui-ux-pro-max-skill  
+    *A massive searchable library of 80+ UI styles, 192 color palettes, and 74 font pairings to generate a consistent master design system.*
+*   **no-ai-design-slop** (Meng To)  
+    https://github.com/MengTo/Skills  
+    *A lightweight "quality gate" that explicitly bans default AI fallbacks and forces product-specific, opinionated design choices.*
+*   **make-interfaces-feel-better**  
+    https://github.com/jakubkrehel/make-interfaces-feel-better  
+    *Enforces micro-interactions: concentric border radiuses, tabular numbers, text wrapping, and interruptible animations.*
+*   **UI Skills / Baseline UI** (ibelick)  
+    https://github.com/ibelick/ui-skills  
+    *Strict, opinionated rules to stop agents from making repetitive small mistakes (e.g., tight letter spacing, slow animations).*
+*   **Web Design Guidelines** (Vercel)  
+    https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines  
+    *Audits interfaces against 100+ rules for accessibility, focus states, dark mode, and touch-screen usability.*
+*   **Webapp Testing** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/webapp-testing  
+    *Allows the agent to spin up a real browser, take screenshots at mobile/desktop sizes, and fix its own layout bugs.*
+*   **Hallmark** (Together AI)  
+    https://github.com/Nutlope/hallmark  
+    *Creates highly editorial, unique layouts with a strong "point of view" (e.g., paper textures, stamped elements).*
+*   **Tastemaker** (codeswithroh)  
+    https://github.com/codeswithroh/tastemaker  
+    *Generates unique color palettes from mood seeds and checks headlines against a list of overused AI sentence structures.*
+*   **emil-design-eng / pick-ui-library** (Emil Kowalski)  
+    https://github.com/emilkowalski/skills  
+    *Enforces polished micro-interactions and automatically tells the agent which specialized UI library to use (e.g., Sonner for toasts).*
+*   **landing-page-design** (Elaya)  
+    https://github.com/elayadesign/ai-design-skills  
+    *Focused specifically on conversion-optimized landing page structures and copywriting layouts.*
+*   **web-design-engineer** (ConardLi)  
+    https://github.com/ConardLi/garden-skills  
+    *Engineering-focused web design patterns and component structuring.*
+*   **Stage Show** (Benji Taylor)  
+    *(Search GitHub for: Benji Taylor Stage Show)*  
+    *Specialized specifically in creating hyper-realistic product mockups and app window previews.*
+
+---
+
+### 🏢 2. Branding, Identity & Logo Generation
+*Tools designed to maintain strict brand consistency, create logos from scratch, and build comprehensive visual systems.*
+
+*   **logo-design-skill** (Kaan Kiziltug)  
+    https://github.com/kaankiziltug/logo-design-skill  
+    *Acts as a disciplined identity designer. Researches 1,400+ real SVG logos, sketches concepts, tests them at 16px/favicon sizes, and outputs a full brand kit.*
+*   **Taste Skill** (Leonxlnx)  
+    https://github.com/Leonxlnx/taste-skill  
+    *Provides art direction, reference image matching, and runs a real browser loop to check and fix its own layout work.*
+*   **Brand Guidelines** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/brand-guidelines  
+    *Captures an existing brand’s colors, fonts, logo rules, and voice into a reusable skill file.*
+*   **Brand Identity** (Rampstack)  
+    https://github.com/rampstackco/claude-skills/tree/main/skills/brand-identity  
+    *Generates a *new* identity system (logo, type, palette) from a single brief, including contrast and color-blindness checks.*
+*   **Brandkit** (Taste Skill Pack)  
+    https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/brandkit  
+    *Generates prompts for brand boards (showing logos/colors on real-world mockups) to feed into image generators.*
+*   **Theme Factory** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/theme-factory  
+    *Applies a unified brand theme across decks, docs, and presentation files instantly.*
+*   **awesome-design-md** (VoltAgent)  
+    https://github.com/VoltAgent/awesome-design-md  
+    *Allows you to feed Claude exact replicas of famous design systems (like Stripe's DESIGN.md) to mimic their exact aesthetic.*
+*   **Canvas Design** (Anthropic)  
+    https://github.com/anthropics/skills/tree/main/skills/canvas-design  
+    *Generates posters, social graphics, and UI mockups with a built-in design philosophy step before rendering.*
+
+---
+
+### ⚙️ 3. Developer Workflow, Infrastructure & Multi-Agent
+*Skills that improve coding efficiency, multi-agent orchestration, and project management.*
+
+*   **addyosmani/agent-skills** (Addy Osmani)  
+    https://github.com/addyosmani/agent-skills  
+    *24 production-grade slash commands (`/spec`, `/plan`, `/build`, `/test`) and "doubt-driven development" to challenge assumptions.*
+*   **oh-my-hermes**  
+    https://github.com/witt3rd/oh-my-hermes  
+    *Turns a single session into a coordinated multi-agent workflow with specialist roles and live session logs.*
+*   **oh-my-claudecode**  
+    https://github.com/Yeachan-Heo/oh-my-claudecode  
+    *Claude-specific multi-agent orchestration and task decomposition.*
+*   **Mission-Control / Minions**  
+    https://github.com/agent37-platform/minions  
+    *Fleet management dashboard for running, monitoring, and dispatching tasks across multiple agents.*
+*   **SkillClaw**  
+    https://github.com/AMAP-ML/SkillClaw  
+    *Passive "evolution loop" that reviews, deduplicates, and rewrites weak skills after every session.*
+*   **codebase-memory-mcp**  
+    https://github.com/DeusData/codebase-memory-mcp  
+    *Indexes your entire codebase into a persistent knowledge graph for millisecond, low-token querying.*
+*   **Composio**  
+    https://github.com/ComposioHQ/skills (or https://github.com/composiohq/composio)  
+    *Connects your agent to 1,000+ SaaS tools (Gmail, Slack, Notion, HubSpot) without manual OAuth juggling.*
+*   **Anthropic Cybersecurity Skills**  
+    https://github.com/mukul975/Anthropic-Cybersecurity-Skills  
+    *MITRE ATT&CK mapped threat modeling, secure code review, and vulnerability assessment.*
+*   **Loop Library / Loopy**  
+    https://github.com/Forward-Future/loopy  
+    *Provides pre-built feedback loops (measure, improve, keep what works, repeat) instead of one-off executions.*
+*   **Matt Pocock Skills**  
+    https://github.com/mattpocock/skills  
+    *Includes "Grill Me" (interviews you before coding), "Caveat" (cuts token bloat by 75%), and "Teach Me" (structures lessons into HTML).*
+
+---
+
+### 🌐 4. Research, Media, Web Access & Assets
+*Skills that give agents eyes, ears, and access to the broader internet without hitting API blocks.*
+
+*   **Agent-Reach**  
+    https://github.com/Panniantong/Agent-Reach  
+    *Unrestricted internet access (Twitter, Reddit, YouTube, GitHub) with backup paths when platforms block cloud IPs.*
+*   **Browser Harness**  
+    https://github.com/browser-use/browser-harness  
+    *Self-healing browser automation (clicking, scrolling, filling forms) via a real Chrome instance.*
+*   **Defuddle**  
+    https://github.com/kepano/defuddle (or https://github.com/kepano/obsidian-skills)  
+    *Strips webpages down to clean, reader-mode markdown before the agent processes them, saving massive token counts.*
+*   **FontPool**  
+    https://github.com/travisvaleri/fontpool  
+    *Searches thousands of fonts to find unique pairings, preventing the agent from defaulting to the same 3 overused fonts.*
+*   **Humanizer**  
+    https://github.com/blader/humanizer  
+    *Rewrites AI output into a natural human voice, actively avoiding "AI slop" telltale signs (like em-dashes or robotic phrasing).*
+*   **youtube-full**  
+    https://github.com/ZeroPointRepo/youtube-skills  
+    *Transcript extraction, channel browsing, and video search without requiring a Google API key or failing on cloud IPs.*
+*   **OpenMontage**  
+    https://github.com/calesthio/OpenMontage  
+    *Agentic video production. Analyzes reference videos and generates new video assets with cost estimates and tool paths.*
+*   **Resemble AI Detect**  
+    https://github.com/resemble-ai/detect-skill  
+    *Deepfake detection in ingestion pipelines, identifying and watermarking AI-generated audio, images, video, and text.*
+*   **Caveman**  
+    https://github.com/juliusbrussee/caveman  
+    *Minimalist, highly efficient agent prompting and workflow structuring.*
+*   **superpowers**  
+    https://github.com/obra/superpowers  
+    *Enhances agent capabilities with specialized, opinionated workflow extensions.*
+*   **marketingskills**  
+    https://github.com/coreyhaines31/marketingskills  
+    *Marketing-specific copywriting, positioning, and campaign structuring.*
+
+---
+
+### 🧱 5. UI Component Libraries (Stop building from scratch!)
+*Instruct your AI agent to use these specific libraries rather than generating raw CSS/HTML. This is the fastest way to achieve a premium look.*
+
+**Foundations (Base Components)**
+*   **shadcn/ui** (https://ui.shadcn.com) - *Customize the radius, colors, and typography to avoid the "default AI look".*
+*   **Base UI** (https://base-ui.com)
+*   **Radix UI** (https://www.radix-ui.com)
+
+**Specialists (Micro-interactions & Polish)**
+*   **Sonner** (https://sonner.emilkowal.ski) - *For perfect toast notifications.*
+*   **Vaul** (https://vaul.emilkowal.ski) - *For mobile-style draggable drawers.*
+*   **cmdk** (https://cmdk.paco.me) - *For command palettes / search menus.*
+*   **NumberFlow** (https://number-flow.barvian.me) - *For animating numbers/stats smoothly.*
+
+**Design & Animated Components**
+*   **21st.dev** (https://21st.dev) - *A marketplace for premium, highly specific UI components.*
+*   **Aceternity UI** (https://ui.aceternity.com) - *For landing page effects, 3D cards, and background beams.*
+*   **Magic UI** (https://magicui.design) - *150+ animated components designed to sit on top of shadcn.*
+*   **Beautiful UI** (https://beautifului.dev) - *Built specifically for AI interfaces (streaming text, agent approval cards).*
+*   **RareUI** (https://rareui.in) - *For flashy, interactive backgrounds and animated buttons.*
+
+---
+
+### 🛠️ 6. External MCPs & Prototyping Tools
+*Non-GitHub tools mentioned in the videos that you should integrate into your workflow.*
+
+*   **Higgsfield MCP** (https://higgsfield.ai/) - Gives coding agents native AI image and video generation capabilities for custom hero backgrounds.
+*   **Mobbin MCP** (https://mobbin.com/) - Searches a database of 600,000+ real app screens for genuine UX inspiration (requires Pro plan for MCP access).
+*   **Photoroom** (https://www.photoroom.com/) - AI Video Ad Maker for turning static product photos into social media video ads.
+*   **Color Palette Generators:** Coolors.co, Adobe Color (Use these to validate your AI's color palette choices).
+*   **Vectorization:** Kittl.com (Use to turn AI-generated SVG logo concepts into production-ready vectors).
+*   **Inspiration:** Behance, Dribbble, Pinterest (Feed screenshots from these into your AI via `/design` or `Taste Skill` to guide its aesthetic).
+
+---
+
+### 💡 Pro-Tip: The `/design` Command
+If you are using **Claude Desktop** or **Claude Code**, always start your design prompts by typing `/design`. 
+This activates Claude's native **Design Canvas**, which lays out your branding, logo variations, and UI mockups on an infinite, Figma-like board, allowing you to visually compare variations side-by-side rather than reading them in a text log.
+
+### USER
+https://www.youtube.com/watch?v=OvXEvMwiBOg
+https://www.youtube.com/watch?v=K8Fwli2qd9A&pp=ugUEEgJlbg%3D%3D
+https://www.youtube.com/watch?v=ysvJDTNVt2k
+add ui library as skill and /command to guide to use this library 
+
+and merge this skills to the lists 
+
+1. Emil Kowalski – emil-design-eng + animate
+https://github.com/emilkowalski/skills
+2. Garden Skills – web-design-engineer
+https://github.com/ConardLi/garden-sk...
+3. AI Design Skills – landing-page-design
+https://github.com/elayadesign/ai-des...
+4. MengTo Skills – build-awwwards-quality-sites
+https://github.com/MengTo/Skills
+5. Jakub Krehel – interface-review + better-layout
+https://github.com/jakubkrehel/skills
+6. Tastemaker – tastemaker
+https://github.com/codeswithroh/taste...
+7. Designer Skills – critique-screen, Hick's Law, Fitts's Law
+https://github.com/Owl-Listener/desig...
+
+1. Emil Kowalski – emil-design-eng + animate
+https://github.com/emilkowalski/skills
+2. Garden Skills – web-design-engineer
+https://github.com/ConardLi/garden-sk...
+3. AI Design Skills – landing-page-design
+https://github.com/elayadesign/ai-des...
+4. MengTo Skills – build-awwwards-quality-sites
+https://github.com/MengTo/Skills
+5. Jakub Krehel – interface-review + better-layout
+https://github.com/jakubkrehel/skills
+6. Tastemaker – tastemaker
+https://github.com/codeswithroh/taste...
+7. Designer Skills – critique-screen, Hick's Law, Fitts's Law
+https://github.com/Owl-Listener/desig...
+
+### ASSISTANT
+Here is the **fully updated Master List** with all new UI libraries, skills, and the complete `/command` guide system.
+
+---
+
+# 📚 PART 1: THE ULTIMATE MASTER LIST (All Skills, MCPs & UI Libraries)
+
+## 🎨 1. UI/UX, Web Design & "Anti-Slop" Skills
+
+| # | Skill | Link | Purpose |
+|---|-------|------|---------|
+| 1 | **Impeccable** | https://github.com/pbakaus/impeccable | 24-command design toolkit (`/bolder`, `/quieter`, `/polish`) + built-in slop detector |
+| 2 | **frontend-design** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/frontend-design | Forces unique design plan before code; #1 recommended starting point |
+| 3 | **UI UX Pro Max** | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 80+ UI styles, 192 palettes, 74 font pairings → master design system |
+| 4 | **no-ai-design-slop** (Meng To) | https://github.com/MengTo/Skills | Quality gate that bans default AI fallbacks |
+| 5 | **build-awwwards-quality-sites** (Meng To) | https://github.com/MengTo/Skills | Award-level site construction rules |
+| 6 | **make-interfaces-feel-better** | https://github.com/jakubkrehel/make-interfaces-feel-better | Micro-details: concentric radius, tabular numbers, interruptible animations |
+| 7 | **interface-review + better-layout** (Jakub Krehel) | https://github.com/jakubkrehel/skills | Layout critique and refinement commands |
+| 8 | **emil-design-eng + animate** (Emil Kowalski) | https://github.com/emilkowalski/skills | Motion, micro-interactions, and animation polish |
+| 9 | **pick-ui-library** (Emil Kowalski) | https://github.com/emilkowalski/skills/tree/main/skills/pick-ui-library | Tells Claude which UI library to use for each component |
+| 10 | **UI Skills / Baseline UI** (ibelick) | https://github.com/ibelick/ui-skills | 100+ small strict rules to stop repetitive mistakes |
+| 11 | **Web Design Guidelines** (Vercel) | https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines | 100+ accessibility, focus state, and dark mode rules |
+| 12 | **Webapp Testing** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/webapp-testing | Browser screenshots + self-fixing layout bugs |
+| 13 | **Hallmark** (Together AI) | https://github.com/Nutlope/hallmark | Editorial, stamped-paper aesthetic |
+| 14 | **Tastemaker** (codeswithroh) | https://github.com/codeswithroh/tastemaker | Mood-seeded palettes + headline anti-pattern checks |
+| 15 | **Taste Skill** | https://github.com/Leonxlnx/taste-skill | Art direction + browser self-check loop |
+| 16 | **landing-page-design** (Elaya) | https://github.com/elayadesign/ai-design-skills | Conversion-focused landing structures |
+| 17 | **web-design-engineer** (ConardLi) | https://github.com/ConardLi/garden-skills | Engineering-grade design patterns |
+| 18 | **Designer Skills** (Owl-Listener) 🆕 | https://github.com/Owl-Listener/designer-skills | `critique-screen`, **Hick's Law**, **Fitts's Law** cognitive UX rules |
+| 19 | **Stage Show** (Benji Taylor) | *(Search GitHub)* | Hyper-realistic product mockups |
+
+---
+
+## 🏢 2. Branding, Logo & Identity Skills
+
+| # | Skill | Link | Purpose |
+|---|-------|------|---------|
+| 20 | **logo-design-skill** | https://github.com/kaankiziltug/logo-design-skill | Researches 1,400+ logos, tests at 16px, outputs full brand kit |
+| 21 | **Brand Guidelines** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/brand-guidelines | Captures existing brand into reusable skill |
+| 22 | **Brand Identity** (Rampstack) | https://github.com/rampstackco/claude-skills/tree/main/skills/brand-identity | Generates new identity from one brief |
+| 23 | **Brandkit** (Taste Skill Pack) | https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/brandkit | Brand board prompts for image generators |
+| 24 | **Theme Factory** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/theme-factory | Apply brand theme to decks/docs |
+| 25 | **Canvas Design** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/canvas-design | Posters/social graphics with design philosophy |
+| 26 | **awesome-design-md** (VoltAgent) | https://github.com/VoltAgent/awesome-design-md | Feed Claude famous design systems (Stripe, etc.) |
+
+---
+
+## ⚙️ 3. Developer Workflow & Multi-Agent
+
+| # | Skill | Link | Purpose |
+|---|-------|------|---------|
+| 27 | **addyosmani/agent-skills** | https://github.com/addyosmani/agent-skills | 24 dev lifecycle commands + doubt-driven development |
+| 28 | **oh-my-hermes** | https://github.com/witt3rd/oh-my-hermes | Multi-agent orchestration + verification |
+| 29 | **oh-my-claudecode** | https://github.com/Yeachan-Heo/oh-my-claudecode | Claude-specific task decomposition |
+| 30 | **Mission-Control / Minions** | https://github.com/agent37-platform/minions | Fleet dashboard + cost tracking |
+| 31 | **SkillClaw** | https://github.com/AMAP-ML/SkillClaw | Passive evolution loop |
+| 32 | **codebase-memory-mcp** | https://github.com/DeusData/codebase-memory-mcp | Knowledge graph indexing |
+| 33 | **Composio** | https://github.com/ComposioHQ/skills | Connect to 1,000+ SaaS tools |
+| 34 | **Anthropic Cybersecurity Skills** | https://github.com/mukul975/Anthropic-Cybersecurity-Skills | MITRE ATT&CK security |
+| 35 | **Loop Library / Loopy** | https://github.com/Forward-Future/loopy | Feedback loops (measure→improve→repeat) |
+| 36 | **Matt Pocock Skills** | https://github.com/mattpocock/skills | Grill Me, Caveat, Teach Me |
+| 37 | **Caveman** | https://github.com/juliusbrussee/caveman | Minimalist workflow |
+| 38 | **superpowers** | https://github.com/obra/superpowers | Opinionated workflow extensions |
+
+---
+
+## 🌐 4. Research, Media & Web Access
+
+| # | Skill | Link | Purpose |
+|---|-------|------|---------|
+| 39 | **Agent-Reach** | https://github.com/Panniantong/Agent-Reach | Unrestricted internet access |
+| 40 | **Browser Harness** | https://github.com/browser-use/browser-harness | Self-healing browser automation |
+| 41 | **Defuddle** | https://github.com/kepano/defuddle | Strip webpages to clean markdown |
+| 42 | **FontPool** | https://github.com/travisvaleri/fontpool | Search thousands of fonts |
+| 43 | **Humanizer** | https://github.com/blader/humanizer | Remove AI voice from copy |
+| 44 | **youtube-full** | https://github.com/ZeroPointRepo/youtube-skills | YouTube transcripts without API key |
+| 45 | **OpenMontage** | https://github.com/calesthio/OpenMontage | Agentic video production |
+| 46 | **Resemble AI Detect** | https://github.com/resemble-ai/detect-skill | Deepfake detection |
+| 47 | **marketingskills** | https://github.com/coreyhaines31/marketingskills | Marketing copywriting |
+
+---
+
+## 🧱 5. UI Component Libraries (NEW EXPANDED LIST)
+
+### 🏛️ Foundations (Base Behavior + Accessibility)
+| # | Library | Link | Best For |
+|---|---------|------|----------|
+| 48 | **shadcn/ui** | https://ui.shadcn.com | Default SaaS look (⚠️ customize radius/colors to avoid AI look) |
+| 49 | **Base UI** | https://base-ui.com | Headless accessible components |
+| 50 | **Radix UI** | https://www.radix-ui.com | Unstyled primitives |
+| 51 | **Coss UI** 🆕 | https://coss.com/ | Built by cal.com team; clean, corporate, consistent |
+| 52 | **Ant Design** 🆕 | https://ant.design/ | Enterprise/corporate (Microsoft/Outlook vibe) |
+
+### 🎯 Specialists (One Component, Done Perfectly)
+| # | Library | Link | Best For |
+|---|---------|------|----------|
+| 53 | **Sonner** | https://sonner.emilkowal.ski | Toast notifications |
+| 54 | **Vaul** | https://vaul.emilkowal.ski | Mobile drawers |
+| 55 | **cmdk** | https://cmdk.paco.me | Command palettes |
+| 56 | **NumberFlow** | https://number-flow.barvian.me | Animated numbers (prices, counters) |
+| 57 | **Motion** 🆕 | https://motion.dev/ | Former Framer Motion; per-element animations |
+| 58 | **transitions.dev** 🆕 | https://transitions.dev/ | 40+ ready-made transitions (also exists as a Skill) |
+
+### ✨ Design Components (Pre-Styled)
+| # | Library | Link | Best For |
+|---|---------|------|----------|
+| 59 | **Hero UI** 🆕 | https://heroui.com/ | Bubbly, rounded, Apple-like; consumer apps |
+| 60 | **Align UI** 🆕 | https://www.alignui.com/ | Vibrant, Figma-tailored; fun apps |
+| 61 | **Daisy UI** 🆕 | https://daisyui.com/ | Tailwind-based; has its own MCP server |
+| 62 | **Magic UI** | https://magicui.design/ | 150+ animated components on top of shadcn |
+| 63 | **Aceternity UI** | https://ui.aceternity.com/ | Landing page effects, 3D cards, beams |
+| 64 | **Beautiful UI** | https://beautifului.dev/ | AI-specific interfaces (streaming, approval cards) |
+| 65 | **RareUI** | https://rareui.in/ | Flashy animated buttons & backgrounds |
+| 66 | **21st.dev** | https://21st.dev/ | Marketplace of designer-published components |
+
+---
+
+## 🛠️ 6. External MCPs & Tools
+
+| # | Tool | Link | Purpose |
+|---|------|------|---------|
+| 67 | **Higgsfield MCP** | https://higgsfield.ai/ | Native AI image/video generation |
+| 68 | **Mobbin MCP** | https://mobbin.com/ | 600,000+ real app screens for inspiration |
+| 69 | **Photoroom** | https://www.photoroom.com/ | Product photo → video ad |
+| 70 | **Coolors.co** | https://coolors.co/ | Color palette validation |
+| 71 | **Adobe Color** | https://color.adobe.com/ | Color harmony checks |
+| 72 | **Kittl** | https://www.kittl.com/ | Logo vectorization |
+| 73 | **Behance / Dribbble / Pinterest** | — | Reference image sourcing |
+
+---
+
+# 🎯 PART 2: THE `/command` GUIDE SYSTEM
+
+Below are **ready-to-use commands** you can paste directly into Claude Code, Cursor, or any advanced agent.
+
+---
+
+## 🔧 `/ui` — The Master UI Library Selector Command
+
+```text
+/ui
+@pick-ui-library @emil-design-eng @taste-skill @impeccable
+
+You are now my Senior UI Engineer. Before writing any component code, you MUST follow this library selection protocol:
+
+STEP 1 — CLASSIFY THE COMPONENT
+For every component I request, classify it into one of these 3 families:
+  • FOUNDATION (buttons, inputs, dialogs, tabs, dropdowns)
+  • SPECIALIST (toasts, drawers, command menus, animated numbers, transitions)
+  • DESIGN (hero effects, animated backgrounds, AI-specific UIs)
+
+STEP 2 — SELECT THE LIBRARY
+Use this exact decision tree:
+
+┌─ FOUNDATION ─────────────────────────────────────┐
+│ Corporate / Enterprise → Ant Design              │
+│ Clean / SaaS / Minimal → Coss UI                 │
+│ Vibrant / Playful → Align UI                     │
+│ Consumer / Apple-like → Hero UI                  │
+│ Tailwind-native → Daisy UI                       │
+│ Default / Customizable → shadcn/ui (BUT you MUST │
+│ change border-radius, colors, and font to avoid  │
+│ the "AI look")                                   │
+│ Headless / Custom → Radix UI or Base UI          │
+└──────────────────────────────────────────────────┘
+
+┌─ SPECIALIST ─────────────────────────────────────┐
+│ Toast notifications → Sonner                     │
+│ Mobile drawers → Vaul                            │
+│ Command palette → cmdk                           │
+│ Animated numbers → NumberFlow                    │
+│ Element animations → Motion (framer-motion)      │
+│ Page transitions → transitions.dev               │
+└──────────────────────────────────────────────────┘
+
+┌─ DESIGN ─────────────────────────────────────────┐
+│ AI-specific UI (streaming, approval) → Beautiful UI │
+│ Landing page 3D/effects → Aceternity UI          │
+│ Animated buttons/backgrounds → Magic UI          │
+│ Flashy moments → RareUI                          │
+│ Specific component search → 21st.dev             │
+└──────────────────────────────────────────────────┘
+
+STEP 3 — APPLY THE "ONE STANDOUT" RULE
+Only ONE big animated/visual moment per page. 
+Everything else stays calm and consistent.
+
+STEP 4 — ANTI-SLOP CHECKS (via @impeccable + @taste-skill)
+Before shipping, verify:
+  ✗ No default shadcn gray + same radius
+  ✗ No purple/blue gradients
+  ✗ No Inter font as the only choice
+  ✗ No 3 identical feature cards
+  ✗ No cream background + serif italic combo
+  ✗ No emoji as icons
+
+STEP 5 — OUTPUT FORMAT
+For every component, provide:
+  1. Library chosen + 1-sentence justification
+  2. Install command (e.g., `npx shadcn@latest add dialog`)
+  3. Customization notes (radius, colors, font to change)
+  4. Full working code block
+  5. Dark mode variant
+
+Now ask me: "What component do you want to build?"
+```
+
+---
+
+## 🏷️ `/brand` — The Complete Branding Command
+
+```text
+/brand
+@brand-guidelines @logo-design-skill @fontpool @taste-skill
+
+You are now my Senior Brand Strategist + Identity Designer. We will build a complete brand in 4 phases. Do NOT skip phases.
+
+═══ PHASE 1: STRATEGY ═══
+Ask me for:
+  • Company name + 1-sentence description
+  • Target audience (age, emotion, behavior)
+  • 3 competitors
+  • Brand personality (serious/playful, premium/accessible)
+
+Then output:
+  • Core value proposition
+  • Brand voice rules (formality, emoji usage, sentence length)
+  • 5 BANNED elements (anti-slop list)
+  • 3 distinct visual directions with rationale
+
+Wait for my choice before Phase 2.
+
+═══ PHASE 2: LOGO ═══
+Use @logo-design-skill to:
+  • Research category clichés (from 1,400+ logo library)
+  • Propose 3 concepts (abstract mark, wordmark, combination)
+  • Test winner at 16px, single-color, reversed, competitor shelf
+  • Output clean SVG code + lockup rules
+
+Wait for my approval before Phase 3.
+
+═══ PHASE 3: COLOR + TYPOGRAPHY ═══
+Use @fontpool to:
+  • Generate 5-color palette (Primary, Secondary, Accent, Background, Surface)
+  • Validate WCAG AA contrast (≥4.5:1)
+  • Explain psychological reasoning per color
+  • Recommend unique font pairing (NOT Inter/Roboto/Playfair)
+  • Provide Google Fonts import links
+  • Define iconography style (stroke weight, corner radius, filled vs outline)
+
+═══ PHASE 4: COMPILE ═══
+Output a single `brand.md` file containing:
+  • Mission + Voice rules
+  • SVG logo + lockup rules
+  • HEX palette with usage rules
+  • Typography CSS declarations
+  • Iconography + photography style
+  • "DO NOT DO THIS" banned list
+
+This file becomes my reusable brand skill for all future prompts.
+```
+
+---
+
+## 🎨 `/palette` — Color Palette Generator Command
+
+```text
+/palette
+@tastemaker @taste-skill
+
+Generate a production-ready color palette for: [BRAND NAME + VIBE]
+
+Requirements:
+  1. 5 colors: Primary, Secondary, Accent, Background, Surface
+  2. Each color must have: HEX, RGB, HSL, and usage rule
+  3. Minimum WCAG AA contrast (4.5:1) for text on backgrounds
+  4. Validate against @coolors.co harmony rules (complementary, triadic, or analogous)
+  5. Include a dark mode variant for each color
+  6. Provide a "mood seed" sentence (e.g., "calm trust, warm energy, modern precision")
+  7. BAN: purple gradients, neon cyberpunk, default SaaS blue
+
+Output format:
+  ┌─────────────────────────────────────────────────┐
+  │ COLOR │ HEX  │ USAGE          │ CONTRAST │ DARK │
+  ├─────────────────────────────────────────────────┤
+  │ ...   │ ...  │ ...            │ ...      │ ...  │
+  └─────────────────────────────────────────────────┘
+
+Also provide CSS variables ready to paste:
+  :root {
+    --color-primary: #XXXXXX;
+    --color-secondary: #XXXXXX;
+    ...
+  }
+```
+
+---
+
+## 📐 `/layout` — Layout & Grid Command
+
+```text
+/layout
+@web-design-engineer @ui-ux-pro-max @garden-skills @interface-review
+
+Build a layout for: [PAGE TYPE] using these rules:
+
+1. Choose ONE of these grid systems:
+   • Bento Grid (Apple/Linear style)
+   • Broken Grid (Zara/editorial style)
+   • Classic 12-column (corporate)
+   • Asymmetric (creative/portfolio)
+
+2. Apply @ui-ux-pro-max design system rules:
+   • Spacing scale (4px base)
+   • Type scale (1.25 ratio)
+   • Max-width containers
+
+3. Run @interface-review critique:
+   • Is there ONE clear focal point?
+   • Does the eye flow top→bottom, left→right?
+   • Is whitespace intentional (not lazy)?
+
+4. Apply 2027 trends where relevant:
+   • Expressive typography (variable fonts, split-text)
+   • Breaking the grid (one element outside bounds)
+   • Refined minimalism (fewer elements, more weight)
+
+Output: HTML/Tailwind code with comments explaining each decision.
+```
+
+---
+
+## 🧠 `/audit` — Design Audit Command
+
+```text
+/audit
+@impeccable @designer-skills @web-design-guidelines @webapp-testing
+
+Audit this design against ALL of these:
+
+1. @impeccable slop detector → flag any of the 46 AI patterns
+2. @designer-skills (Owl-Listener):
+   • Hick's Law: Are there too many choices? (max 5-7 visible options)
+   • Fitts's Law: Are tap targets ≥44px? Are important actions large/close?
+   • critique-screen: Visual hierarchy score /10
+3. @web-design-guidelines: 100+ accessibility rules
+4. @webapp-testing: Screenshot at 375px, 768px, 1440px
+
+Output a scorecard:
+  • Slop Score: X/46 tells found
+  • Hick's Law: PASS/FAIL
+  • Fitts's Law: PASS/FAIL  
+  • Accessibility: X/100
+  • Responsive: PASS/FAIL per breakpoint
+  • Overall: A / B / C / D / F
+
+Then provide the fix list in priority order.
+```
+
+---
+
+## ✅ Quick Reference: The Winning Stack (Per Video Consensus)
+
+For building a **complete, professional web app**, install and run in this order:
+
+```
+1. @ui-ux-pro-max     → Generate design system
+2. @frontend-design   → Add bold creative direction
+3. @pick-ui-library   → Assign correct component library
+4. @impeccable        → Critique and polish
+5. @web-design-guidelines → Audit accessibility
+6. @webapp-testing    → Screenshot and fix mobile
+7. @designer-skills   → Apply Hick's/Fitts's Law
+8. @taste-skill       → Final art direction pass
+```
+
+---
+
+This is now your **complete, living reference**. Bookmark it, and whenever you start a new project, copy the relevant `/command` into your agent and watch it build something that doesn't look like AI slop. 🚀
+
+### USER
+https://www.youtube.com/watch?v=85Avki4ihNE
+https://www.youtube.com/watch?v=QUI6Ug4cHnE
+https://www.youtube.com/watch?v=Bu4hShtK7o8
+https://www.youtube.com/watch?v=QDqjteRiOdI
+https://www.youtube.com/watch?v=-bv2xKQzZio
+https://www.youtube.com/watch?v=7eCK9ioNpqU
+
+add skills from all this youtube videos and merge them with previous list 
+or create guide or /command that guide me to create best logo or to create best Branding and color pallet 
+
+### ASSISTANT
+# 🎨 THE ULTIMATE MASTER LIST (Updated with New Skills) + Complete `/command` Branding System
+
+---
+
+## 📚 PART 1: UPDATED MASTER LIST (New Additions Highlighted)
+
+### 🎨 1. UI/UX, Web Design & "Anti-Slop" Skills
+
+| # | Skill | Link | Purpose |
+|---|-------|------|---------|
+| 1 | **Impeccable** | https://github.com/pbakaus/impeccable | 24-command design toolkit (`/bolder`, `/quieter`, `/polish`) + slop detector |
+| 2 | **frontend-design** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/frontend-design | Forces unique design plan before code |
+| 3 | **UI UX Pro Max** | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 161 vetted palettes, 57 font pairings, contrast-checked database |
+| 4 | **no-ai-design-slop** (Meng To) | https://github.com/MengTo/Skills | Quality gate banning AI fallbacks |
+| 5 | **build-awwwards-quality-sites** (Meng To) | https://github.com/MengTo/Skills | Award-level site construction |
+| 6 | **make-interfaces-feel-better** | https://github.com/jakubkrehel/make-interfaces-feel-better | Micro-details: concentric radius, tabular numbers |
+| 7 | **interface-review + better-layout** (Jakub Krehel) | https://github.com/jakubkrehel/skills | Layout critique and refinement |
+| 8 | **emil-design-eng + animate** (Emil Kowalski) | https://github.com/emilkowalski/skills | Motion, micro-interactions |
+| 9 | **pick-ui-library** (Emil Kowalski) | https://github.com/emilkowalski/skills/tree/main/skills/pick-ui-library | Auto-selects UI library per component |
+| 10 | **UI Skills / Baseline UI** (ibelick) | https://github.com/ibelick/ui-skills | 100+ strict rules |
+| 11 | **Web Design Guidelines** (Vercel) | https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines | 100+ accessibility rules |
+| 12 | **Webapp Testing** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/webapp-testing | Browser screenshots + self-fixing |
+| 13 | **Hallmark** (Together AI) | https://github.com/Nutlope/hallmark | Editorial, stamped-paper aesthetic |
+| 14 | **Tastemaker** (codeswithroh) | https://github.com/codeswithroh/tastemaker | Mood-seeded palettes + headline checks |
+| 15 | **Taste Skill** | https://github.com/Leonxlnx/taste-skill | Art direction + browser self-check loop |
+| 16 | **landing-page-design** (Elaya) | https://github.com/elayadesign/ai-design-skills | Conversion-focused landing structures |
+| 17 | **web-design-engineer** (ConardLi) | https://github.com/ConardLi/garden-skills | Engineering-grade design patterns |
+| 18 | **Designer Skills** (Owl-Listener) | https://github.com/Owl-Listener/designer-skills | Hick's Law, Fitts's Law, critique-screen |
+| 19 | **Stage Show** (Benji Taylor) | *(Search GitHub)* | Hyper-realistic product mockups |
+| 20 | **🆕 Algorithmic Art** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/algorithmic-art | Generative p5.js art (flow fields, particles, waves) with reproducible seeds |
+| 21 | **🆕 Meng To's Three.js/GSAP Skills** | https://github.com/mengto/skills | 3D WebGL, scroll-driven animations, ScrollTrigger |
+| 22 | **🆕 ScrollCraft** (Nate Herk) | *(Via Skool community)* | Scroll-driven interactive landing pages with user journey mapping |
+| 23 | **🆕 Cook** (Leonxlnx) | https://github.com/Leonxlnx/cook | **The ultimate design loop skill** — runs rounds of design → judge → refine until quality bar is met |
+
+---
+
+### 🏢 2. Branding, Logo & Identity Skills
+
+| # | Skill | Link | Purpose |
+|---|-------|------|---------|
+| 24 | **logo-design-skill** | https://github.com/kaankiziltug/logo-design-skill | Researches 1,400+ logos, tests at 16px, outputs full brand kit |
+| 25 | **Brand Guidelines** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/brand-guidelines | Captures existing brand into reusable skill |
+| 26 | **Brand Identity** (Rampstack) | https://github.com/rampstackco/claude-skills/tree/main/skills/brand-identity | Generates new identity from one brief |
+| 27 | **Brandkit** (Taste Skill Pack) | https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/brandkit | Brand board prompts for image generators |
+| 28 | **Theme Factory** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/theme-factory | Apply brand theme to decks/docs |
+| 29 | **Canvas Design** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/canvas-design | Posters/social graphics with design philosophy |
+| 30 | **awesome-design-md** (VoltAgent) | https://github.com/VoltAgent/awesome-design-md | Feed Claude famous design systems |
+| 31 | **🆕 Skill Creator** (Anthropic) | https://github.com/anthropics/skills/tree/main/skills/skill-creator | **Turn any finished design into a reusable brand skill** |
+
+---
+
+### ⚙️ 3. Developer Workflow & Multi-Agent
+
+| # | Skill | Link | Purpose |
+|---|-------|------|---------|
+| 32 | **addyosmani/agent-skills** | https://github.com/addyosmani/agent-skills | 24 dev lifecycle commands |
+| 33 | **oh-my-hermes** | https://github.com/witt3rd/oh-my-hermes | Multi-agent orchestration |
+| 34 | **oh-my-claudecode** | https://github.com/Yeachan-Heo/oh-my-claudecode | Claude-specific task decomposition |
+| 35 | **Mission-Control / Minions** | https://github.com/agent37-platform/minions | Fleet dashboard + cost tracking |
+| 36 | **SkillClaw** | https://github.com/AMAP-ML/SkillClaw | Passive evolution loop |
+| 37 | **codebase-memory-mcp** | https://github.com/DeusData/codebase-memory-mcp | Knowledge graph indexing |
+| 38 | **Composio** | https://github.com/ComposioHQ/skills | Connect to 1,000+ SaaS tools |
+| 39 | **Anthropic Cybersecurity Skills** | https://github.com/mukul975/Anthropic-Cybersecurity-Skills | MITRE ATT&CK security |
+| 40 | **Loop Library / Loopy** | https://github.com/Forward-Future/loopy | Feedback loops |
+| 41 | **Matt Pocock Skills** | https://github.com/mattpocock/skills | Grill Me, Caveat, Teach Me |
+| 42 | **Caveman** | https://github.com/juliusbrussee/caveman | Minimalist workflow |
+| 43 | **superpowers** | https://github.com/obra/superpowers | Opinionated workflow extensions |
+
+---
+
+### 🌐 4. Research, Media & Web Access
+
+| # | Skill/MCP | Link | Purpose |
+|---|-----------|------|---------|
+| 44 | **Agent-Reach** | https://github.com/Panniantong/Agent-Reach | Unrestricted internet access |
+| 45 | **Browser Harness** | https://github.com/browser-use/browser-harness | Self-healing browser automation |
+| 46 | **Defuddle** | https://github.com/kepano/defuddle | Strip webpages to clean markdown |
+| 47 | **FontPool** | https://github.com/travisvaleri/fontpool | Search thousands of fonts |
+| 48 | **Humanizer** | https://github.com/blader/humanizer | Remove AI voice from copy |
+| 49 | **youtube-full** | https://github.com/ZeroPointRepo/youtube-skills | YouTube transcripts without API key |
+| 50 | **OpenMontage** | https://github.com/calesthio/OpenMontage | Agentic video production |
+| 51 | **Resemble AI Detect** | https://github.com/resemble-ai/detect-skill | Deepfake detection |
+| 52 | **marketingskills** | https://github.com/coreyhaines31/marketingskills | Marketing copywriting |
+| 53 | **🆕 Inspo MCP** | *(Via MCP marketplace)* | 800+ curated website references for design inspiration |
+| 54 | **🆕 Awards MCP** | *(Via MCP marketplace)* | Awwwards-winning site references |
+| 55 | **🆕 Agent Browser** (Vercel) | *(Via Vercel repo)* | Opens any site, scrolls, screenshots, records animation videos for study |
+
+---
+
+### 🧱 5. UI Component Libraries
+
+| # | Library | Link | Best For |
+|---|---------|------|----------|
+| 56 | **shadcn/ui** | https://ui.shadcn.com | Default SaaS (⚠️ customize to avoid AI look) |
+| 57 | **Base UI** | https://base-ui.com | Headless accessible components |
+| 58 | **Radix UI** | https://www.radix-ui.com | Unstyled primitives |
+| 59 | **Coss UI** | https://coss.com/ | Clean, corporate (cal.com team) |
+| 60 | **Ant Design** | https://ant.design/ | Enterprise/corporate |
+| 61 | **Sonner** | https://sonner.emilkowal.ski | Toast notifications |
+| 62 | **Vaul** | https://vaul.emilkowal.ski | Mobile drawers |
+| 63 | **cmdk** | https://cmdk.paco.me | Command palettes |
+| 64 | **NumberFlow** | https://number-flow.barvian.me | Animated numbers |
+| 65 | **Motion** | https://motion.dev/ | Per-element animations (ex-Framer Motion) |
+| 66 | **transitions.dev** | https://transitions.dev/ | 40+ ready-made transitions |
+| 67 | **Hero UI** | https://heroui.com/ | Bubbly, rounded, Apple-like |
+| 68 | **Align UI** | https://www.alignui.com/ | Vibrant, Figma-tailored |
+| 69 | **Daisy UI** | https://daisyui.com/ | Tailwind-based |
+| 70 | **Magic UI** | https://magicui.design/ | 150+ animated components |
+| 71 | **Aceternity UI** | https://ui.aceternity.com/ | Landing page effects, 3D cards |
+| 72 | **Beautiful UI** | https://beautifului.dev/ | AI-specific interfaces |
+| 73 | **RareUI** | https://rareui.in/ | Flashy animated buttons |
+| 74 | **21st.dev** | https://21st.dev/ | Marketplace of designer components |
+
+---
+
+### 🛠️ 6. External MCPs & Tools
+
+| # | Tool | Link | Purpose |
+|---|------|------|---------|
+| 75 | **Higgsfield MCP** | https://higgsfield.ai/ | Native AI image/video generation |
+| 76 | **Mobbin MCP** | https://mobbin.com/ | 600,000+ real app screens |
+| 77 | **Photoroom** | https://www.photoroom.com/ | Product photo → video ad |
+| 78 | **Coolors.co** | https://coolors.co/ | Color palette validation |
+| 79 | **Adobe Color** | https://color.adobe.com/ | Color harmony checks |
+| 80 | **Kittl** | https://www.kittl.com/ | Logo vectorization |
+| 81 | **Behance / Dribbble / Pinterest** | — | Reference image sourcing |
+| 82 | **🆕 key.ai** | https://key.ai/ | OpenRouter-style API for AI image/video models |
+| 83 | **🆕 skills.sh** | https://skills.sh/ | Directory for discovering Claude skills |
+
+---
+
+# 🎯 PART 2: THE ULTIMATE `/command` BRANDING SYSTEM
+
+Based on **Leon Lin's proven workflow** (top GitHub design author), the **Cook skill loop**, and all the techniques from these videos, here is your complete command system.
+
+---
+
+## 🔧 `/brand-master` — The Complete Branding Command (Leon Lin Method)
+
+```text
+/brand-master
+@cook @taste-skill @brand-guidelines @logo-design-skill @fontpool @algorithmic-art @skill-creator
+
+You are now my Senior Brand Strategist + Art Director. We will build a complete brand using Leon Lin's proven 8-step process. Do NOT skip steps.
+
+═══ STEP 1: SHORT PROMPT + STRONG REFERENCES ═══
+Words barely matter. References do. 
+Ask me for:
+  • Company name + 1-sentence description
+  • 3-5 reference images/screenshots from Dribbble, Awwwards, or real sites I admire
+  • If I have no references, use @inspo-mcp or @awards-mcp to pull 9-12 strong references automatically
+
+═══ STEP 2: BUILD MOCKUPS FIRST (Save Tokens) ═══
+Before building the real thing, create 3 quick mockup variations as simple HTML pages.
+Show them side-by-side on one page.
+Ask me to pick ONE direction before proceeding.
+
+═══ STEP 3: SET THE BAR WITH A NUMBER ═══
+Tell me what quality bar to aim for (default: 99%).
+After each round, you will self-score honestly.
+If you score yourself 90% but I see it's 66%, I will tell you the real score.
+Keep iterating until we hit the bar.
+
+═══ STEP 4: GIVE IT TIME ═══
+Do NOT stop when the page "works." 
+Keep refining until it matches the references.
+Spread work evenly over my usage limit so you don't burn out early.
+Ask any clarifying questions NOW, then build without stopping.
+
+═══ STEP 5: BAN THE SLOP ═══
+Before designing, load this ban list:
+  ✗ Beige/cream backgrounds
+  ✗ Purple-to-blue gradients
+  ✗ Inter font as the only choice
+  ✗ Generic serif + italic headline combos
+  ✗ Three identical feature cards in a row
+  ✗ Emoji used as icons
+  ✗ Default shadcn gray + same radius
+  ✗ "Get started" as the only CTA text
+
+═══ STEP 6: BUILD STEP-BY-STEP ═══
+Phase A: Build the static design FIRST (no animations)
+Phase B: Once design is locked, add animations using reference videos
+Phase C: For unique hero visuals, use @algorithmic-art to generate p5.js generative art with a seed (so we can reproduce it forever)
+
+═══ STEP 7: SPECIFIC FEEDBACK ═══
+Never say "make it better." 
+Always specify: "Change the H1 font to [X], make the spacing between sections 80px, shift the CTA button 20px right."
+If something feels wrong but I can't describe it, describe what you built so I can find the words.
+
+═══ STEP 8: LET ANOTHER MODEL JUDGE ═══
+Once we have a final version, start a separate session with a different model (e.g., GPT-5 if we're using Claude, or vice versa).
+Give the judge a score target (e.g., 9.2/10).
+Keep iterating until the judge hits the target.
+
+═══ FINAL OUTPUT ═══
+Once approved, use @skill-creator to turn this entire brand into a reusable `brand-skill.md` file that I can attach to all future projects.
+
+Now ask me: "What brand are we building, and do you have any reference images?"
+```
+
+---
+
+## 🏷️ `/logo-pro` — The Professional Logo Command
+
+```text
+/logo-pro
+@logo-design-skill @taste-skill @cook
+
+You are now my Senior Identity Designer. Follow this exact process:
+
+PHASE 1: RESEARCH
+  • Analyze our industry's logo clichés (from the 1,400+ logo library)
+  • List the top 5 overused patterns in our category
+  • Explicitly state how we will avoid each one
+
+PHASE 2: CONCEPT GENERATION
+  • Propose 3 distinct concepts:
+    1. Abstract mark (symbol-only)
+    2. Wordmark (typography-only)
+    3. Combination mark (symbol + wordmark)
+  • For each, describe the symbolism in 1 sentence
+
+PHASE 3: THE REAL-WORLD TESTS
+  For your top recommended concept, explicitly verify:
+  ✓ 16px Favicon Test: Is it still legible as a tiny app icon?
+  ✓ Single-Color Test: Does it work in pure black AND pure white?
+  ✓ Reversed Test: Does it work on dark backgrounds?
+  ✓ Blurred Test: Is the shape still recognizable when slightly blurred?
+  ✓ Mirrored Test: Does it still work if flipped?
+  ✓ Competitor Shelf Test: Place it next to [INSERT 2 COMPETITORS] — does it stand out?
+
+PHASE 4: OUTPUT
+  • Clean, scalable SVG code (no dependencies)
+  • Horizontal lockup
+  • Stacked lockup
+  • Icon-only lockup
+  • Wordmark-only lockup
+  • Minimum size specifications
+  • Clear space rules
+  • Color variations (full color, black, white, reversed)
+
+PHASE 5: BRAND KIT EXTENSION
+  • Generate a favicon (.ico format instructions)
+  • Generate a social media avatar version
+  • Provide brand guidelines for logo usage (do's and don'ts)
+
+Use @cook to run this process in rounds until I approve the final concept.
+
+Now ask me: "What company is this logo for, and what are 2 competitor brands?"
+```
+
+---
+
+## 🌈 `/palette-pro` — The Color Palette Command
+
+```text
+/palette-pro
+@tastemaker @taste-skill @ui-ux-pro-max @fontpool
+
+You are now my Senior Color Strategist. Generate a production-ready, accessible color system.
+
+STEP 1: MOOD SEED
+  Ask me for a "mood seed" sentence (e.g., "calm trust, warm energy, modern precision")
+  OR generate 3 mood seed options for me to choose from
+
+STEP 2: PALETTE GENERATION
+  Create a 7-color system:
+  • Primary (brand color)
+  • Secondary (supporting color)
+  • Accent (for CTAs and highlights)
+  • Background (main page background)
+  • Surface (cards, elevated elements)
+  • Text Primary (high contrast)
+  • Text Secondary (medium contrast)
+
+  For EACH color provide:
+  • HEX code
+  • RGB values
+  • HSL values
+  • Usage rule (e.g., "Accent is ONLY for primary CTAs and active states")
+
+STEP 3: CONTRAST VALIDATION
+  • Verify all text/background combinations meet WCAG AA (4.5:1 minimum)
+  • Verify large text meets WCAG AA (3:1 minimum)
+  • If any combination fails, adjust the shade and explain why
+
+STEP 4: DARK MODE VARIANT
+  • Generate a complete dark mode version of all 7 colors
+  • Ensure dark mode maintains the same contrast ratios
+  • Ensure dark mode doesn't just invert — it should feel intentional
+
+STEP 5: PSYCHOLOGICAL RATIONALE
+  • For each color, explain the psychological reasoning
+  • Reference color theory (complementary, triadic, analogous, split-complementary)
+  • Explain how the palette supports the brand's emotional goal
+
+STEP 6: ANTI-SLOP CHECK
+  • Verify the palette is NOT:
+    ✗ Purple-to-blue gradient (default AI)
+    ✗ Beige + dark gray (default AI)
+    ✗ Neon cyberpunk (overused)
+    ✗ Generic SaaS blue
+  • If it matches any of these, regenerate with a different harmony rule
+
+STEP 7: OUTPUT FORMAT
+  Provide:
+  1. Visual color table (ASCII art or markdown table)
+  2. CSS variables ready to paste:
+     :root {
+       --color-primary: #XXXXXX;
+       --color-secondary: #XXXXXX;
+       --color-accent: #XXXXXX;
+       --color-background: #XXXXXX;
+       --color-surface: #XXXXXX;
+       --color-text-primary: #XXXXXX;
+       --color-text-secondary: #XXXXXX;
+     }
+  3. Dark mode CSS variables:
+     [data-theme="dark"] {
+       --color-primary: #XXXXXX;
+       ...
+     }
+  4. Tailwind config snippet (if applicable)
+  5. Figma color style names (for design handoff)
+
+Now ask me: "What's your brand's mood seed, or should I generate 3 options for you?"
+```
+
+---
+
+## 🎨 `/visual-system` — The Complete Visual System Command
+
+```text
+/visual-system
+@taste-skill @fontpool @algorithmic-art @skill-creator
+
+You are now my Senior Visual System Designer. Build a complete, cohesive visual language.
+
+SECTION 1: TYPOGRAPHY
+  • Use @fontpool to search for a unique font pairing (NOT Inter/Roboto/Playfair)
+  • Provide: Heading font, Body font, Mono font (for code)
+  • Specify: Font weights for H1, H2, H3, H4, Body, Caption, Overline
+  • Provide Google Fonts import links
+  • Define type scale (e.g., 1.25 ratio)
+  • Define line heights and letter spacing rules
+
+SECTION 2: SPACING & LAYOUT
+  • Define spacing scale (4px or 8px base)
+  • Define max-width containers (e.g., 1280px for content, 1440px for full-width)
+  • Define grid system (12-column, 8-column, or custom)
+  • Define section padding (desktop, tablet, mobile)
+
+SECTION 3: ICONOGRAPHY
+  • Style: Outline vs. filled vs. duotone
+  • Stroke weight (e.g., 1.5px)
+  • Corner radius (sharp, rounded, fully rounded)
+  • Size scale (16px, 20px, 24px, 32px)
+  • Recommended icon library (Lucide, Heroicons, Phosphor, etc.)
+
+SECTION 4: MOTION & ANIMATION
+  • Define animation duration scale (fast: 150ms, medium: 300ms, slow: 500ms)
+  • Define easing curves (e.g., cubic-bezier(0.4, 0, 0.2, 1))
+  • Define which elements animate on scroll vs. hover vs. load
+  • Define reduced-motion fallbacks
+
+SECTION 5: GENERATIVE ART (Optional Hero Visuals)
+  • If brand benefits from unique visuals, use @algorithmic-art
+  • Generate a p5.js flow field, particle system, or wave pattern
+  • Provide a seed number so we can reproduce it forever
+  • Provide slider controls for live customization
+
+SECTION 6: PHOTOGRAPHY & IMAGERY STYLE
+  • Define photo style (candid vs. staged, warm vs. cool, high-contrast vs. soft)
+  • Define illustration style (if applicable)
+  • Define rules for using AI-generated images (when allowed, when banned)
+
+SECTION 7: COMPILE INTO BRAND SKILL
+  • Use @skill-creator to package everything into a `visual-system.md` file
+  • This file becomes a reusable skill for all future design work
+
+Output each section clearly with code snippets where applicable.
+
+Now ask me: "What's the brand name and vibe, and do you want generative art for the hero?"
+```
+
+---
+
+## ✅ Quick Reference: The Winning Stack (Updated)
+
+For building a **complete, professional brand + website**, install and run in this order:
+
+```
+1. @brand-master          → Full brand strategy (Leon Lin's 8-step process)
+2. @logo-pro              → Professional logo with real-world testing
+3. @palette-pro           → Accessible, unique color system
+4. @visual-system         → Typography, spacing, motion, iconography
+5. @cook                  → Run design rounds until quality bar is met
+6. @taste-skill           → Art direction + browser self-check
+7. @frontend-design       → Bold creative direction
+8. @pick-ui-library       → Assign correct component library
+9. @impeccable            → Critique and polish
+10. @algorithmic-art      → Unique generative hero visuals
+11. @web-design-guidelines → Audit accessibility
+12. @webapp-testing       → Screenshot and fix mobile
+13. @skill-creator        → Package everything into reusable brand skill
+```
+
+---
+
+This is now your **complete, living reference**. The `/brand-master` command incorporates Leon Lin's proven workflow (short prompts + strong references, mockups first, set the bar with numbers, give it time, ban slop, step-by-step build, specific feedback, let another model judge) and the **Cook skill** automates the entire loop. Bookmark this, and whenever you start a new brand project, copy the relevant `/command` into your agent. 🚀
+
+### USER
+i want to write prompt to add this skills for Hermes Agent App and Create commands to use this skills and workflows for better Logo Designs and UI and Branding and social media automation  ... etc check all chat and all added videos before  
+
+### ASSISTANT
+# 🚀 HERMES AGENT: COMPLETE SKILLS INSTALLATION & COMMAND SYSTEM
+
+Based on all our research across 20+ videos, here's your **complete Hermes Agent setup** with all skills, commands, and workflows.
+
+---
+
+## 📦 PART 1: MASTER INSTALLATION PROMPT
+
+Copy this entire prompt into your Hermes Agent to install and configure all skills:
+
+```markdown
+# HERMES AGENT: COMPLETE SKILLS INSTALLATION
+
+You are now being configured as a professional design and branding agent. Install and activate the following skill categories:
+
+## 1. CORE DESIGN SKILLS (Install First)
+
+Install these skills in order:
+
+### Anti-Slop & Design Quality
+- **Impeccable**: https://github.com/pbakaus/impeccable
+  Command: `npx skills@latest add pbakaus/impeccable`
+  Purpose: 24-command design toolkit with slop detector
+
+- **frontend-design** (Anthropic): https://github.com/anthropics/skills/tree/main/skills/frontend-design
+  Command: `npx skills@latest add anthropics/skills --skill frontend-design`
+  Purpose: Forces unique design plans before coding
+
+- **Taste Skill**: https://github.com/Leonxlnx/taste-skill
+  Command: `npx skills@latest add Leonxlnx/taste-skill`
+  Purpose: Art direction + browser self-check loop
+
+- **no-ai-design-slop** (Meng To): https://github.com/MengTo/Skills
+  Command: `npx skills@latest add MengTo/Skills`
+  Purpose: Quality gate banning AI fallbacks
+
+### UI/UX Professional Skills
+- **UI UX Pro Max**: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  Command: `npx skills@latest add nextlevelbuilder/ui-ux-pro-max-skill`
+  Purpose: 161 vetted palettes, 57 font pairings, contrast-checked
+
+- **make-interfaces-feel-better**: https://github.com/jakubkrehel/make-interfaces-feel-better
+  Command: `npx skills@latest add jakubkrehel/make-interfaces-feel-better`
+  Purpose: Micro-details (concentric radius, tabular numbers)
+
+- **emil-design-eng + animate**: https://github.com/emilkowalski/skills
+  Command: `npx skills@latest add emilkowalski/skills`
+  Purpose: Motion, micro-interactions, pick-ui-library
+
+- **Web Design Guidelines** (Vercel): https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines
+  Command: `npx skills@latest add vercel-labs/agent-skills --skill web-design-guidelines`
+  Purpose: 100+ accessibility rules
+
+- **Webapp Testing** (Anthropic): https://github.com/anthropics/skills/tree/main/skills/webapp-testing
+  Command: `npx skills@latest add anthropics/skills --skill webapp-testing`
+  Purpose: Browser screenshots + self-fixing
+
+### Advanced Design Skills
+- **Algorithmic Art** (Anthropic): https://github.com/anthropics/skills/tree/main/skills/algorithmic-art
+  Command: `npx skills@latest add anthropics/skills --skill algorithmic-art`
+  Purpose: Generative p5.js art with reproducible seeds
+
+- **Meng To's Three.js/GSAP**: https://github.com/mengto/skills
+  Command: `npx skills@latest add mengto/skills`
+  Purpose: 3D WebGL, scroll-driven animations
+
+- **Designer Skills** (Owl-Listener): https://github.com/Owl-Listener/designer-skills
+  Command: `npx skills@latest add Owl-Listener/designer-skills`
+  Purpose: Hick's Law, Fitts's Law, critique-screen
+
+## 2. BRANDING & LOGO SKILLS
+
+- **logo-design-skill**: https://github.com/kaankiziltug/logo-design-skill
+  Command: `npx skills@latest add kaankiziltug/logo-design-skill`
+  Purpose: Researches 1,400+ logos, tests at 16px, full brand kit
+
+- **Brand Guidelines** (Anthropic): https://github.com/anthropics/skills/tree/main/skills/brand-guidelines
+  Command: `npx skills@latest add anthropics/skills --skill brand-guidelines`
+  Purpose: Captures brand into reusable skill
+
+- **Brand Identity** (Rampstack): https://github.com/rampstackco/claude-skills/tree/main/skills/brand-identity
+  Command: `npx skills@latest add rampstackco/claude-skills --skill brand-identity`
+  Purpose: Generates new identity from brief
+
+- **Theme Factory** (Anthropic): https://github.com/anthropics/skills/tree/main/skills/theme-factory
+  Command: `npx skills@latest add anthropics/skills --skill theme-factory`
+  Purpose: Apply brand theme to decks/docs
+
+- **Skill Creator** (Anthropic): https://github.com/anthropics/skills/tree/main/skills/skill-creator
+  Command: `npx skills@latest add anthropics/skills --skill skill-creator`
+  Purpose: Turn designs into reusable skills
+
+## 3. WORKFLOW & MULTI-AGENT SKILLS
+
+- **Cook** (Leonxlnx): https://github.com/Leonxlnx/cook
+  Command: `npx skills@latest add Leonxlnx/cook`
+  Purpose: **THE MASTER LOOP** - runs design rounds until quality bar met
+
+- **SkillClaw**: https://github.com/AMAP-ML/SkillClaw
+  Command: `npx skills@latest add AMAP-ML/SkillClaw`
+  Purpose: Passive evolution loop
+
+- **oh-my-hermes**: https://github.com/witt3rd/oh-my-hermes
+  Command: `npx skills@latest add witt3rd/oh-my-hermes`
+  Purpose: Multi-agent orchestration
+
+- **Mission-Control / Minions**: https://github.com/agent37-platform/minions
+  Command: `npx skills@latest add agent37-platform/minions`
+  Purpose: Fleet dashboard + cost tracking
+
+## 4. RESEARCH & MEDIA SKILLS
+
+- **Agent-Reach**: https://github.com/Panniantong/Agent-Reach
+  Command: `npx skills@latest add Panniantong/Agent-Reach`
+  Purpose: Unrestricted internet access
+
+- **Browser Harness**: https://github.com/browser-use/browser-harness
+  Command: `npx skills@latest add browser-use/browser-harness`
+  Purpose: Self-healing browser automation
+
+- **Defuddle**: https://github.com/kepano/defuddle
+  Command: `npx skills@latest add kepano/defuddle`
+  Purpose: Strip webpages to clean markdown
+
+- **FontPool**: https://github.com/travisvaleri/fontpool
+  Command: `npx skills@latest add travisvaleri/fontpool`
+  Purpose: Search thousands of fonts
+
+- **Humanizer**: https://github.com/blader/humanizer
+  Command: `npx skills@latest add blader/humanizer`
+  Purpose: Remove AI voice from copy
+
+- **youtube-full**: https://github.com/ZeroPointRepo/youtube-skills
+  Command: `npx skills@latest add ZeroPointRepo/youtube-skills`
+  Purpose: YouTube transcripts without API key
+
+## 5. MCP INTEGRATIONS
+
+Install these MCPs in your Hermes config:
+
+```json
+{
+  "mcpServers": {
+    "mobbin": {
+      "command": "npx",
+      "args": ["-y", "@mobbin/mcp-server"],
+      "env": {
+        "MOBBIN_API_KEY": "your_key_here"
+      }
+    },
+    "higgsfield": {
+      "command": "npx",
+      "args": ["-y", "@higgsfield/mcp"]
+    },
+    "inspo": {
+      "command": "npx",
+      "args": ["-y", "@inspo/mcp"]
+    }
+  }
+}
+```
+
+## 6. UI COMPONENT LIBRARIES (Reference Only)
+
+These aren't skills but libraries to reference in prompts:
+
+**Foundations:**
+- shadcn/ui: https://ui.shadcn.com
+- Base UI: https://base-ui.com
+- Radix UI: https://www.radix-ui.com
+- Coss UI: https://coss.com/
+- Ant Design: https://ant.design/
+
+**Specialists:**
+- Sonner: https://sonner.emilkowal.ski (toasts)
+- Vaul: https://vaul.emilkowal.ski (drawers)
+- cmdk: https://cmdk.paco.me (command menus)
+- NumberFlow: https://number-flow.barvian.me (animated numbers)
+- Motion: https://motion.dev/ (animations)
+
+**Design Components:**
+- Hero UI: https://heroui.com/
+- Align UI: https://www.alignui.com/
+- Daisy UI: https://daisyui.com/
+- Magic UI: https://magicui.design/
+- Aceternity UI: https://ui.aceternity.com/
+- 21st.dev: https://21st.dev/
+
+## INSTALLATION COMPLETE
+
+After installing all skills, activate them by loading this command system.
+```
+
+---
+
+## 🎯 PART 2: COMMAND SYSTEM
+
+Add this to your Hermes Agent's command configuration:
+
+```markdown
+# HERMES AGENT COMMAND SYSTEM
+
+## DESIGN COMMANDS
+
+### /logo - Professional Logo Design
+```
+@logo-design-skill @taste-skill @cook
+
+You are now a Senior Identity Designer. Follow this process:
+
+1. RESEARCH: Analyze industry clichés from 1,400+ logo library
+2. CONCEPTS: Propose 3 distinct concepts (abstract, wordmark, combination)
+3. TESTS: Verify at 16px, single-color, reversed, competitor shelf
+4. OUTPUT: Clean SVG + all lockups + brand guidelines
+5. ITERATE: Use @cook to refine until I approve
+
+Ask: "What company is this for, and 2 competitors?"
+```
+
+### /brand - Complete Branding System
+```
+@brand-guidelines @logo-design-skill @fontpool @taste-skill @skill-creator
+
+You are now a Senior Brand Strategist. Build complete brand in 4 phases:
+
+PHASE 1: STRATEGY
+- Company name + description
+- Target audience (age, emotion, behavior)
+- 3 competitors
+- Brand personality
+
+Output: Value proposition, voice rules, 5 banned elements, 3 visual directions
+
+PHASE 2: LOGO
+- Use @logo-design-skill
+- Research category clichés
+- Test at 16px, single-color, competitor shelf
+- Output: SVG + lockup rules
+
+PHASE 3: COLOR + TYPOGRAPHY
+- Use @fontpool for unique fonts (NOT Inter/Roboto)
+- 5-color palette with WCAG AA contrast
+- Psychological reasoning per color
+- Google Fonts import links
+
+PHASE 4: COMPILE
+- Output brand.md file with all rules
+- This becomes reusable skill
+
+Ask: "What's the company name and vibe?"
+```
+
+### /palette - Color Palette Generator
+```
+@tastemaker @taste-skill @ui-ux-pro-max
+
+Generate production-ready color system:
+
+1. MOOD SEED: Ask for mood sentence or generate 3 options
+2. PALETTE: 7 colors (Primary, Secondary, Accent, Background, Surface, Text Primary, Text Secondary)
+3. CONTRAST: Verify WCAG AA (4.5:1 minimum)
+4. DARK MODE: Generate intentional dark variant
+5. PSYCHOLOGY: Explain reasoning per color
+6. ANTI-SLOP: Verify NOT purple-blue gradient, beige-gray, neon cyberpunk
+7. OUTPUT: CSS variables + Tailwind config + Figma names
+
+Ask: "What's your brand's mood seed?"
+```
+
+### /ui - UI Component Selector
+```
+@pick-ui-library @emil-design-eng @taste-skill @impeccable
+
+You are now Senior UI Engineer. For every component:
+
+1. CLASSIFY: Foundation / Specialist / Design
+2. SELECT: Use decision tree:
+   - Corporate → Ant Design
+   - Clean SaaS → Coss UI
+   - Vibrant → Align UI
+   - Consumer → Hero UI
+   - Tailwind → Daisy UI
+   - Toasts → Sonner
+   - Drawers → Vaul
+   - Command → cmdk
+   - Numbers → NumberFlow
+   - Animations → Motion
+3. ONE STANDOUT RULE: Only 1 big animated moment per page
+4. ANTI-SLOP CHECK: No default shadcn gray, no purple gradients, no Inter-only
+5. OUTPUT: Library choice + install command + customization notes + code
+
+Ask: "What component do you want to build?"
+```
+
+### /visual - Complete Visual System
+```
+@taste-skill @fontpool @algorithmic-art @skill-creator
+
+Build complete visual language:
+
+1. TYPOGRAPHY: Unique font pairing (NOT Inter/Roboto), type scale, line heights
+2. SPACING: 4px/8px base scale, max-widths, grid system
+3. ICONOGRAPHY: Style, stroke weight, corner radius, size scale
+4. MOTION: Duration scale, easing curves, reduced-motion fallbacks
+5. GENERATIVE ART: Optional p5.js hero with seed number
+6. PHOTOGRAPHY: Define style rules
+7. COMPILE: Use @skill-creator to package into visual-system.md
+
+Ask: "What's the brand name and vibe?"
+```
+
+### /audit - Design Quality Audit
+```
+@impeccable @designer-skills @web-design-guidelines @webapp-testing
+
+Audit design against:
+
+1. @impeccable: 46 AI slop patterns
+2. @designer-skills: Hick's Law (max 5-7 choices), Fitts's Law (≥44px targets)
+3. @web-design-guidelines: 100+ accessibility rules
+4. @webapp-testing: Screenshots at 375px, 768px, 1440px
+
+Output scorecard:
+- Slop Score: X/46
+- Hick's Law: PASS/FAIL
+- Fitts's Law: PASS/FAIL
+- Accessibility: X/100
+- Responsive: PASS/FAIL per breakpoint
+- Overall: A/B/C/D/F
+
+Then provide fix list in priority order.
+```
+
+---
+
+## 🎨 PART 3: WORKFLOW GUIDES
+
+### WORKFLOW 1: LOGO DESIGN (Leon Lin Method)
+
+```markdown
+# LOGO DESIGN WORKFLOW
+
+## Step 1: Gather References (5 min)
+- Ask client for 3-5 logo references they admire
+- If none, use @mobbin or @inspo-mcp to pull 9-12 industry logos
+- Screenshot specific elements (not whole logos)
+
+## Step 2: Research Phase (10 min)
+- Load @logo-design-skill
+- Analyze industry clichés (e.g., tech = hexagons, finance = shields)
+- List top 5 overused patterns
+- Explicitly state how we'll avoid each
+
+## Step 3: Concept Generation (15 min)
+- Create 3 concepts:
+  1. Abstract mark (symbol only)
+  2. Wordmark (typography only)
+  3. Combination mark (symbol + wordmark)
+- For each: 1-sentence symbolism description
+- Show all 3 side-by-side
+
+## Step 4: Client Selection (5 min)
+- Ask client to pick 1 direction
+- Note any specific feedback
+
+## Step 5: Real-World Testing (20 min)
+- Test chosen concept at:
+  ✓ 16px favicon
+  ✓ Single color (black)
+  ✓ Single color (white)
+  ✓ Reversed on dark
+  ✓ Blurred slightly
+  ✓ Next to 2 competitors
+- Document pass/fail for each
+
+## Step 6: Refinement Loop (30 min)
+- Use @cook to iterate
+- Set quality bar: 99%
+- Self-score honestly after each round
+- Keep refining until bar met
+
+## Step 7: Final Output (15 min)
+- Clean SVG code (no dependencies)
+- All lockups (horizontal, stacked, icon-only, wordmark-only)
+- Minimum size specs
+- Clear space rules
+- Color variations
+- Favicon instructions
+- Social media avatar version
+- Brand guidelines PDF
+
+## Step 8: Package as Skill (10 min)
+- Use @skill-creator
+- Turn into reusable brand-skill.md
+- Client can use for all future design work
+
+Total Time: ~2 hours
+```
+
+---
+
+### WORKFLOW 2: UI/UX DESIGN (Professional App)
+
+```markdown
+# UI/UX DESIGN WORKFLOW
+
+## Step 1: Design System Setup (15 min)
+- Load @ui-ux-pro-max
+- Ask: "What type of app? (SaaS, consumer, enterprise, etc.)"
+- Generate vetted palette (contrast-checked)
+- Select font pairing from database
+- Define spacing scale
+
+## Step 2: Component Library Selection (5 min)
+- Load @pick-ui-library
+- Classify each component needed
+- Assign correct library per component
+- Document install commands
+
+## Step 3: Mockup Phase (30 min)
+- Build 3 quick mockup variations as simple HTML
+- Show side-by-side on one page
+- Ask client to pick ONE direction
+- Check mobile responsiveness of each
+
+## Step 4: Static Design Build (45 min)
+- Build chosen direction with NO animations
+- Focus on layout, spacing, typography
+- Use @frontend-design for creative direction
+- Apply @make-interfaces-feel-better for micro-details
+
+## Step 5: Design Audit (15 min)
+- Run @impeccable slop detector
+- Run @web-design-guidelines accessibility check
+- Run @designer-skills (Hick's Law, Fitts's Law)
+- Fix all issues found
+
+## Step 6: Animation Phase (30 min)
+- Add animations using @emil-design-eng
+- Use reference videos for motion inspiration
+- Apply @algorithmic-art for unique hero visuals (optional)
+- Test reduced-motion fallbacks
+
+## Step 7: Browser Testing (20 min)
+- Use @webapp-testing
+- Screenshot at 375px, 768px, 1440px
+- Fix all layout bugs
+- Verify all interactions work
+
+## Step 8: Final Polish (15 min)
+- Run @impeccable /polish command
+- Final accessibility check
+- Performance optimization
+- Document all design decisions
+
+## Step 9: Package as Skill (10 min)
+- Use @skill-creator
+- Turn into reusable ui-skill.md
+- Client can use for all future pages
+
+Total Time: ~3 hours
+```
+
+---
+
+### WORKFLOW 3: BRANDING PROJECT (Complete)
+
+```markdown
+# BRANDING PROJECT WORKFLOW
+
+## Phase 1: Discovery (30 min)
+- Client questionnaire:
+  * Company name + 1-sentence description
+  * Target audience (demographics + psychographics)
+  * 3 competitors
+  * Brand personality (3 adjectives)
+  * 5 reference brands they admire
+  * Mood seed sentence
+
+## Phase 2: Strategy (45 min)
+- Use @brand-guidelines
+- Output:
+  * Core value proposition
+  * Brand voice rules (formality, emoji usage, sentence length)
+  * 5 BANNED elements (anti-slop list)
+  * 3 distinct visual directions with rationale
+- Client picks 1 direction
+
+## Phase 3: Logo Design (2 hours)
+- Follow LOGO DESIGN WORKFLOW above
+- Deliver: SVG + all lockups + guidelines
+
+## Phase 4: Color System (30 min)
+- Follow /palette command
+- Deliver: 7-color system + dark mode + CSS variables
+
+## Phase 5: Typography (20 min)
+- Use @fontpool
+- Select unique pairing (NOT Inter/Roboto/Playfair)
+- Define type scale, weights, line heights
+- Provide Google Fonts links
+
+## Phase 6: Visual System (45 min)
+- Follow /visual command
+- Define: spacing, iconography, motion, photography style
+- Optional: Generate p5.js hero art with @algorithmic-art
+
+## Phase 7: Brand Guidelines Document (1 hour)
+- Compile everything into brand.md
+- Include:
+  * Mission + voice
+  * Logo usage rules
+  * Color palette with HEX codes
+  * Typography stack
+  * Iconography style
+  * Photography style
+  * "DO NOT DO THIS" banned list
+  * Example applications
+
+## Phase 8: Skill Creation (15 min)
+- Use @skill-creator
+- Package into reusable brand-skill.md
+- Client attaches to all future design work
+
+## Phase 9: Social Media Templates (30 min)
+- Create 5 template variations:
+  * Instagram post (1080x1080)
+  * Instagram story (1080x1920)
+  * Twitter/X post (1200x675)
+  * LinkedIn post (1200x627)
+  * Facebook cover (820x312)
+- All using brand colors, fonts, logo placement
+
+## Phase 10: Presentation (15 min)
+- Create brand presentation deck
+- Show logo variations
+- Show color palette
+- Show typography
+- Show example applications
+- Deliver all files
+
+Total Time: ~6-7 hours
+```
+
+---
+
+### WORKFLOW 4: SOCIAL MEDIA AUTOMATION
+
+```markdown
+# SOCIAL MEDIA AUTOMATION WORKFLOW
+
+## Setup Phase (30 min)
+
+### 1. Brand Skill Installation
+- Ensure brand-skill.md is loaded
+- Verify all brand rules are active
+
+### 2. Content Calendar Setup
+- Ask: "What platforms? (Instagram, Twitter, LinkedIn, etc.)"
+- Ask: "Posting frequency? (daily, 3x/week, etc.)"
+- Ask: "Content pillars? (education, entertainment, promotion, etc.)"
+- Generate 30-day content calendar
+
+### 3. Template Creation
+- Create 5 post templates per platform
+- Each template includes:
+  * Layout structure
+  * Color usage rules
+  * Typography hierarchy
+  * Logo placement
+  * Image style guidelines
+
+## Content Creation Phase (Per Post: 15 min)
+
+### 1. Copywriting
+- Use @humanizer to ensure natural voice
+- Follow brand voice rules
+- Include: Hook, Value, CTA
+- Platform-specific optimization:
+  * Instagram: Visual-first, emoji-friendly
+  * Twitter: Concise, thread-friendly
+  * LinkedIn: Professional, story-driven
+
+### 2. Visual Design
+- Use brand-skill.md for consistency
+- Select appropriate template
+- Generate or source imagery:
+  * Use @algorithmic-art for unique backgrounds
+  * Use @higgsfield-mcp for AI-generated images
+  * Use @mobbin for UI screenshots (if applicable)
+
+### 3. Quality Check
+- Run @impeccable slop detector
+- Verify brand compliance
+- Check accessibility (contrast, font size)
+- Mobile preview
+
+### 4. Scheduling
+- Format for each platform:
+  * Instagram: Caption + hashtags + alt text
+  * Twitter: Thread structure if needed
+  * LinkedIn: Professional formatting
+- Generate optimal posting times
+
+## Automation Phase (Setup: 1 hour)
+
+### 1. Content Pipeline
+- Create automated workflow:
+  * Idea generation → Copywriting → Design → Review → Schedule
+- Use @cook for quality loops
+- Set up approval process
+
+### 2. Batch Creation
+- Create 1 week of content in one session
+- Use consistent templates
+- Maintain brand voice across all posts
+
+### 3. Analytics Integration
+- Track which templates perform best
+- Iterate based on engagement data
+- Update brand-skill.md with learnings
+
+## Monthly Review (1 hour)
+
+### 1. Performance Analysis
+- Review top-performing posts
+- Identify patterns in successful content
+- Note what didn't work
+
+### 2. Template Updates
+- Refresh underperforming templates
+- Add new variations based on trends
+- Update brand-skill.md if needed
+
+### 3. Strategy Adjustment
+- Adjust content pillars based on data
+- Refine posting schedule
+- Update voice rules if brand evolves
+
+Total Time: ~2 hours setup + 15 min per post
+```
+
+---
+
+### WORKFLOW 5: WEBSITE REDESIGN (Existing Site)
+
+```markdown
+# WEBSITE REDESIGN WORKFLOW
+
+## Phase 1: Audit Current Site (30 min)
+
+### 1. Screenshot Current State
+- Use @browser-harness or @agent-browser
+- Capture all pages at desktop + mobile
+- Document current pain points
+
+### 2. Run Quality Audit
+- @impeccable slop detector
+- @web-design-guidelines accessibility
+- @designer-skills (Hick's Law, Fitts's Law)
+- Document all issues
+
+### 3. Competitive Analysis
+- Use @agent-reach to research 3 competitors
+- Screenshot their best pages
+- Note what they do well
+
+## Phase 2: Reference Gathering (30 min)
+
+### 1. Client Preferences
+- Ask: "What sites do you admire? (3-5 examples)"
+- Ask: "What do you hate about your current site?"
+- Ask: "What's the #1 goal of the redesign?"
+
+### 2. Inspiration Pull
+- Use @inspo-mcp or @awards-mcp
+- Pull 9-12 strong references
+- Organize by section (hero, features, pricing, etc.)
+
+## Phase 3: Design Direction (45 min)
+
+### 1. Mockup Phase
+- Build 3 quick mockup variations
+- Show side-by-side
+- Client picks ONE direction
+
+### 2. Design System Setup
+- @ui-ux-pro-max for vetted palette
+- @fontpool for unique typography
+- Define spacing, iconography, motion rules
+
+## Phase 4: Build Phase (2 hours)
+
+### 1. Static Design (No Animations)
+- Build chosen direction
+- @frontend-design for creative direction
+- @make-interfaces-feel-better for micro-details
+- @pick-ui-library for component selection
+
+### 2. Content Migration
+- Migrate existing content
+- Optimize copy for new layout
+- Ensure all CTAs are clear
+
+### 3. Animation Layer
+- Add animations using @emil-design-eng
+- Use reference videos for motion
+- @algorithmic-art for unique hero (optional)
+- Test reduced-motion fallbacks
+
+## Phase 5: Quality Assurance (45 min)
+
+### 1. Browser Testing
+- @webapp-testing at 375px, 768px, 1440px
+- Fix all layout bugs
+- Verify all interactions
+
+### 2. Accessibility Audit
+- @web-design-guidelines full check
+- Fix all contrast issues
+- Verify keyboard navigation
+- Test screen reader compatibility
+
+### 3. Performance Check
+- Optimize images
+- Minimize CSS/JS
+- Test load times
+- Document performance metrics
+
+## Phase 6: Launch Preparation (30 min)
+
+### 1. Final Review
+- Client approval on all pages
+- Document all design decisions
+- Create style guide for future updates
+
+### 2. Deployment
+- Export clean code
+- Provide deployment instructions
+- Set up monitoring
+
+### 3. Post-Launch
+- Monitor for 48 hours
+- Fix any issues
+- Gather user feedback
+
+## Phase 7: Skill Creation (15 min)
+
+### 1. Package Design System
+- Use @skill-creator
+- Turn into reusable website-skill.md
+- Client can use for all future pages
+
+Total Time: ~5-6 hours
+```
+
+---
+
+## 📋 PART 4: QUICK REFERENCE CHEAT SHEET
+
+```markdown
+# HERMES AGENT QUICK REFERENCE
+
+## INSTALL ALL SKILLS (One Command)
+```bash
+npx skills@latest add pbakaus/impeccable anthropics/skills Leonxlnx/taste-skill MengTo/Skills nextlevelbuilder/ui-ux-pro-max-skill jakubkrehel/make-interfaces-feel-better emilkowalski/skills vercel-labs/agent-skills Leonxlnx/cook kaankiziltug/logo-design-skill travisvaleri/fontpool blader/humanizer ZeroPointRepo/youtube-skills
+```
+
+## COMMANDS AT A GLANCE
+
+| Command | Purpose | Key Skills |
+|---------|---------|------------|
+| `/logo` | Professional logo design | @logo-design-skill, @taste-skill, @cook |
+| `/brand` | Complete branding system | @brand-guidelines, @fontpool, @skill-creator |
+| `/palette` | Color palette generator | @tastemaker, @ui-ux-pro-max |
+| `/ui` | UI component selector | @pick-ui-library, @impeccable |
+| `/visual` | Complete visual system | @fontpool, @algorithmic-art |
+| `/audit` | Design quality audit | @impeccable, @designer-skills |
+| `/social` | Social media automation | @humanizer, @higgsfield-mcp |
+
+## WORKFLOW TIMES
+
+| Workflow | Time | Output |
+|----------|------|--------|
+| Logo Design | 2 hours | SVG + guidelines |
+| UI/UX Design | 3 hours | Full app design |
+| Complete Branding | 6-7 hours | Brand system + templates |
+| Social Media Setup | 2 hours + 15min/post | Automated pipeline |
+| Website Redesign | 5-6 hours | Production-ready site |
+
+## ANTI-SLOP BAN LIST (Always Load)
+
+✗ Beige/cream backgrounds  
+✗ Purple-to-blue gradients  
+✗ Inter font as only choice  
+✗ Generic serif + italic headlines  
+✗ Three identical feature cards  
+✗ Emoji as icons  
+✗ Default shadcn gray + same radius  
+✗ "Get started" as only CTA  
+
+## QUALITY BAR SETTINGS
+
+- Logo Design: 99% match to references
+- UI Design: 95% match + pass all audits
+- Branding: 98% consistency across all assets
+- Social Media: 90% brand compliance per post
+
+## MCP CONFIGURATION
+
+```json
+{
+  "mcpServers": {
+    "mobbin": { "command": "npx", "args": ["-y", "@mobbin/mcp-server"] },
+    "higgsfield": { "command": "npx", "args": ["-y", "@higgsfield/mcp"] },
+    "inspo": { "command": "npx", "args": ["-y", "@inspo/mcp"] }
+  }
+}
+```
+
+## UI LIBRARY DECISION TREE
+
+```
+Foundation needed?
+├─ Corporate → Ant Design
+├─ Clean SaaS → Coss UI
+├─ Vibrant → Align UI
+├─ Consumer → Hero UI
+├─ Tailwind → Daisy UI
+└─ Custom → shadcn/ui (customize radius/colors/font!)
+
+Specialist needed?
+├─ Toasts → Sonner
+├─ Drawers → Vaul
+├─ Command menu → cmdk
+├─ Animated numbers → NumberFlow
+└─ Animations → Motion
+
+Design component needed?
+├─ AI-specific → Beautiful UI
+├─ Landing effects → Aceternity UI
+├─ Animated → Magic UI
+├─ Flashy → RareUI
+└─ Specific search → 21st.dev
+```
+
+---
+
+## 🎯 PART 5: GETTING STARTED
+
+### Step 1: Install Skills (10 min)
+Copy the master installation prompt from Part 1 into your Hermes Agent.
+
+### Step 2: Test Commands (5 min)
+Try `/logo` with a test company to verify skills are working.
+
+### Step 3: Run First Workflow (2 hours)
+Pick one workflow from Part 3 and complete it end-to-end.
+
+### Step 4: Create Your First Brand Skill (15 min)
+Use @skill-creator to package your work into a reusable skill.
+
+### Step 5: Automate (Ongoing)
+Use the social media automation workflow to maintain consistent output.
+
+---
+
+**You now have a complete, professional design system powered by Hermes Agent.** 
+
+All skills are installed, commands are configured, workflows are documented, and you're ready to produce agency-quality work at AI speed.
+
+Save this document as your Hermes Agent master reference. Update it as new skills emerge.
+```
+
+### USER
+we can make it as prompt for grok or for manus ai app to create GitHub repo  and simple install command 
+
+### ASSISTANT
+Here is the exact prompt you can copy and paste into **Manus AI** or **Grok** to automatically generate the entire GitHub repository, complete with the one-line install script, all the skill files, commands, and workflows.
+
+***
+
+### 📋 Copy and Paste this Prompt into Manus AI or Grok:
+
+```text
+Act as an Expert AI Developer and DevOps Engineer. I need you to generate the complete file structure and code for a GitHub repository called "hermes-design-agent-pack". 
+
+This repository will contain a comprehensive suite of AI agent skills, commands, and workflows for UI/UX design, branding, logo creation, and social media automation. The target AI agents are Hermes Agent, Claude Code, Cursor, and similar CLI-based AI coding tools.
+
+Please generate the following files with their exact content. Do not summarize; write the full code and markdown for every file.
+
+### 1. Repository Structure
+Create this exact folder structure:
+```
+hermes-design-agent-pack/
+├── README.md
+├── install.sh
+├── install.bat
+├── mcp-config.json
+├── commands/
+│   ├── logo.md
+│   ├── brand.md
+│   ├── palette.md
+│   ├── ui.md
+│   ├── visual.md
+│   └── audit.md
+├── workflows/
+│   ├── logo-design.md
+│   ├── ui-ux-design.md
+│   ├── complete-branding.md
+│   └── social-media-automation.md
+└── skills/
+    ├── anti-slop-ban-list.md
+    ├── ui-library-decision-tree.md
+    └── master-skill-index.md
+```
+
+### 2. File Contents Instructions
+
+**A. `README.md`**
+- Title: "Hermes Design & Branding Agent Pack"
+- Description: A master collection of skills, commands, and workflows to build professional, "anti-slop" UI, logos, and brands using AI agents.
+- Quick Start: Show the one-line install command: `curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/hermes-design-agent-pack/main/install.sh | bash`
+- Features list: Bullet points of what it includes (Logo design, Branding, UI/UX, Social Media, Anti-slop rules).
+
+**B. `install.sh` (Bash Script)**
+- Write a robust bash script that:
+  1. Checks if the user is in a valid project directory.
+  2. Creates a `.skills` and `.commands` folder in the current directory if they don't exist.
+  3. Copies the contents from the `commands/` and `skills/` folders into those directories.
+  4. Prints a success message with instructions on how to use the `/commands`.
+  5. Includes a section that prints out the `npx skills@latest add` commands for all external GitHub skills (Impeccable, Taste Skill, Cook, Logo-design-skill, FontPool, etc.) so the user can copy-paste them to install the external dependencies.
+
+**C. `install.bat` (Windows Script)**
+- The Windows equivalent of the bash script above.
+
+**D. `mcp-config.json`**
+- Provide a pre-configured JSON block for MCP servers including Mobbin, Higgsfield, and Inspo.
+
+**E. `commands/` Directory (Write the full prompt content for each)**
+- `logo.md`: The `/logo` command. Uses @logo-design-skill, @taste-skill, @cook. Follows the 5-phase process (Research, Concepts, Real-World Tests, Output, Iterate).
+- `brand.md`: The `/brand` command. Uses @brand-guidelines, @fontpool, @skill-creator. Follows the 4-phase process (Strategy, Logo, Color/Type, Compile).
+- `palette.md`: The `/palette` command. Uses @tastemaker, @ui-ux-pro-max. Generates 7-color system, WCAG validation, dark mode, CSS variables.
+- `ui.md`: The `/ui` command. Uses @pick-ui-library, @impeccable. Includes the UI Library Decision Tree (Corporate -> Ant, Clean -> Coss, etc.) and the Anti-Slop Ban List.
+- `visual.md`: The `/visual` command. Uses @fontpool, @algorithmic-art. Covers Typography, Spacing, Iconography, Motion, and Generative Art.
+- `audit.md`: The `/audit` command. Uses @impeccable, @designer-skills, @webapp-testing. Outputs a scorecard (Slop score, Hick's Law, Fitts's Law, Accessibility).
+
+**F. `workflows/` Directory (Write the step-by-step guides)**
+- `logo-design.md`: The 8-step Leon Lin method for logo design (References -> Mockups -> Set Bar -> Give Time -> Ban Slop -> Step-by-Step -> Specific Feedback -> Judge).
+- `ui-ux-design.md`: The 9-step professional app design workflow.
+- `complete-branding.md`: The 10-phase complete branding project workflow.
+- `social-media-automation.md`: The setup, content creation, automation, and monthly review workflow.
+
+**G. `skills/` Directory**
+- `anti-slop-ban-list.md`: A strict markdown file listing the banned AI patterns (Beige backgrounds, purple-blue gradients, Inter font only, 3 identical cards, emoji icons, etc.).
+- `ui-library-decision-tree.md`: A text-based decision tree for selecting UI libraries (Foundations, Specialists, Design Components).
+- `master-skill-index.md`: A master index linking to all external GitHub repos mentioned (Impeccable, Taste Skill, Cook, Brand Guidelines, SkillClaw, etc.) with their exact `npx` install commands.
+
+### 3. Execution Rules
+- Write clean, professional Markdown for all documentation.
+- Ensure the bash script is executable and handles errors gracefully.
+- Make sure the prompts inside the `commands/` folder are highly detailed and ready to be copy-pasted directly into an AI agent's chat window.
+- Output the code blocks for every single file so I can easily copy them into my GitHub repository.
+```
+
+***
+
+### 💡 How to use this:
+
+1. **If using Manus AI:** Paste the prompt above. Manus will automatically generate the files, structure the folders, and might even offer to push it directly to a GitHub repo for you if you connect your account.
+2. **If using Grok:** Paste the prompt. Grok will output the code blocks for every file. You will just need to copy those blocks, create the files on your computer, and push them to a new GitHub repository. 
+3. **Once the repo is live:** You (or anyone else) can just run the one-line `curl` command generated in the `README.md` to instantly install all the commands and workflows into any AI coding environment!
+
+### USER
+add all skills links and all workflows and /commands ideas that guide for better Branding and UI and Logo and Design and to teach you how to use any of skills 
+
+also add all videos links as well to help ai model to understand workflow and methods to make /commands better 
+
+i want it to have all skills and videos in all previous messages 
+
+make this prompt detailed 
+
+### ASSISTANT
+Here is the ultimate, highly detailed mega-prompt. Copy and paste this entire block into **Manus AI** or **Grok**. It contains every single link, workflow, command, skill, and video reference from our entire conversation, structured perfectly for an AI to generate a complete, production-ready GitHub repository.
+
+***
+
+### 📋 Copy and Paste this Prompt into Manus AI or Grok:
+
+```text
+Act as an Expert AI Developer, DevOps Engineer, and Senior Prompt Engineer. I need you to generate the complete file structure, code, and documentation for a massive GitHub repository called "hermes-ultimate-design-agent". 
+
+This repository will be the ultimate master collection of AI agent skills, commands, workflows, and knowledge bases for UI/UX design, branding, logo creation, and social media automation. The target AI agents are Hermes Agent, Claude Code, Cursor, and similar CLI-based AI coding tools.
+
+You must generate the exact file structure and write the FULL, UNABRIDGED content for every single file. Do not summarize. Use code blocks for every file so I can easily copy them.
+
+### 1. REPOSITORY STRUCTURE
+Create this exact folder structure:
+```
+hermes-ultimate-design-agent/
+├── README.md
+├── install.sh
+├── install.bat
+├── mcp-config.json
+├── knowledge-base/
+│   ├── video-references.md
+│   ├── master-skill-index.md
+│   ├── ui-library-decision-tree.md
+│   └── anti-slop-ban-list.md
+├── commands/
+│   ├── brand-master.md
+│   ├── logo-pro.md
+│   ├── palette-pro.md
+│   ├── visual-system.md
+│   ├── ui-selector.md
+│   └── audit.md
+├── workflows/
+│   ├── logo-design-leon-lin.md
+│   ├── ui-ux-professional.md
+│   ├── complete-branding-project.md
+│   ├── social-media-automation.md
+│   └── website-redesign.md
+└── tutorials/
+    ├── how-to-use-cook.md
+    ├── how-to-use-impeccable.md
+    └── how-to-use-taste-skill.md
+```
+
+### 2. FILE CONTENTS INSTRUCTIONS
+
+#### A. `README.md`
+- Title: "Hermes Ultimate Design & Branding Agent Pack"
+- Description: The definitive master collection of skills, commands, and workflows to build professional, "anti-slop" UI, logos, and brands using AI agents.
+- Quick Start: Show the one-line install command: `curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/hermes-ultimate-design-agent/main/install.sh | bash`
+- Features list: Bullet points of what it includes.
+
+#### B. `install.sh` & `install.bat`
+- Write robust scripts that:
+  1. Check if the user is in a valid project directory.
+  2. Create `.skills`, `.commands`, and `.workflows` folders.
+  3. Copy the contents from the repo folders into those directories.
+  4. Print a success message.
+  5. Print a formatted list of `npx skills@latest add` commands for all external GitHub skills so the user can copy-paste them.
+
+#### C. `mcp-config.json`
+- Provide a pre-configured JSON block for MCP servers including Mobbin, Higgsfield, Inspo, and Awards.
+
+#### D. `knowledge-base/video-references.md` (CRITICAL)
+Create a comprehensive markdown file listing EVERY YouTube video from this project. For each video, include the URL, the channel name, and a 3-bullet summary of the specific workflows/methods the AI should learn from it. 
+Include these exact URLs:
+1. https://www.youtube.com/watch?v=IbFaY3xFpZM&t=912s (Dubibubi - 14 Hermes Skills)
+2. https://www.youtube.com/watch?v=7FU98O0JLHs (Chase AI - Design Genius)
+3. https://www.youtube.com/watch?v=mTkW6RO8moM (Zoomproof - 5 Claude Design Skills)
+4. https://www.youtube.com/watch?v=gZoU20vZaEQ (Eldar Boziev - 10 Claude Design Skills)
+5. https://www.youtube.com/watch?v=wtO_5Elp4rs (Griffin Wooldridge - Brand/Marketing)
+6. https://www.youtube.com/watch?v=XbMXCRAM0LU (Brendan Jowett - UI Libraries)
+7. https://www.youtube.com/watch?v=zsCGS-Yzjnw (Create With AI - 6 UI Design Skills)
+8. https://www.youtube.com/watch?v=_ZSrFN_ayZs (Griffin Wooldridge - UI Libraries)
+9. https://www.youtube.com/watch?v=DdePLUrzTA4 (Brendan Jowett - 5 Design Skills/Mobbin/FontPool)
+10. https://www.youtube.com/watch?v=FtC38UkSVkA (WifiCoding - Logo Design Skill)
+11. https://www.youtube.com/watch?v=OvXEvMwiBOg (Amaury de Luca - 7 UI Libraries)
+12. https://www.youtube.com/watch?v=K8Fwli2qd9A (Brendan Jowett - 5 UI Libraries)
+13. https://www.youtube.com/watch?v=ysvJDTNVt2k (Web Design Lab - 2027 Trends)
+14. https://www.youtube.com/watch?v=-bv2xKQzZio (AI LABS - Leon Lin's Workflow/Cook)
+15. https://www.youtube.com/watch?v=QUI6Ug4cHnE (Kvint Labs - UI UX Pro Max)
+16. https://www.youtube.com/watch?v=Bu4hShtK7o8 (Create With AI - Taste/Algorithmic/Meng To)
+17. https://www.youtube.com/watch?v=QDqjteRiOdI (Coding With Abbas - Frontend/Impeccable)
+18. https://www.youtube.com/watch?v=85Avki4ihNE (Nate Herk - ScrollCraft)
+19. https://www.youtube.com/watch?v=7eCK9ioNpqU (Bonus/Context video)
+
+#### E. `knowledge-base/master-skill-index.md`
+Create a massive, categorized index of EVERY skill, MCP, and UI library discussed. Include the exact GitHub URL and the exact `npx skills@latest add [repo]` command for each. 
+Categories to include:
+- Anti-Slop & Design Quality (Impeccable, frontend-design, Taste Skill, no-ai-design-slop, etc.)
+- UI/UX Professional Skills (UI UX Pro Max, make-interfaces-feel-better, emil-design-eng, Web Design Guidelines, Webapp Testing, etc.)
+- Advanced Design Skills (Algorithmic Art, Meng To's Three.js/GSAP, Designer Skills, ScrollCraft, Cook)
+- Branding & Logo Skills (logo-design-skill, Brand Guidelines, Brand Identity, Brandkit, Theme Factory, Canvas Design, Skill Creator)
+- Workflow & Multi-Agent Skills (SkillClaw, oh-my-hermes, Mission-Control, codebase-memory-mcp, Composio, etc.)
+- Research & Media Skills (Agent-Reach, Browser Harness, Defuddle, FontPool, Humanizer, youtube-full, OpenMontage, Resemble AI Detect)
+- UI Component Libraries (shadcn, Base UI, Radix, Coss UI, Ant Design, Sonner, Vaul, cmdk, NumberFlow, Motion, Hero UI, Align UI, Daisy UI, Magic UI, Aceternity, 21st.dev)
+
+#### F. `knowledge-base/ui-library-decision-tree.md`
+Write a detailed text-based decision tree and guide on how to choose the right UI library based on the project vibe (Corporate, Clean SaaS, Vibrant, Consumer, etc.).
+
+#### G. `knowledge-base/anti-slop-ban-list.md`
+Write a strict, comprehensive markdown file listing all banned AI patterns (Beige backgrounds, purple-blue gradients, Inter font only, 3 identical cards, emoji icons, default shadcn gray, etc.) based on the videos.
+
+#### H. `commands/` Directory (Write the FULL prompt content for each)
+These are the actual prompts the user will copy-paste into their AI agent. Make them highly detailed, incorporating the methods from the videos.
+- `brand-master.md`: The `/brand-master` command. Incorporates Leon Lin's 8-step process (Short prompt+refs, mockups first, set bar with number, give time, ban slop, step-by-step, specific feedback, let another model judge). Uses @cook, @taste-skill, @brand-guidelines.
+- `logo-pro.md`: The `/logo-pro` command. 5-phase process (Research industry clichés, 3 concepts, real-world tests at 16px/single-color/competitor shelf, output SVG+lockups, iterate with @cook).
+- `palette-pro.md`: The `/palette-pro` command. 7-color system, WCAG AA validation, dark mode variant, psychological rationale, anti-slop check, outputs CSS variables + Tailwind config.
+- `visual-system.md`: The `/visual-system` command. Covers Typography (via @fontpool), Spacing, Iconography, Motion, Generative Art (via @algorithmic-art), and compiles via @skill-creator.
+- `ui-selector.md`: The `/ui` command. Uses @pick-ui-library, @impeccable. Includes the UI Library Decision Tree and Anti-Slop Ban List.
+- `audit.md`: The `/audit` command. Uses @impeccable, @designer-skills (Hick's/Fitts's Law), @web-design-guidelines, @webapp-testing. Outputs a scorecard.
+
+#### I. `workflows/` Directory (Write the step-by-step guides)
+- `logo-design-leon-lin.md`: The 8-step Leon Lin method for logo design.
+- `ui-ux-professional.md`: The 9-step professional app design workflow.
+- `complete-branding-project.md`: The 10-phase complete branding project workflow.
+- `social-media-automation.md`: The setup, content creation, automation, and monthly review workflow.
+- `website-redesign.md`: The 7-phase website redesign workflow.
+
+#### J. `tutorials/` Directory (Teach the AI/User how to use the skills)
+- `how-to-use-cook.md`: Explain what the Cook skill is, how to install it, how it runs design rounds, how to set the quality bar, and how to configure the time limits.
+- `how-to-use-impeccable.md`: Explain the 24 commands (bolder, quieter, typeset, layout, polish, audit), how to run the slop detector, and how to apply it to existing code.
+- `how-to-use-taste-skill.md`: Explain how it provides art direction, how to use its redesign mode, how it runs the browser self-check loop, and how to feed it reference images.
+
+### 3. EXECUTION RULES
+- Write clean, professional Markdown for all documentation.
+- Ensure the bash script is executable and handles errors gracefully.
+- Make sure the prompts inside the `commands/` folder are highly detailed, authoritative, and ready to be copy-pasted directly into an AI agent's chat window.
+- Use the context from the `video-references.md` to inform the logic inside the commands. For example, explicitly mention "Use the 99% quality bar method from Leon Lin's video" inside the `brand-master.md` command.
+- Output the code blocks for EVERY SINGLE FILE so I can easily copy them into my GitHub repository.
+```
+
+***
+
+### 💡 How to use this:
+1. **If using Manus AI:** Paste the prompt. Manus will read the instructions, generate the entire folder structure, write all the files, and can even push it directly to a new GitHub repository for you.
+2. **If using Grok:** Paste the prompt. Grok will output the code blocks for every file. You will just need to copy those blocks, create the files on your computer, and push them to a new GitHub repository. 
+3. **Once the repo is live:** You (or anyone else) can just run the one-line `curl` command generated in the `README.md` to instantly install all the commands, workflows, and knowledge bases into any AI coding environment!
+
+### USER
+which took will be better to do this task ?? grok or manus ??
+
+### ASSISTANT
+For this specific task—generating a massive, multi-file repository structure and pushing it to GitHub—**Manus AI is the clear winner**, but **Grok** has a specific use case where it might be better depending on how you like to work.
+
+Here is the breakdown of which tool to choose and why:
+
+### 🏆 The Winner for Execution: Manus AI
+**Choose Manus if:** You want the AI to actually *do the work* of creating the files, structuring the folders, and pushing it to a live GitHub repository for you.
+
+*   **Why it’s better for this:** Manus is an **autonomous agent**, not just a chatbot. When you give it that massive prompt, it won't just spit out text blocks. It will actually create the folders, write the individual `.md` and `.sh` files on its virtual machine, test the bash script, and use its GitHub integration to push the finished repo to your account. 
+*   **The Experience:** You give it the prompt, go grab a coffee, and come back to a link to your newly created, fully populated GitHub repository.
+
+### 🥈 The Winner for Raw Generation: Grok (Grok 3 / Big Brain)
+**Choose Grok if:** You want to read, review, and manually copy-paste the code blocks yourself to ensure every single word is exactly how you want it before you create the files.
+
+*   **Why it’s better for this:** Grok has a massive context window and is incredibly fast at generating long-form, highly structured Markdown and code blocks. It will output the exact contents of every file in neat code blocks. 
+*   **The Catch:** Grok is a chat interface. It will generate the text, but **you** will have to manually create the folders on your computer, create the files, paste the code, and push it to GitHub yourself. Also, because the prompt is so huge, you might have to type "continue" a few times if it hits an output length limit.
+
+---
+
+### 💡 The Verdict & Recommendation
+
+**Use Manus AI.** 
+
+Because your goal is to create a **GitHub repository** with a specific folder structure and an install script, Manus's ability to act as an agent and interact with file systems/GitHub makes it the perfect tool for this. 
+
+**Pro-Tip for using Manus:**
+When you paste the prompt into Manus, add this one extra line at the very end:
+> *"Once you have generated all the files and verified the folder structure, please create a new GitHub repository named 'hermes-ultimate-design-agent' and push all these files to it. Provide me with the repo link when finished."*
+
+*(Note: If you don't have access to Manus, or if you prefer to just copy-paste the code yourself, **Grok** or **Claude 3.5 Sonnet** will generate the absolute best, most detailed text output for you to copy.)*
+
+### USER
+improve and polish prompt for Manus AI
+
+### ASSISTANT
+Here is the highly polished, agent-optimized prompt specifically designed for **Manus AI**. 
+
+It is structured to leverage Manus's autonomous capabilities (file creation, terminal execution, and GitHub deployment) while preventing it from wasting time searching the web for information you've already provided.
+
+***
+
+### 📋 Copy and Paste this EXACT Prompt into Manus AI:
+
+```text
+You are an autonomous AI DevOps Engineer, Senior Prompt Engineer, and Expert UI/UX Designer. Your mission is to build, populate, and deploy a comprehensive GitHub repository called "hermes-ultimate-design-agent". 
+
+This repository will serve as the definitive master collection of AI agent skills, commands, workflows, and knowledge bases for UI/UX design, branding, logo creation, and social media automation. The target AI agents are Hermes Agent, Claude Code, Cursor, and similar CLI-based tools.
+
+### ⚠️ CRITICAL EXECUTION RULES
+1. Do NOT waste time searching the web for the video contents or skill details. I have provided the exact context and URLs below. Use them directly.
+2. Create the files locally in your workspace first. 
+3. Once all files are generated and verified, push the entire repository to GitHub.
+4. If you need GitHub authentication to push the code, pause and ask me for my GitHub credentials or token.
+
+---
+
+### PHASE 1: REPOSITORY STRUCTURE
+Create this exact folder structure in your workspace:
+```text
+hermes-ultimate-design-agent/
+├── README.md
+├── LICENSE (MIT)
+├── install.sh
+├── install.bat
+├── mcp-config.json
+├── knowledge-base/
+│   ├── video-references.md
+│   ├── master-skill-index.md
+│   ├── ui-library-decision-tree.md
+│   └── anti-slop-ban-list.md
+├── commands/
+│   ├── brand-master.md
+│   ├── logo-pro.md
+│   ├── palette-pro.md
+│   ├── visual-system.md
+│   ├── ui-selector.md
+│   └── audit.md
+├── workflows/
+│   ├── logo-design-leon-lin.md
+│   ├── ui-ux-professional.md
+│   ├── complete-branding-project.md
+│   ├── social-media-automation.md
+│   └── website-redesign.md
+└── tutorials/
+    ├── how-to-use-cook.md
+    ├── how-to-use-impeccable.md
+    └── how-to-use-taste-skill.md
+```
+
+### PHASE 2: FILE CONTENT GENERATION
+Write the FULL, UNABRIDGED content for every single file. Do not summarize. 
+
+**1. README.md**
+- Title: "Hermes Ultimate Design & Branding Agent Pack"
+- Quick Start: `curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/hermes-ultimate-design-agent/main/install.sh | bash`
+- Features list and a brief "How it Works" section.
+
+**2. install.sh & install.bat**
+- Robust scripts that create `.skills`, `.commands`, and `.workflows` folders in the user's current directory.
+- Copy contents from the repo folders into those directories.
+- Print a formatted list of `npx skills@latest add` commands for all external GitHub skills so the user can install them.
+
+**3. mcp-config.json**
+- Pre-configured JSON block for MCP servers: Mobbin, Higgsfield, Inspo, and Awards.
+
+**4. knowledge-base/video-references.md**
+- Create a comprehensive markdown table listing EVERY YouTube video from this project. 
+- Columns: URL, Channel Name, Core Workflow/Method Taught.
+- Include these EXACT URLs:
+  1. https://www.youtube.com/watch?v=IbFaY3xFpZM&t=912s (Dubibubi - 14 Hermes Skills)
+  2. https://www.youtube.com/watch?v=7FU98O0JLHs (Chase AI - Design Genius)
+  3. https://www.youtube.com/watch?v=mTkW6RO8moM (Zoomproof - 5 Claude Design Skills)
+  4. https://www.youtube.com/watch?v=gZoU20vZaEQ (Eldar Boziev - 10 Claude Design Skills)
+  5. https://www.youtube.com/watch?v=wtO_5Elp4rs (Griffin Wooldridge - Brand/Marketing)
+  6. https://www.youtube.com/watch?v=XbMXCRAM0LU (Brendan Jowett - UI Libraries)
+  7. https://www.youtube.com/watch?v=zsCGS-Yzjnw (Create With AI - 6 UI Design Skills)
+  8. https://www.youtube.com/watch?v=_ZSrFN_ayZs (Griffin Wooldridge - UI Libraries)
+  9. https://www.youtube.com/watch?v=DdePLUrzTA4 (Brendan Jowett - 5 Design Skills/Mobbin/FontPool)
+  10. https://www.youtube.com/watch?v=FtC38UkSVkA (WifiCoding - Logo Design Skill)
+  11. https://www.youtube.com/watch?v=OvXEvMwiBOg (Amaury de Luca - 7 UI Libraries)
+  12. https://www.youtube.com/watch?v=K8Fwli2qd9A (Brendan Jowett - 5 UI Libraries)
+  13. https://www.youtube.com/watch?v=ysvJDTNVt2k (Web Design Lab - 2027 Trends)
+  14. https://www.youtube.com/watch?v=-bv2xKQzZio (AI LABS - Leon Lin's Workflow/Cook)
+  15. https://www.youtube.com/watch?v=QUI6Ug4cHnE (Kvint Labs - UI UX Pro Max)
+  16. https://www.youtube.com/watch?v=Bu4hShtK7o8 (Create With AI - Taste/Algorithmic/Meng To)
+  17. https://www.youtube.com/watch?v=QDqjteRiOdI (Coding With Abbas - Frontend/Impeccable)
+  18. https://www.youtube.com/watch?v=85Avki4ihNE (Nate Herk - ScrollCraft)
+
+**5. knowledge-base/master-skill-index.md**
+- Categorized index of EVERY skill, MCP, and UI library discussed. 
+- Include exact GitHub URLs and `npx skills@latest add` commands.
+- Categories: Anti-Slop, UI/UX Pro, Advanced Design, Branding/Logo, Workflow/Multi-Agent, Research/Media, UI Component Libraries.
+
+**6. knowledge-base/ui-library-decision-tree.md & anti-slop-ban-list.md**
+- Decision tree for choosing UI libraries (Corporate -> Ant, Clean -> Coss, etc.).
+- Strict ban list (Beige backgrounds, purple-blue gradients, Inter font only, 3 identical cards, emoji icons, etc.).
+
+**7. commands/ Directory (The actual prompts for the AI agent)**
+- `brand-master.md`: Incorporates Leon Lin's 8-step process (Short prompt+refs, mockups first, set bar with 99% number, give time, ban slop, step-by-step, specific feedback, let another model judge). Uses @cook, @taste-skill.
+- `logo-pro.md`: 5-phase process (Research clichés, 3 concepts, real-world tests at 16px/single-color, output SVG+lockups, iterate).
+- `palette-pro.md`: 7-color system, WCAG AA validation, dark mode, psychological rationale, outputs CSS variables + Tailwind config.
+- `visual-system.md`: Typography (@fontpool), Spacing, Iconography, Motion, Generative Art (@algorithmic-art).
+- `ui-selector.md`: Uses @pick-ui-library, @impeccable. Includes Decision Tree and Ban List.
+- `audit.md`: Uses @impeccable, @designer-skills (Hick's/Fitts's Law), @webapp-testing. Outputs a scorecard.
+
+**8. workflows/ Directory (Step-by-step guides)**
+- `logo-design-leon-lin.md`: 8-step Leon Lin method.
+- `ui-ux-professional.md`: 9-step professional app design workflow.
+- `complete-branding-project.md`: 10-phase complete branding project workflow.
+- `social-media-automation.md`: Setup, content creation, automation, and monthly review.
+- `website-redesign.md`: 7-phase website redesign workflow.
+
+**9. tutorials/ Directory**
+- `how-to-use-cook.md`: How to install, set quality bars, and configure time limits.
+- `how-to-use-impeccable.md`: The 24 commands (bolder, quieter, typeset, audit) and slop detector.
+- `how-to-use-taste-skill.md`: Art direction, redesign mode, and browser self-check loop.
+
+### PHASE 3: GITHUB DEPLOYMENT
+1. Initialize a git repository in the `hermes-ultimate-design-agent` folder.
+2. Add all files and commit them with the message: "Initial commit: Ultimate Hermes Design Agent Pack".
+3. Create a new repository on GitHub named `hermes-ultimate-design-agent`.
+4. Push the local repository to GitHub.
+5. Provide me with the final live GitHub URL.
+
+### PHASE 4: VERIFICATION
+Before pushing, verify that:
+- The `install.sh` script has executable permissions (`chmod +x install.sh`).
+- All markdown files have proper headings, code blocks, and formatting.
+- The `commands/` files are written as direct, copy-pasteable prompts for an AI agent.
+
+Begin execution now. Start by creating the folder structure and generating the files.
+```
+
+***
+
+### 💡 Tips for using this with Manus AI:
+1. **GitHub Auth:** When Manus reaches Phase 3, it will likely pause and ask you to authenticate with GitHub. Have your GitHub account ready to log in via the popup it provides.
+2. **Token Limits:** If Manus stops halfway through generating the files, simply reply: *"Continue generating the remaining files exactly where you left off."*
+3. **Review:** Once it gives you the GitHub link, click it and quickly scroll through the `commands/` folder to ensure the formatting looks perfect!
+
+### USER
+before i give manus the prompt i want you to prepare Instructions for this project 
+
+### ASSISTANT
+Here is the comprehensive **Project Brief & Operating Instructions**. 
+
+When working with autonomous agents like Manus AI, providing a clear "Project Brief" before the execution steps ensures the AI understands the *vision, quality standards, and technical constraints* before it starts writing code. 
+
+You can either **paste this first** to set the context, or **combine it at the very top** of the execution prompt I gave you earlier.
+
+***
+
+### 📋 Copy and Paste this Project Brief:
+
+```text
+# PROJECT BRIEF & OPERATING INSTRUCTIONS
+# Project Name: Hermes Ultimate Design & Branding Agent Pack
+
+## 1. PROJECT VISION & SCOPE
+This project is the definitive, master-level repository for AI-driven design, branding, and UI/UX workflows. It aggregates the best practices, skills, and methodologies from top AI design experts (Leon Lin, Paul Bakaus, Meng To, Emil Kowalski, etc.) into a unified, plug-and-play system for AI coding agents (Hermes Agent, Claude Code, Cursor, etc.). 
+
+The goal is to completely eliminate generic "AI slop" (default gradients, Inter font, boring layouts) and enforce professional, agency-level taste, accessibility, and brand consistency.
+
+## 2. CORE DESIGN PHILOSOPHY (THE "ANTI-SLOP" MANDATE)
+Every command, workflow, and tutorial generated in this repository must strictly adhere to the "Anti-Slop" philosophy derived from industry-leading AI design videos:
+- **Taste over Templates:** AI must be forced to create unique design plans before writing code.
+- **Reference-Driven:** Words are secondary; visual references (Dribbble, Awwwards, Mobbin) are primary.
+- **Iterative Quality Loops:** Use skills like `@cook` to run design rounds until a 99% quality bar is met.
+- **Accessibility First:** All color palettes and UI components must pass WCAG AA contrast checks.
+- **Micro-Interactions Matter:** Professionalism is in the details (tabular numbers, concentric border radius, interruptible animations).
+
+## 3. TARGET AUDIENCE & USE CASE
+- **Users:** AI Solopreneurs, UI/UX Designers, Frontend Developers, and Brand Strategists using CLI-based AI agents.
+- **Use Case:** Users will clone this repo, run the `install.sh` script to inject commands and workflows into their agent's local memory, and then trigger specific `/commands` (like `/logo-pro` or `/brand-master`) to execute complex, multi-step design tasks.
+
+## 4. TECHNICAL & FORMATTING STANDARDS
+As an autonomous agent generating this repository, you must strictly follow these technical rules:
+- **Markdown Quality:** All `.md` files must use clean, hierarchical headings (H1, H2, H3), proper bullet points, and code blocks for code/commands.
+- **Script Robustness:** `install.sh` and `install.bat` must include error handling, directory checks, and clear success/failure terminal outputs.
+- **JSON Validity:** `mcp-config.json` must be perfectly valid JSON, ready to be dropped into a Claude/Cursor config file.
+- **Prompt Engineering:** The files in the `commands/` folder are NOT documentation; they are **direct system prompts**. They must be written in the second person ("You are now a Senior Designer..."), use authoritative language, and include explicit step-by-step instructions for the AI agent reading them.
+- **No Fluff:** Do not use generic AI intro/outro text in the generated files. Be direct, technical, and highly actionable.
+
+## 5. AI AGENT OPERATING RULES (HOW YOU MUST WORK)
+1. **No Redundant Web Searching:** I have provided the exact URLs, skill names, and video contexts. Do not waste execution time searching the web for them. Use the provided data directly.
+2. **Full Content Generation:** Do not summarize, abbreviate, or use placeholders like "[Insert code here]". Write the complete, unabridged content for every single file.
+3. **Contextual Integration:** When writing the `commands/` and `workflows/`, explicitly reference the methodologies from the provided video contexts (e.g., "Use Leon Lin's 99% quality bar method", "Apply Emil Kowalski's pick-ui-library logic").
+4. **File Isolation:** Treat every file as a standalone, production-ready asset. 
+
+## 6. DEPLOYMENT & QA PROTOCOL
+Before pushing to GitHub, you must execute the following Quality Assurance checks:
+- [ ] Verify `install.sh` has executable permissions (`chmod +x`).
+- [ ] Verify `mcp-config.json` passes a JSON syntax check.
+- [ ] Ensure all `commands/` files start with a clear trigger (e.g., "Trigger: /brand-master") and end with a specific question for the user.
+- [ ] Ensure all GitHub links in `master-skill-index.md` are correctly formatted and clickable.
+- [ ] Verify the folder structure exactly matches the requested hierarchy.
+
+## 7. FINAL OUTPUT EXPECTATION
+Once all files are generated and QA is passed, you will initialize a Git repository, commit the files, create a new GitHub repository named `hermes-ultimate-design-agent`, push the code, and provide me with the live URL.
+
+---
+[END OF PROJECT BRIEF]
+```
+
+***
+
+### 💡 How to use this with Manus AI:
+
+**Option A: The Two-Step Approach (Recommended for Manus)**
+1. Paste this **Project Brief** into Manus first and say: *"Read and internalize these project instructions. Do not generate any files yet. Just confirm you understand the vision, scope, and rules."*
+2. Once it confirms, paste the **Execution Prompt** (the one with the folder structure and file contents) and say: *"Now, execute Phase 1 through Phase 4 based on the instructions you just internalized."*
+
+**Option B: The Mega-Prompt Approach**
+Simply copy the **Project Brief** and paste it at the very top of the **Execution Prompt**, then feed the whole thing to Manus in one go. (Manus has a large context window and can handle this easily). 
+
+This ensures Manus doesn't just "write code," but actually acts as a **Senior DevOps Engineer** who understands the *design philosophy* behind the code!

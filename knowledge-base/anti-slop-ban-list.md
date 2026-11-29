@@ -11,7 +11,9 @@ applies-to:
 
 Use this list as a critique aid, not a formula that forces every project into the same aesthetic. Every decision should be justified by audience, content, references and product constraints.
 
-## Hard Bans
+## Patterns to Question
+
+The examples below are diagnostic prompts, not universal prohibitions: a pattern may be appropriate when it serves the brief. Accessibility and functional problems require investigation on their own merits. Evaluate the actual context and evidence before recommending a change.
 
 - ❌ **What:** Beige or cream default backgrounds without a brand rationale. **Why it reads as AI slop:** It substitutes a fashionable palette for an actual identity. **✅ Do instead:** Derive surfaces from brand context, content needs and contrast testing.
 - ❌ **What:** Purple-to-blue gradients as a default hero treatment. **Why it reads as AI slop:** It is an overused shortcut that communicates no specific product value. **✅ Do instead:** Use a distinctive composition, material, illustration or restrained brand color.

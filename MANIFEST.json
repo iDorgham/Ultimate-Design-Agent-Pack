@@ -4,30 +4,129 @@
   "directories": {
     "commands": {
       "target": ".commands",
-      "files": ["brand-master.md", "logo-pro.md", "palette-pro.md", "visual-system.md", "ui-selector.md", "audit.md"]
+      "files": [
+        "audit.md",
+        "brand-master.md",
+        "brand-naming.md",
+        "brand-voice.md",
+        "design-studio.md",
+        "logo-pro-concepts.md",
+        "logo-pro-stress-test.md",
+        "logo-pro.md",
+        "palette-pro.md",
+        "ui-design.md",
+        "ui-flow.md",
+        "ui-selector.md",
+        "visual-system.md"
+      ]
     },
     "workflows": {
       "target": ".workflows",
-      "files": ["logo-design-leon-lin.md", "ui-ux-professional.md", "complete-branding-project.md", "social-media-automation.md", "website-redesign.md"]
+      "files": [
+        "complete-branding-project.md",
+        "logo-design-leon-lin.md",
+        "production-routing.md",
+        "social-media-automation.md",
+        "ui-ux-professional.md",
+        "website-redesign.md"
+      ]
     },
     "knowledge-base": {
       "target": ".skills/knowledge-base",
-      "files": ["video-references.md", "master-skill-index.md", "ui-library-decision-tree.md", "anti-slop-ban-list.md"]
+      "files": [
+        "agent-skill-installation.md",
+        "anti-slop-ban-list.md",
+        "art-direction.md",
+        "master-skill-index.md",
+        "ui-library-decision-tree.md",
+        "video-references.md"
+      ]
     },
     "tutorials": {
       "target": ".skills/tutorials",
-      "files": ["how-to-use-cook.md", "how-to-use-impeccable.md", "how-to-use-taste-skill.md"]
+      "files": [
+        "how-to-use-cook.md",
+        "how-to-use-impeccable.md",
+        "how-to-use-taste-skill.md"
+      ]
+    },
+    "templates": {
+      "target": ".skills/templates",
+      "files": [
+        "command-template.md",
+        "project-record.md"
+      ]
+    },
+    "skills": {
+      "target": ".skills/pack",
+      "files": [
+        "accessibility-audit/SKILL.md",
+        "brand-strategy/SKILL.md",
+        "design-critique/SKILL.md",
+        "design-handoff/SKILL.md",
+        "design-library-selector/SKILL.md",
+        "design-studio/SKILL.md",
+        "design-system-audit/SKILL.md",
+        "interface-design/SKILL.md",
+        "logo-craft/SKILL.md",
+        "motion-craft/SKILL.md",
+        "social-brand-kit/SKILL.md",
+        "visual-identity-system/SKILL.md",
+        "visual-reference-research/SKILL.md"
+      ]
+    },
+    "examples": {
+      "target": ".skills/examples",
+      "files": [
+        "production-journeys.md"
+      ]
     }
   },
   "external_skills": [
-    {"id":"@cook","install":"npx skills@latest add TODO/VERIFY-cook","status":"UNVERIFIED"},
-    {"id":"@taste-skill","install":"npx skills@latest add TODO/VERIFY-taste-skill","status":"UNVERIFIED"},
-    {"id":"@impeccable","install":"npx skills@latest add TODO/VERIFY-impeccable","status":"UNVERIFIED"},
-    {"id":"@pick-ui-library","install":"npx skills@latest add TODO/VERIFY-pick-ui-library","status":"UNVERIFIED"},
-    {"id":"@fontpool","install":"npx skills@latest add TODO/VERIFY-fontpool","status":"UNVERIFIED"},
-    {"id":"@algorithmic-art","install":"npx skills@latest add TODO/VERIFY-algorithmic-art","status":"UNVERIFIED"},
-    {"id":"@designer-skills","install":"npx skills@latest add TODO/VERIFY-designer-skills","status":"UNVERIFIED"},
-    {"id":"@webapp-testing","install":"npx skills@latest add TODO/VERIFY-webapp-testing","status":"UNVERIFIED"},
-    {"id":"@scrollcraft","install":"npx skills@latest add TODO/VERIFY-scrollcraft","status":"UNVERIFIED"}
+    {
+      "id": "@cook",
+      "install": "npx skills@latest add TODO/VERIFY-cook",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@taste-skill",
+      "install": "npx skills@latest add TODO/VERIFY-taste-skill",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@impeccable",
+      "install": "npx skills@latest add TODO/VERIFY-impeccable",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@pick-ui-library",
+      "install": "npx skills@latest add TODO/VERIFY-pick-ui-library",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@fontpool",
+      "install": "npx skills@latest add TODO/VERIFY-fontpool",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@algorithmic-art",
+      "install": "npx skills@latest add TODO/VERIFY-algorithmic-art",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@designer-skills",
+      "install": "npx skills@latest add TODO/VERIFY-designer-skills",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@webapp-testing",
+      "install": "npx skills@latest add TODO/VERIFY-webapp-testing",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "@scrollcraft",
+      "install": "npx skills@latest add TODO/VERIFY-scrollcraft",
+      "status": "UNVERIFIED"
+    }
   ]
 }

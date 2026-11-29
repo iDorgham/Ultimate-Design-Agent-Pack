@@ -1,0 +1,23 @@
+---
+title: Production Routing and Handoffs
+summary: Connect pack skills through proportionate evidence and review.
+---
+
+# Production Routing and Handoffs
+
+Use `templates/project-record.md` as the common handoff between stages. Carry the goal, assumptions, evidence, decisions, actual artifacts, tests and open issues forward; do not repeat intake at every stage. Route based on the task, not the number of available skills. These are instructions for an agent, not automated orchestration.
+
+## Choose the depth
+
+- **Focused task:** Use the relevant skill, a short brief, one appropriate critique and a compact handoff. Explore alternatives where they materially improve the decision.
+- **Substantial project:** Define the brief, inspect relevant references, explore distinct directions, develop the chosen direction, review against evidence, and hand off. Adapt review gates to user authorization and project risk.
+
+## Three journeys
+
+| Journey | Suggested route | Handoff and acceptance evidence |
+|---|---|---|
+| Brand identity | `brand-strategy` → `visual-reference-research` → `logo-craft` and `visual-identity-system` → `design-critique` → `design-handoff` | Positioning and chosen direction; source and usage rights; rendered lockups and reproduction checks; editable files or disclosed limitations. |
+| Product interface | `interface-design` → `visual-reference-research` and `visual-identity-system` → `design-critique` and `accessibility-audit` → `design-handoff` | Primary task and states; selected direction; actual viewport and interaction evidence; defects, implementation notes and outstanding checks. |
+| Campaign content | `brand-strategy` → `visual-reference-research` → `social-brand-kit` → `design-critique` → `design-handoff` | Source facts and approved claims; channel and asset requirements; rights and accessibility; review status and authorized publication owner. |
+
+Use `knowledge-base/art-direction.md` for concept development and the existing detailed workflows for production-specific steps. Record if tools or evidence are unavailable, and never imply an approval, test or external publication occurred when it did not.

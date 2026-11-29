@@ -9,6 +9,8 @@ applies-to:
 
 # UI/UX Professional — 9 Steps
 
+Scale the phases to the task. Carry the primary journey, assumptions, selected direction, actual test evidence, and open issues in `templates/project-record.md`; consult `workflows/production-routing.md` for skill routing and `knowledge-base/art-direction.md` for visual exploration.
+
 ## Step 1: Discovery
 
 **Goal:** Understand users and business outcomes. **Actions:** Interview stakeholders, review analytics and constraints, separate facts from assumptions. **Prompt to paste:** “Summarize user needs, business outcomes, constraints and unanswered questions. Do not invent research.” **Exit criteria:** Validated problem statement and success measures.

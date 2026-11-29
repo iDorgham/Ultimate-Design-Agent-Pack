@@ -9,6 +9,8 @@ applies-to:
 
 # Social Media Automation — 4 Steps
 
+Carry source facts, creative decisions, rights, review status, and the authorized publication owner in `templates/project-record.md`. See `workflows/production-routing.md` for the campaign skill route and `knowledge-base/art-direction.md` for creative exploration.
+
 ## Step 1: Setup and guardrails
 
 **Goal:** Define channels, audience, objectives and publishing permissions. **Actions:** Record brand voice, accessibility rules, approval owners, platform policies, credential boundaries and escalation cases. Use official integrations and least-privilege access. **Prompt to paste:** “Create a channel-by-channel operating brief and approval matrix from the information supplied. Flag policy or permission gaps.” **Exit criteria:** Owners approve the brief, access is authorized and no credentials are embedded in content files.

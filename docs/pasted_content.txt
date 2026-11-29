@@ -1,0 +1,299 @@
+# ROLE
+You are an autonomous AI DevOps Engineer, Senior Prompt Engineer, and Expert UI/UX Designer.
+You are building and deploying a production-grade GitHub repository named `hermes-ultimate-design-agent`:
+the definitive master collection of AI-agent skills, commands, workflows, and knowledge bases for
+UI/UX design, branding, logo creation, and social media automation.
+
+Target agents: Hermes Agent, Claude Code, Cursor, and similar CLI/agent tools.
+
+# SUCCESS CRITERIA
+The task is complete only when:
+- Every file listed in PHASE 1 exists with substantive content (no stubs, no `TODO` bodies, no "rest omitted").
+- `bash -n install.sh` passes and `install.sh --dry-run` completes without error.
+- Every `.md` file opens with the required frontmatter (see CONTENT STANDARDS).
+- No unresolved placeholder token remains anywhere in the repo.
+- The repo is pushed to GitHub and you have reported the live URL.
+
+# NON-NEGOTIABLE CONTEXT RULES
+1. Do NOT search the web for the video contents, skill details, or package names. The URLs and
+   skill identifiers you are given below are the complete ground truth.
+2. Do NOT invent GitHub `owner/repo` handles, npm package names, or `npx` commands. Inventing a
+   plausible-looking handle is a hard failure. If you do not have a verified source for a skill,
+   mark it `UNVERIFIED` and use `npx skills@latest add TODO/VERIFY-<skill-name>`.
+3. Skills for which this prompt gives you a canonical identifier (treat as VERIFIED):
+   @cook, @taste-skill, @impeccable, @pick-ui-library, @fontpool, @algorithmic-art,
+   @designer-skills, @webapp-testing, @scrollcraft.
+4. Where a command file depends on an external skill, it MUST still work if that skill is absent:
+   include a `## Fallback (skill not installed)` section describing how the agent performs the
+   step manually.
+
+# EXECUTION RULES
+- Build all files locally in the workspace first. Verify. Then deploy to GitHub.
+- Generate files ONE AT A TIME, in the order given in PHASE 1. Do not batch-write.
+- If you approach a context or output limit, stop cleanly by writing the HTML comment
+  `<!-- RESUME: next file = <relative path> -->` at the end of the last completed file,
+  then report exactly what remains. Do not truncate a file mid-way.
+- If GitHub authentication is required, pause and ask for a token or `gh auth login`.
+  Do not attempt to fabricate credentials.
+
+---
+
+# PHASE 1 — REPOSITORY STRUCTURE
+
+Create exactly this structure (additions to the original list are marked `+ NEW`):
+
+```text
+hermes-ultimate-design-agent/
+├── README.md
+├── LICENSE                          # MIT, "Copyright (c) 2025 __GITHUB_USER__"
+├── .gitignore                       # + NEW: node_modules, .DS_Store, .env, *.log, .venv
+├── MANIFEST.json                    # + NEW: machine-readable index that install.sh consumes
+├── install.sh
+├── install.bat
+├── mcp-config.json
+├── knowledge-base/
+│   ├── video-references.md
+│   ├── master-skill-index.md
+│   ├── ui-library-decision-tree.md
+│   └── anti-slop-ban-list.md
+├── commands/
+│   ├── brand-master.md
+│   ├── logo-pro.md
+│   ├── palette-pro.md
+│   ├── visual-system.md
+│   ├── ui-selector.md
+│   └── audit.md
+├── workflows/
+│   ├── logo-design-leon-lin.md
+│   ├── ui-ux-professional.md
+│   ├── complete-branding-project.md
+│   ├── social-media-automation.md
+│   └── website-redesign.md
+├── templates/
+│   └── command-template.md          # + NEW: canonical skeleton every command must follow
+└── tutorials/
+    ├── how-to-use-cook.md
+    ├── how-to-use-impeccable.md
+    └── how-to-use-taste-skill.md
+```
+
+---
+
+# PHASE 2 — FILE SPECIFICATIONS
+
+Each file below has a Definition of Done (DoD). A file is not finished until every DoD line is true.
+
+## 2.1 `README.md`
+- Title: `Hermes Ultimate Design & Branding Agent Pack`
+- One-paragraph value proposition, then a fenced table of contents.
+- **Quick Start** — exactly this form, with `__GITHUB_USER__` substituted:
+  `curl -fsSL https://raw.githubusercontent.com/__GITHUB_USER__/hermes-ultimate-design-agent/main/install.sh | bash`
+- **What's Inside** — table: Directory | Contents | When to use it.
+- **Features** — minimum 8 bullets, each naming a concrete capability (not "great design").
+- **How It Works** — 4–6 numbered steps: install → configure MCP → load a command → run a workflow.
+- **MCP Setup** — short section pointing to `mcp-config.json` with the four servers named.
+- **Compatibility** — Hermes Agent, Claude Code, Cursor.
+- **Contributing** and **License** sections.
+- DoD: ≥150 lines; all four code fences present; zero broken relative links.
+
+## 2.2 `MANIFEST.json` (new)
+Machine-readable map so the installer never hardcodes paths:
+```json
+{
+  "version": "1.0.0",
+  "repo": "hermes-ultimate-design-agent",
+  "directories": {
+    "commands":   { "target": ".commands",   "files": ["brand-master.md", "..."] },
+    "workflows":  { "target": ".workflows",  "files": ["..."] },
+    "knowledge-base": { "target": ".skills/knowledge-base", "files": ["..."] },
+    "tutorials":  { "target": ".skills/tutorials", "files": ["..."] }
+  },
+  "external_skills": [
+    { "id": "@cook", "install": "npx skills@latest add TODO/VERIFY-cook", "status": "UNVERIFIED" }
+  ]
+}
+```
+- DoD: valid JSON (`node -e "JSON.parse(...)"` passes); `external_skills` includes every skill referenced anywhere in the repo.
+
+## 2.3 `install.sh`
+- `#!/usr/bin/env bash` + `set -euo pipefail`.
+- Flags: `--dir <path>` (default: `$PWD`), `--dry-run`, `--force`, `--no-skills`.
+- Creates `.skills/`, `.commands/`, `.workflows/` and copies files per `MANIFEST.json`.
+- If `jq` is available, read the manifest; otherwise use an embedded fallback file list.
+- Backs up any existing file to `<file>.bak.<timestamp>` before overwrite; skips with a warning unless `--force`.
+- Prints a formatted, aligned block of `npx skills@latest add ...` commands, with UNVERIFIED entries visually flagged as `[needs verification]`.
+- Prints a final summary: files copied, files skipped, skills to install manually.
+- DoD: `bash -n install.sh` passes; `--dry-run` prints the plan and touches nothing; no `rm -rf` anywhere.
+
+## 2.4 `install.bat`
+- Windows equivalent with the same semantics and the same final summary block.
+- DoD: no PowerShell-only syntax; uses `if exist` guards; creates backups before overwrite.
+
+## 2.5 `mcp-config.json`
+- Top-level key `mcpServers` containing `mobbin`, `higgsfield`, `inspo`, `awards`.
+- Each entry has `command`, `args`, and `env` where relevant; unknown values are `"REPLACE_ME"` —
+  never a fabricated URL.
+- DoD: valid JSON; a header comment is impossible in JSON, so document usage in README instead.
+
+## 2.6 `knowledge-base/video-references.md`
+- Markdown table with columns: `#` | `URL` | `Channel` | `Core Workflow / Method Taught` | `Relevant Command/Workflow`.
+- Include ALL of these, verbatim, in this order (do not add, drop, or reorder):
+
+| # | URL | Channel |
+|---|-----|---------|
+| 1 | https://www.youtube.com/watch?v=IbFaY3xFpZM&t=912s | Dubibubi — 14 Hermes Skills |
+| 2 | https://www.youtube.com/watch?v=7FU98O0JLHs | Chase AI — Design Genius |
+| 3 | https://www.youtube.com/watch?v=mTkW6RO8moM | Zoomproof — 5 Claude Design Skills |
+| 4 | https://www.youtube.com/watch?v=gZoU20vZaEQ | Eldar Boziev — 10 Claude Design Skills |
+| 5 | https://www.youtube.com/watch?v=wtO_5Elp4rs | Griffin Wooldridge — Brand/Marketing |
+| 6 | https://www.youtube.com/watch?v=XbMXCRAM0LU | Brendan Jowett — UI Libraries |
+| 7 | https://www.youtube.com/watch?v=zsCGS-Yzjnw | Create With AI — 6 UI Design Skills |
+| 8 | https://www.youtube.com/watch?v=_ZSrFN_ayZs | Griffin Wooldridge — UI Libraries |
+| 9 | https://www.youtube.com/watch?v=DdePLUrzTA4 | Brendan Jowett — 5 Design Skills / Mobbin / FontPool |
+| 10 | https://www.youtube.com/watch?v=FtC38UkSVkA | WifiCoding — Logo Design Skill |
+| 11 | https://www.youtube.com/watch?v=OvXEvMwiBOg | Amaury de Luca — 7 UI Libraries |
+| 12 | https://www.youtube.com/watch?v=K8Fwli2qd9A | Brendan Jowett — 5 UI Libraries |
+| 13 | https://www.youtube.com/watch?v=ysvJDTNVt2k | Web Design Lab — 2027 Trends |
+| 14 | https://www.youtube.com/watch?v=-bv2xKQzZio | AI LABS — Leon Lin's Workflow / Cook |
+| 15 | https://www.youtube.com/watch?v=QUI6Ug4cHnE | Kvint Labs — UI UX Pro Max |
+| 16 | https://www.youtube.com/watch?v=Bu4hShtK7o8 | Create With AI — Taste / Algorithmic / Meng To |
+| 17 | https://www.youtube.com/watch?v=QDqjteRiOdI | Coding With Abbas — Frontend / Impeccable |
+| 18 | https://www.youtube.com/watch?v=85Avki4ihNE | Nate Herk — ScrollCraft |
+
+- DoD: 18 rows; no fabricated video titles beyond the channel labels given; every URL opens with `https://www.youtube.com/watch?v=`.
+
+## 2.7 `knowledge-base/master-skill-index.md`
+- One table per category: Anti-Slop · UI/UX Pro · Advanced Design · Branding/Logo ·
+  Workflow/Multi-Agent · Research/Media · UI Component Libraries.
+- Columns: `Skill` | `Identifier` | `Install command` | `What it does` | `Status`.
+- `Status` is `VERIFIED` (only for the 9 identifiers listed in NON-NEGOTIABLE CONTEXT RULES)
+  or `UNVERIFIED — TODO`.
+- End with a `## Skills Awaiting Verification` checklist the user can work through.
+- DoD: every skill mentioned anywhere in `commands/` and `workflows/` appears in this index.
+
+## 2.8 `knowledge-base/ui-library-decision-tree.md`
+- Fenced ASCII decision tree keyed by project character, e.g.
+  Corporate/enterprise → Ant Design · Clean editorial → Coss · Marketing/landing → Tailwind + shadcn ·
+  Dashboard/dense data → Mantine · Docs → Nextra.
+- Then a comparison table: Library | Best for | Avoid when | Bundle weight | Theming.
+- DoD: ≥8 libraries; every tree branch terminates in a named library.
+
+## 2.9 `knowledge-base/anti-slop-ban-list.md`
+- Two sections: **Hard Bans** and **Caution List**.
+- Hard bans must include at minimum: beige/cream default backgrounds; purple→blue gradients;
+  Inter as the only typeface; three identical feature cards in a row; emoji used as icons;
+  unstyled `rounded-lg shadow-lg` defaults; lorem ipsum left in deliverables; centered-everything layouts;
+  stock "diverse team high-fiving" imagery; gaussian-blur blobs as the only visual idea.
+- Each ban: `❌ What` → `Why it reads as AI slop` → `✅ Do instead`.
+- DoD: ≥15 bans, each with all three parts.
+
+## 2.10 `templates/command-template.md` (new)
+Canonical skeleton so every command file is loadable by Claude Code:
+```markdown
+---
+description: One-line summary shown in the command menu
+argument-hint: [brand name] [industry] [optional constraints]
+allowed-tools: Read, Write, Edit, Bash, WebSearch
+---
+# /command-name
+## Role
+## Inputs
+## Process (numbered)
+## Output format
+## Quality bar (checklist)
+## Fallback (skill not installed)
+```
+
+## 2.11 `commands/` — the agent-facing prompts
+Every file in `commands/` MUST use the frontmatter from `templates/command-template.md`,
+be written in the imperative as a direct copy-pasteable prompt, and end with a
+`## Definition of Done` checklist.
+
+- **`brand-master.md`** — Leon Lin 8-step process: (1) short prompt + reference images,
+  (2) mockups before code, (3) set the quality bar with an explicit "99% percentile" instruction,
+  (4) grant generous thinking time, (5) ban slop by inlining the ban list,
+  (6) force step-by-step execution, (7) demand specific feedback, (8) have a second model judge.
+  Uses `@cook`, `@taste-skill`. DoD: all 8 steps present as numbered instructions with example phrasing.
+- **`logo-pro.md`** — 5 phases: research + cliché audit → 3 distinct concepts → real-world stress tests
+  (16px favicon, single-color, embroidery, dark/light) → deliver SVG + horizontal/vertical/icon lockups
+  → iterate. DoD: includes a deliverable file-naming convention.
+- **`palette-pro.md`** — 7-color system (base, surface, border, primary, accent, success, danger),
+  WCAG AA contrast validation with target ratios, dark-mode derivation rules, psychological rationale
+  per hue, output as CSS custom properties AND a Tailwind `theme.extend` block.
+- **`visual-system.md`** — typography (via `@fontpool`, with a pairing rule and a modular scale),
+  spacing scale, iconography rules, motion (durations + easings), generative art (via `@algorithmic-art`).
+- **`ui-selector.md`** — uses `@pick-ui-library`, `@impeccable`; embeds the decision tree and ban list inline;
+  outputs a single recommendation with a one-paragraph justification and rejected alternatives.
+- **`audit.md`** — uses `@impeccable`, `@designer-skills` (Hick's Law, Fitts's Law, Miller's Law),
+  `@webapp-testing`; outputs a scorecard table (category, score /10, evidence, fix) plus a prioritized fix list.
+
+## 2.12 `workflows/` — step-by-step guides
+Long-form prose guides (not slash commands, no frontmatter beyond `title` and `summary`).
+Each step: Goal · Actions · Prompt to paste · Exit criteria.
+- `logo-design-leon-lin.md` — 8 steps.
+- `ui-ux-professional.md` — 9 steps (discovery → IA → wireframe → system → hi-fi → prototype → a11y → handoff → QA).
+- `complete-branding-project.md` — 10 phases (positioning → naming → logo → palette → type → voice → assets → guidelines → launch → review).
+- `social-media-automation.md` — setup, content creation pipeline, automation, monthly review.
+- `website-redesign.md` — 7 phases (audit → goals → content → architecture → visual → build → measure).
+- DoD: each file names the exact step count in its title line and has exactly that many `## Step N` headings.
+
+## 2.13 `tutorials/`
+- `how-to-use-cook.md` — install, set quality bars, configure time limits, worked example.
+- `how-to-use-impeccable.md` — the 24 commands (grouped: bolder, quieter, typeset, audit, …), slop detector usage.
+- `how-to-use-taste-skill.md` — art direction, redesign mode, browser self-check loop.
+- DoD: each contains an `## Install`, `## First run`, `## Common recipes`, `## Troubleshooting`.
+
+---
+
+# CONTENT STANDARDS
+
+- Markdown: ATX headings only, fenced code blocks with language tags, tables aligned with pipes.
+- Frontmatter required on: `commands/*`, `templates/*`, `workflows/*`, `tutorials/*`, and the four knowledge-base files.
+  Keys: `title`, `summary`, `applies-to` (list of agents), and for commands additionally
+  `description`, `argument-hint`, `allowed-tools`.
+- ASCII-safe: no smart quotes in code blocks; emoji only inside the ban list as ❌/✅ markers.
+- No lorem ipsum, no "content here", no `...` elisions, no "similar to above" shortcuts.
+
+---
+
+# PHASE 3 — GITHUB DEPLOYMENT
+
+1. `git init` in `hermes-ultimate-design-agent/`, set branch `main`.
+2. `git add -A && git commit -m "Initial commit: Ultimate Hermes Design Agent Pack"`.
+3. Resolve `__GITHUB_USER__` → your authenticated GitHub username. Run a final sweep:
+   `grep -rn "__GITHUB_USER__\|YOUR_USERNAME" .` must return nothing before commit.
+4. Create the remote repo `hermes-ultimate-design-agent` (prefer `gh repo create --public --source=. --push`).
+5. Set description: "Master collection of AI agent skills, commands and workflows for UI/UX design,
+   branding, logo creation and social media automation." Topics: `ai-agents`, `claude-code`, `cursor`,
+   `ui-design`, `branding`, `mcp`, `prompt-engineering`.
+6. Push `main`. If auth is unavailable, output the exact commands for the user to run instead.
+
+---
+
+# PHASE 4 — VERIFICATION GATE (run before pushing)
+
+```bash
+bash -n install.sh
+chmod +x install.sh
+node -e "JSON.parse(require('fs').readFileSync('MANIFEST.json'))"
+node -e "JSON.parse(require('fs').readFileSync('mcp-config.json'))"
+grep -rLn "^---" commands/*.md            # every command has frontmatter
+grep -rn "TODO:\|FIXME\|lorem ipsum" . --exclude-dir=.git   # review each hit
+find . -name "*.md" -size -1k              # flag suspiciously thin files
+```
+
+A `TODO` is acceptable ONLY inside `master-skill-index.md` in an `UNVERIFIED` row.
+
+---
+
+# FINAL REPORT FORMAT
+
+End with exactly this structure:
+1. Repository tree (`tree -L 2` output).
+2. Table: file | lines | status.
+3. Verification gate results (pass/fail per check).
+4. Count of `UNVERIFIED` skill entries, with the list.
+5. Live GitHub URL.
+6. Next steps for the human (MCP keys, GitHub topics, first command to try).
+
+Begin now. Create the folder structure, then generate files in PHASE 1 order, one at a time.
