@@ -35,7 +35,7 @@ def check(root=ROOT):
             errors.append(f'{skill}: invalid or mismatched name')
         if not desc:
             errors.append(f'{skill}: missing description')
-    paths = [root / 'README.md', *(root / 'docs').glob('*.md'), *(root / 'research').glob('*.md')]
+    paths = [root / 'README.md', *(root / 'docs').rglob('*.md'), root / 'research' / 'README.md']
     for group in GROUPS:
         paths.extend((root / group).rglob('*.md'))
     for path in paths:

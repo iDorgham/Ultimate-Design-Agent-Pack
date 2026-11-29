@@ -5,7 +5,7 @@ summary: Completed foundations and prioritized remaining work for Hermes Design 
 
 # Audit and Improvement Plan
 
-**Updated:** 29 November 2026. This plan records the audit and current working-tree progress; it is not a release certification. See the [PRD](PRD.md) for product goals and acceptance criteria.
+**Updated:** 29 November 2026. This plan records the audit and current working-tree progress; it is not a release certification. See the [PRD](../product/PRD.md) for product goals and acceptance criteria.
 
 ## Audit findings
 

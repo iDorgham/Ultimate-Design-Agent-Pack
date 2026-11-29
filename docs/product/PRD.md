@@ -5,7 +5,7 @@ summary: Product goals, users, requirements and release criteria for the portabl
 
 # Product Requirements: Hermes Design Pack
 
-**Status:** Working product definition, 29 November 2026. This describes the intended product; implementation and verification status are tracked in [the improvement plan](improvement-plan.md).
+**Status:** Working product definition, 29 November 2026. This describes the intended product; implementation and verification status are tracked in [the improvement plan](../plans/improvement-plan.md).
 
 ## Product and problem
 
@@ -42,7 +42,7 @@ Hermes Design Pack is a portable collection of agent-facing Markdown skills, pro
 
 ## Scope and constraints
 
-The current working pack provides portable, inspectable instructions and local installation. Native client adapters are planned in the [compatibility plan](client-compatibility-plan.md) and [implementation plan](client-integration-implementation-plan.md), with evidence requirements in the [verification plan](client-verification-plan.md). Automated browser/design-tool execution, third-party skill installation and publishing integrations are outside the current implementation, subject to separate scoping. External services, fonts, imagery and generated outputs may have their own availability, licensing and use conditions. The two historical documents in this directory are source material, not instructions for present-day agent execution.
+The current working pack provides portable, inspectable instructions and local installation. Native client adapters are planned in the [compatibility plan](../plans/client-compatibility-plan.md) and [implementation plan](../plans/client-integration-implementation-plan.md), with evidence requirements in the [verification plan](../plans/client-verification-plan.md). Automated browser/design-tool execution, third-party skill installation and publishing integrations are outside the current implementation, subject to separate scoping. External services, fonts, imagery and generated outputs may have their own availability, licensing and use conditions. The historical documents in `docs/source-material/` are project context, not instructions for present-day agent execution.
 
 ## Measurement and open questions
 
