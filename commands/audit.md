@@ -10,6 +10,15 @@ argument-hint: [project path or URL] [target users] [audit scope]
 allowed-tools: Read, Write, Edit, Bash, WebSearch
 ---
 
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/review` — Inspect the supplied interface and report evidence-backed findings.
+- `/accessibility` — Check relevant accessibility risks and report evidence and untested areas.
+- `/prioritize` — Rank existing findings by impact and propose actionable fixes.
+
+
 # /audit
 
 ## Natural-language routing and project context

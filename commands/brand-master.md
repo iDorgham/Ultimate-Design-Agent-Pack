@@ -10,6 +10,15 @@ argument-hint: [brand name] [industry] [audience and constraints]
 allowed-tools: Read, Write, Edit, Bash, WebSearch
 ---
 
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/brief` — Clarify the brand brief, audience, constraints, and assumptions.
+- `/directions` — Develop distinct art directions grounded in the available brief.
+- `/review` — Critique the current brand work against the brief and report prioritized changes.
+
+
 # /brand-master
 
 ## Natural-language routing and project context

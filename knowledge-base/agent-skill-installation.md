@@ -60,6 +60,8 @@ VS Code integration depends on the coding agent extension. This pack targets Git
 
 Agent Skills are reusable instructions that the agent activates when relevant. A slash command is a separate client-specific feature. The pack's `commands/` files are portable, copy-pasteable prompts; the `/name` trigger is a convenient invocation convention, not a guarantee that every client will register a native slash command. See the client-specific notes in the README before expecting automatic command discovery.
 
+Subcommands such as `/ui-design /flow` are also portable prompt conventions, not registered nested commands. See `knowledge-base/command-routing.md` for scoping, sequences, fallbacks, and installed paths. If a client intercepts slash syntax, invoke the relevant skill using its supported syntax and express the operation in ordinary language.
+
 ## Create and validate skills
 
 A skill requires a directory and `SKILL.md` with `name` and `description` frontmatter. The specification limits names to lowercase letters, digits and single hyphens, with a maximum of 64 characters. Keep the main skill file focused; place detailed references in supporting files when needed.

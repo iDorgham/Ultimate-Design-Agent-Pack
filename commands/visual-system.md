@@ -10,6 +10,16 @@ argument-hint: [product] [brand context] [platform] [constraints]
 allowed-tools: Read, Write, Edit, Bash, WebSearch
 ---
 
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/type` — Define the typography system and intended hierarchy.
+- `/tokens` — Specify reusable visual tokens and their intended roles.
+- `/motion` — Define motion principles and reduced-motion behavior.
+- `/review` — Audit an existing visual system and prioritize inconsistencies.
+
+
 # /visual-system
 
 ## Natural-language routing and project context

@@ -62,7 +62,19 @@ class InstallerTests(unittest.TestCase):
             route_text = route.read_text(encoding='utf-8')
             self.assertIn('references/templates-project-record.md', route_text)
             self.assertTrue((studio / 'references' / 'templates-project-record.md').is_file())
+            self.assertIn('Pipeline guide', text)
+            self.assertIn('delegation is authorized', text)
+            self.assertIn('Pipeline guide', route_text)
             self.assertTrue((skills / 'brand-master' / 'SKILL.md').is_file())
+            for name in manifest['directories']['commands']['files']:
+                installed = skills / Path(name).stem
+                content = (installed / 'SKILL.md').read_text(encoding='utf-8')
+                self.assertIn('references/knowledge-base-command-routing.md', content, name)
+                self.assertTrue((installed / 'references' / 'knowledge-base-command-routing.md').is_file(), name)
+            logo = skills / 'logo-pro'
+            self.assertTrue((logo / 'references' / 'commands-logo-pro-concepts.md').is_file())
+            self.assertTrue((logo / 'references' / 'commands-logo-pro-stress-test.md').is_file())
+            self.assertTrue((skills / 'ui-design' / 'references' / 'commands-ui-flow.md').is_file())
             skill = studio / 'SKILL.md'
             skill.write_text('existing', encoding='utf-8')
             self.assertEqual(subprocess.run(command, capture_output=True).returncode, 0)

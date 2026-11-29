@@ -2,6 +2,15 @@
 description: Generate distinct, strategically grounded logo concept territories.
 argument-hint: [brand] [audience] [positioning or references]
 ---
+
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/brief` — Extract logo constraints, audience, positioning, and assumptions.
+- `/explore` — Develop distinct concept territories and explain their rationale.
+- `/refine` — Refine a chosen existing concept while preserving its strategic intent.
+
 Trigger: /logo-pro-concepts (subcommand of /logo-pro)
 
 ## Natural-language routing and project context

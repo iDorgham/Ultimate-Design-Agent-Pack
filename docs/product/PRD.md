@@ -31,6 +31,7 @@ Hermes Design Pack is a portable collection of agent-facing Markdown skills, pro
 6. **Installation and integrations.** Maintain a single source and release inventory, offer preview and non-destructive installation by default, and back up files before forced replacement. Plan native skills and commands for the five priority environments where supported and tested, while retaining portable copies and manual fallbacks. Treat T3 Code as a host whose behavior depends on the selected provider. Clearly distinguish current behavior, planned discovery and optional external dependencies.
 7. **Research integrity.** Label AI-generated video notes as secondary and unverified until checked. Verify consequential technical, licensing and attribution claims against appropriate primary sources before making release claims.
 8. **Maintainability.** Validate manifest coverage, required skill metadata, JSON and relative links; test installer behavior. Publish a known-limitations list and a prioritized plan.
+9. **Focused command operations.** Provide discoverable, scoped subcommands and ordered sequences for portable command prompts, with natural-language alternatives and explicit host limitations. Preserve full-command behavior when no operation is selected.
 
 ## Quality and acceptance
 

@@ -2,6 +2,15 @@
 description: Define practical brand voice rules and channel-ready messaging examples.
 argument-hint: [brand] [audience] [channel or sample copy]
 ---
+
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/define` — Define voice attributes, practical rules, and examples.
+- `/examples` — Write channel-ready examples using the established voice and approved facts.
+- `/review` — Review existing copy for voice consistency and propose specific edits.
+
 Trigger: /brand-voice
 
 ## Natural-language routing and project context

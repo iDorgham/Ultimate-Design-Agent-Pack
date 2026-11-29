@@ -2,6 +2,16 @@
 description: Design a web or app interface from user task through visual direction, responsive states, and validation.
 argument-hint: [screen/flow] [users] [framework or constraints]
 ---
+
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/flow` — Map or improve a user flow using `commands/ui-flow.md` when available.
+- `/directions` — Explore distinct interface directions appropriate to the brief.
+- `/build` — Implement the requested interface in the existing stack and validate relevant behavior.
+- `/review` — Review the current interface for usability, accessibility, and responsive issues.
+
 Trigger: /ui-design
 
 ## Natural-language routing and project context

@@ -10,6 +10,15 @@ argument-hint: [framework] [project type] [team constraints] [accessibility need
 allowed-tools: Read, Write, Edit, Bash, WebSearch
 ---
 
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/constraints` — Summarize the project stack, needs, and selection constraints.
+- `/compare` — Compare viable approaches using verified current evidence.
+- `/recommend` — Recommend an approach with tradeoffs and unverified points.
+
+
 # /ui-selector
 
 ## Natural-language routing and project context

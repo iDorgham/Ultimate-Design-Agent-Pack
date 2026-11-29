@@ -10,6 +10,16 @@ argument-hint: [brand name] [industry] [audience] [constraints]
 allowed-tools: Read, Write, Edit, Bash, WebSearch
 ---
 
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/brief` — Clarify the logo brief, positioning, constraints, and relevant existing assets.
+- `/concepts` — Develop concept territories using `commands/logo-pro-concepts.md` when available.
+- `/stress-test` — Assess an existing direction using `commands/logo-pro-stress-test.md` when available.
+- `/handoff` — Prepare available logo deliverables, usage guidance, and unresolved production checks.
+
+
 # /logo-pro
 
 ## Natural-language routing and project context

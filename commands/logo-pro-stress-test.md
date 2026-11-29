@@ -2,6 +2,15 @@
 description: Stress-test an existing logo direction in realistic sizes and production contexts.
 argument-hint: [logo file or screenshot] [target uses]
 ---
+
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/sizes` — Review legibility at relevant small and large sizes.
+- `/contexts` — Assess the existing mark across relevant applications and reproduction constraints.
+- `/report` — Summarize evidence, defects, and prioritized fixes for the supplied mark.
+
 Trigger: /logo-pro-stress-test (subcommand of /logo-pro)
 
 ## Natural-language routing and project context

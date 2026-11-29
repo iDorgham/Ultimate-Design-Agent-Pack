@@ -30,3 +30,16 @@ These examples illustrate expected outputs. They are fictional, contain no compl
 **Route:** Strategy identifies the audience and message; reference research compares visual approaches; social brand kit develops channel-specific drafts; critique checks legibility and claims; handoff identifies the publication owner.
 
 **Expected record:** Approved source facts, two visual territories, channel-specific copy and accessible descriptions, image-rights and capacity questions, draft assets or specifications, review decision and publication authorization. Do not present a draft as published.
+# Natural-language coordinator scenarios
+
+These are illustrative evaluation cases, not claims of completed agent runs. When Design Studio is active, each response ends with a Pipeline guide containing current, completed and pending stages, skipped or blocked stages when applicable, and the next action.
+
+| User request | Expected route and guide behavior |
+|---|---|
+| “Critique this checkout screen.” | Inspect the supplied screen and use design critique; use a short review pipeline, identify missing evidence, and do not claim unperformed tests. |
+| “Improve our mobile booking flow.” | Inspect the product and route through interface design, appropriate research, critique and handoff; distinguish planned work from completed work. |
+| “Build an identity for my repair shop.” | Coordinate brand strategy, references, logo and identity work, review and handoff as needed; explain the route and carry approved decisions forward. |
+| “Skip research and return to concepts.” | Mark research skipped, return concepts to current, preserve actual completed work, and revise pending stages. |
+
+If specialist delegation is supported and authorized, the coordinator can assign a bounded reference review or critique with context and a deliverable. Without both conditions, it performs the work itself. In either case, it reports the actual work and any missing evidence.
+

@@ -2,6 +2,15 @@
 description: Map and improve an interface flow around the user's main task and recovery needs.
 argument-hint: [user goal] [current steps or screenshots]
 ---
+
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/map` — Map the primary task, decisions, and states.
+- `/improve` — Identify and improve friction in the existing flow.
+- `/states` — Specify empty, loading, error, success, and recovery states as relevant.
+
 Trigger: /ui-flow (subcommand of /ui-design)
 
 ## Natural-language routing and project context

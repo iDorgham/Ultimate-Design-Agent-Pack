@@ -10,6 +10,15 @@ argument-hint: [brand or product] [audience] [existing colors] [constraints]
 allowed-tools: Read, Write, Edit, Bash
 ---
 
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
+
+- `/explore` — Develop palette directions grounded in the brief.
+- `/tokens` — Define semantic light and dark tokens from the selected palette.
+- `/contrast` — Check applicable color combinations and report measured or unverified contrast.
+
+
 # /palette-pro
 
 ## Natural-language routing and project context

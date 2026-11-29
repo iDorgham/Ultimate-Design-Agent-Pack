@@ -12,6 +12,10 @@ allowed-tools: Read, Write, Edit, Bash, WebSearch
 
 # /command-name
 
+## Subcommands
+
+Follow `knowledge-base/command-routing.md`. Provide `/help` and a small set of named operations with clear, scoped outcomes. Without a subcommand, run the full command. Preserve the same evidence, authorization, and fallback rules in every operation.
+
 ## Role
 
 State the role the agent must adopt and its scope of responsibility.

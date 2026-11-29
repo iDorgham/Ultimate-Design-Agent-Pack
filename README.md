@@ -11,31 +11,30 @@ applies-to:
 
 # Hermes Design Pack
 
-### Give your AI agent a better design process.
+Reusable design skills and structured workflows for AI-assisted creative work.
 
-Turn a brief into a thoughtful brand, interface, or campaign with reusable design skills, practical prompts, and workflows that help you explore directions, critique the details, and hand off usable work.
+Hermes Design Pack helps designers, developers, and small teams turn a brief into a coherent brand, interface, or campaign. It brings together practical prompts, design guidance, and review steps so an AI agent can move from context and references to a usable handoff.
 
-[Get started](#get-started) · [Choose a starting point](#choose-a-starting-point) · [How it works](#how-it-works) · [Compatibility](#compatibility) · [Project roadmap](#project-roadmap)
+[Get started](#get-started) · [Choose a starting point](#choose-a-starting-point) · [Commands](#commands-and-subcommands) · [Compatibility](#compatibility) · [Contributing](#contributing)
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-1f6f58?style=flat-square)](LICENSE)
-![13 skills](https://img.shields.io/badge/skills-13-334e68?style=flat-square)
-![13 prompts](https://img.shields.io/badge/prompts-13-334e68?style=flat-square)
-![6 workflows](https://img.shields.io/badge/workflows-6-334e68?style=flat-square)
+**13 skills** · **13 commands** · **6 workflows** · [MIT license](LICENSE)
 
-> **The idea:** Start with the people and the problem. Study references. Explore distinct visual directions. Refine against evidence. Deliver work someone else can use.
+---
 
-## What you can make
+## What you can do
 
-- **A brand with a point of view:** clarify positioning and voice, explore logo concepts, and develop a visual identity.
-- **An interface that works:** map user journeys, design responsive states, review accessibility, and prepare an implementation handoff.
-- **A more consistent campaign:** turn approved facts into channel-ready creative briefs, content, and production guidance.
-- **A stronger existing design:** run an evidence-led critique and turn feedback into specific, testable revisions.
+| Area | From brief to outcome |
+|---|---|
+| **Brand and identity** | Clarify positioning and voice, explore logo concepts, and develop a visual system. |
+| **Product and interface** | Map user journeys, design responsive states, review accessibility, and prepare a handoff. |
+| **Campaign and content** | Turn approved facts into creative briefs, channel-ready content, and production guidance. |
+| **Review and refinement** | Critique existing work against evidence and prioritize concrete improvements. |
 
-The pack provides **instructions and supporting material**, not a standalone design app. Your agent's available tools determine whether it can research, create images, edit files, or run tests. You remain in control of the brief, decisions, and final output.
+The pack is a collection of **instructions and supporting material**, not a standalone design app. Your agent's available tools determine whether it can research, create images, edit files, or run tests. You remain in control of the brief, decisions, and final output.
 
 ## Get started
 
-You need [Python 3.9 or newer](https://www.python.org/downloads/) and Git. Clone the repository, then preview the portable installation:
+You need [Python 3.9 or newer](https://www.python.org/downloads/) and Git. Start by cloning the repository and previewing the portable installation:
 
 ```bash
 git clone https://github.com/iDorgham/Ultimate-Design-Agent-Pack.git
@@ -43,15 +42,20 @@ cd Ultimate-Design-Agent-Pack
 python scripts/install.py --dir . --dry-run
 ```
 
-On systems where `python` points to Python 2 or is unavailable, use `python3`. To install into the current project after reviewing the preview:
+Review the preview, then install into the current directory:
 
 ```bash
 python scripts/install.py --dir .
 ```
 
-The destination must already exist. Choose another existing project directory with `--dir /path/to/project`, or use your home directory for a personal copy. Existing files are skipped; `--force` backs them up before replacement. The installer does not install external skills, configure your agent, or register portable prompts as slash commands.
+To install into another project, use `--dir /path/to/project` with an existing directory. Existing files are skipped; `--force` backs them up before replacement. Use `python3` if `python` is unavailable or points to Python 2. The installer does not install external skills, configure your agent, or register portable prompts as slash commands.
 
-Prefer a shell wrapper? Run `bash install.sh --dir . --dry-run` on Unix-like systems or `install.bat --dir . --dry-run` in Windows Command Prompt. In PowerShell, use `./install.bat --dir . --dry-run`. Remove `--dry-run` when ready. The Bash wrapper has not yet been verified in a working Unix environment.
+<details>
+<summary>Shell wrappers</summary>
+
+Run `bash install.sh --dir . --dry-run` on Unix-like systems or `install.bat --dir . --dry-run` in Windows Command Prompt. In PowerShell, use `./install.bat --dir . --dry-run`. Remove `--dry-run` when ready. The Bash wrapper has not yet been verified in a working Unix environment.
+
+</details>
 
 ### Install native project skills
 
@@ -81,11 +85,43 @@ Use `--provider codex` or `--provider opencode` to match the provider selected i
 | Review a design | [Design Critique](skills/design-critique/SKILL.md) | A screenshot, prototype, or implementation, plus its goal and audience. |
 | Prepare a campaign | [Social Brand Kit](skills/social-brand-kit/SKILL.md) | The audience, message, channel, approved facts, and available assets. |
 
-**In your agent:** Describe the task in your own words; you do not need to know a slash command. Load the relevant `SKILL.md` or [command prompt](commands/) and give the agent access to your project files and references when appropriate. For example:
+**In your agent:** Describe the task in your own words; you do not need to know a slash command. The host may discover Design Studio from its description; if it does not, explicitly ask it to load the Design Studio skill or [command prompt](commands/design-studio.md). Give it access to your project files and references when appropriate. For example:
 
-> Use the Design Studio skill to improve our appointment-booking flow. Our main users are returning patients on mobile. Review the current project, propose two distinct visual directions, and identify the states and accessibility checks needed before handoff.
+> Improve our appointment-booking flow for returning patients on mobile. Review the current project, propose two distinct visual directions, and identify the states and accessibility checks needed before handoff.
+
+When Design Studio is active, it chooses relevant skills and stages, explains the route for substantial work, and finishes each response with a Pipeline guide showing current, completed and pending stages and the next action. You can say “skip research,” “return to concepts,” or “show what remains.” It may delegate bounded specialist tasks when your host supports and authorizes subagents; otherwise it performs those roles itself. See [example coordinator scenarios](examples/production-journeys.md#natural-language-coordinator-scenarios).
 
 Use the [production routing guide](workflows/production-routing.md) for an end-to-end project and the [project record](templates/project-record.md) to carry decisions and evidence between stages. Prompt labels such as `/brand-master` are conventions unless your client actually registers them.
+
+### Commands and subcommands
+
+Use a subcommand to request a specific outcome without running the entire prompt. For example:
+
+```text
+/ui-design /flow Improve our mobile booking journey
+/logo-pro /concepts /stress-test A friendly identity for a repair shop
+/design-studio /status
+```
+
+Operations in a sequence run in order and share context; dependent work needs a suitable prior output. Use `/help` with a command to list its operations. With no subcommand, the full command applies. You can also say “Use UI Design's flow operation to improve booking.” These are prompt conventions, not guaranteed native slash commands: load the corresponding prompt or skill first, and use your client's invocation syntax if it intercepts slash input. See [command routing](knowledge-base/command-routing.md) for execution and fallback rules.
+
+| Command | Available subcommands (plus `/help`) |
+|---|---|
+| `/design-studio` | `/route`, `/status`, `/handoff` |
+| `/brand-master` | `/brief`, `/directions`, `/review` |
+| `/brand-naming` | `/territories`, `/evaluate`, `/shortlist` |
+| `/brand-voice` | `/define`, `/examples`, `/review` |
+| `/logo-pro` | `/brief`, `/concepts`, `/stress-test`, `/handoff` |
+| `/logo-pro-concepts` | `/brief`, `/explore`, `/refine` |
+| `/logo-pro-stress-test` | `/sizes`, `/contexts`, `/report` |
+| `/ui-design` | `/flow`, `/directions`, `/build`, `/review` |
+| `/ui-flow` | `/map`, `/improve`, `/states` |
+| `/ui-selector` | `/constraints`, `/compare`, `/recommend` |
+| `/palette-pro` | `/explore`, `/tokens`, `/contrast` |
+| `/visual-system` | `/type`, `/tokens`, `/motion`, `/review` |
+| `/audit` | `/review`, `/accessibility`, `/prioritize` |
+
+### Keep context between sessions
 
 For work that spans multiple sessions, use the [project memory snapshot](templates/project-memory.md): keep a short current brief and next step, record meaningful decisions, and link detailed research and files. For work across several projects, the optional [workspace memory index](templates/workspace-memory.md) stores only stable preferences and links to project records. This layered setup avoids copying full conversations into every task: use the conversation for immediate context, a compact recap for session continuity, the project snapshot for current state, and linked records for detailed evidence. Design Studio is instructed to reuse prior answers, check project context before asking, and keep discovery conversational rather than repeating intake.
 
@@ -112,6 +148,8 @@ The process scales to the job: a focused critique can be short; a full identity 
 | **Other agents and editors** | Load or paste the relevant Markdown using the features your client supports. |
 
 Portable copies are installed under `.commands/`, `.workflows/`, and `.skills/` in your chosen destination. Client metadata and allowed-tool fields are conventions, not a universal schema; adapters may need to map or ignore them. Naming a sibling skill or workflow does not guarantee a client will load or invoke it: make the relevant Markdown available in context and use only tools the client actually provides. In installed copies, repository paths mentioned in guidance may need to be mapped to the installed locations. See the [agent skill installation guide](knowledge-base/agent-skill-installation.md) for additional options and limitations.
+
+For a portable installation, load `.skills/pack/design-studio/SKILL.md` or `.commands/design-studio.md`; map `workflows/` to `.workflows/`, `skills/` to `.skills/pack/`, and `templates/` and `knowledge-base/` to their respective directories under `.skills/`. Native installations bundle the coordinator's explicitly referenced support files under its `references/` directory. Neither format guarantees that a host automatically activates the coordinator or applies its guide to unrelated conversations.
 
 ## Explore the pack
 
@@ -146,4 +184,8 @@ Describe the environments and checks actually used. Keep references, licenses, c
 
 ## License
 
-[MIT](LICENSE)
+Released under the [MIT License](LICENSE).
+
+---
+
+Created by [Dorgham](https://github.com/iDorgham) · [Website](https://dorgham.me)

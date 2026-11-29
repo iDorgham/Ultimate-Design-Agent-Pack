@@ -64,6 +64,38 @@ class PackQualityTests(unittest.TestCase):
                 self.assertTrue(case['rubric']['pass'], f'{kind}/{name}: no pass criteria')
                 self.assertTrue(case['rubric']['fail'], f'{kind}/{name}: no fail criteria')
 
+    def test_coordinator_scenarios_cover_routes_and_changes(self):
+        examples = (ROOT / 'examples' / 'production-journeys.md').read_text(encoding='utf-8').casefold()
+        for scenario in ('critique this checkout', 'mobile booking flow', 'identity for my repair shop', 'skip research and return to concepts'):
+            self.assertIn(scenario, examples)
+        self.assertIn('without both conditions', examples)
+        self.assertIn('not claims of completed agent runs', examples)
+
+    def test_coordinator_keeps_pipeline_and_delegation_honest(self):
+        studio = (ROOT / 'skills' / 'design-studio' / 'SKILL.md').read_text(encoding='utf-8').casefold()
+        for requirement in ('current stage', 'completed stages', 'pending stages', 'skipped or blocked',
+                            'delegation is authorized', 'sequentially in the current agent',
+                            'do not mark a stage complete without evidence'):
+            self.assertIn(requirement, studio)
+        self.assertIn('when the brief changes', studio)
+
+    def test_command_menus_match_readme_and_routing_contract(self):
+        readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+        routing = (ROOT / 'knowledge-base' / 'command-routing.md').read_text(encoding='utf-8').casefold()
+        for phrase in ('when no subcommand is provided', 'unsupported operation',
+                       'run dependent operations in order', 'does not guarantee activation'):
+            self.assertIn(phrase, routing)
+        for path in (ROOT / 'commands').glob('*.md'):
+            content = path.read_text(encoding='utf-8')
+            menu = content.split('## Subcommands', 1)[1].split('\n## ', 1)[0]
+            operations = re.findall(r'^- `(/[-a-z]+)`', menu, re.M)
+            self.assertGreaterEqual(len(operations), 2, path.name)
+            self.assertIn('`/help`', menu)
+            self.assertIn('`knowledge-base/command-routing.md`', menu)
+            row = next(line for line in readme.splitlines() if line.startswith(f'| `/{path.stem}` |'))
+            for operation in operations:
+                self.assertIn(f'`{operation}`', row, path.name)
+
 
 if __name__ == '__main__':
     unittest.main()
