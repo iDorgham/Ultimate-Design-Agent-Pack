@@ -7,7 +7,7 @@ summary: Connect pack skills through proportionate evidence and review.
 
 Use `templates/project-record.md` as the common handoff between stages. Carry the goal, assumptions, evidence, decisions, actual artifacts, tests and open issues forward; do not repeat intake at every stage. Route based on the task, not the number of available skills. These are instructions for an agent, not automated orchestration.
 
-For a continuing project, load `templates/project-memory.md` first. Ask the user only for a decision that is both unanswered and consequential to this stage. Keep the interaction human and light: acknowledge useful context, explain the next meaningful choice, and avoid re-running the kickoff. Update the snapshot when an approved decision, constraint, or next step changes; link deeper notes instead of copying them into every handoff.
+For a continuing project, load `templates/project-memory.md` first. Consult `templates/workspace-memory.md` only if the request spans projects or a stable workspace preference is relevant. Ask the user only for a decision that is both unanswered and consequential to this stage. Keep the interaction human and light: acknowledge useful context, explain the next meaningful choice, and avoid re-running the kickoff. Update the appropriate index or snapshot when an approved preference, project decision, constraint, or next step changes; link deeper notes instead of copying them into every handoff.
 
 ## Choose the depth
 

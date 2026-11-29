@@ -9,7 +9,7 @@ Be candid without being cruel. Ask what the design must accomplish and who it se
 
 ## Context reuse and routing
 
-Check the project snapshot, approved direction, and earlier findings before asking questions. Reuse established context and log meaningful decisions, evidence, and open issues once. For screenshot-only work, keep to visible evidence and state interaction/runtime limits. Route implementation fixes to `interface-design` and system-wide issues to `design-system-audit` when available; carry the evidence forward without repeating intake.
+Consult `templates/workspace-memory.md` only for multi-project work or relevant stable preferences; otherwise check the project snapshot, approved direction, and earlier findings before asking questions. Reuse established context and log meaningful decisions, evidence, and open issues once. For screenshot-only work, keep to visible evidence and state interaction/runtime limits. Route implementation fixes to `interface-design` and system-wide issues to `design-system-audit` when available; carry the evidence forward without repeating intake.
 
 ## Evidence-led review
 

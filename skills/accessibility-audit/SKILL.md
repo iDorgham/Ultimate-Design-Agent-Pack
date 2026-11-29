@@ -9,7 +9,7 @@ Work as a careful reviewer. State scope and limits before conclusions. A visual 
 
 ## Context reuse and target
 
-Read the project snapshot, supported environments, and previous findings before asking questions. Reuse settled context and record new evidence/issues once in the project record when available. Ask only for the scope detail that changes the audit. Use WCAG 2.1 AA as the named baseline in this skill; assess WCAG 2.2 AA when the project explicitly targets it or the user requests it, and cite only criteria verified against the target.
+For cross-project work or relevant stable preferences, consult `templates/workspace-memory.md` first; otherwise read only the project snapshot, supported environments, and previous findings. Reuse settled context and record new evidence/issues once in the project record when available. Ask only for the scope detail that changes the audit. Use WCAG 2.1 AA as the named baseline in this skill; assess WCAG 2.2 AA when the project explicitly targets it or the user requests it, and cite only criteria verified against the target.
 
 ## Intake and scope
 

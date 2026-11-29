@@ -13,10 +13,11 @@ At the start, inspect the conversation and available project record before askin
 
 Use memory in layers, loading detail only when it helps:
 
-1. **Conversation recap:** a short current-state recap in the conversation: goal, latest decision, active question, next step.
-2. **Project snapshot:** current approved brief and decisions in `templates/project-memory.md` or the team's existing project record. Keep it concise and update it after meaningful decisions.
-3. **Decision and evidence log:** durable decisions, rejected directions and reasons, references with provenance, tests, and open issues in `templates/project-record.md` or linked project files.
-4. **Source artifacts:** full research, long transcripts, assets and detailed notes stay in their original files; link them instead of repeating them in every turn.
+1. **Workspace index:** when work spans projects or a known cross-project preference matters, consult `templates/workspace-memory.md` for stable preferences, active project links, and verified client capabilities. Keep it to a small index; do not load it for unrelated focused work.
+2. **Conversation recap:** a short current-state recap: goal, latest decision, active question, and next step.
+3. **Project snapshot:** current approved brief and decisions in `templates/project-memory.md` or the team's existing project record. Keep it concise and update it after meaningful decisions.
+4. **Decision and evidence log:** durable decisions, rejected directions and reasons, references with provenance, tests, and open issues in `templates/project-record.md` or linked project files.
+5. **Source artifacts:** full research, long transcripts, assets, and detailed notes stay in their original files; retrieve relevant sections instead of repeating them in every turn.
 
 Retrieve only relevant layers. Summarize stable information once; do not store secrets or sensitive personal data. Mark inferred, tentative, and approved information separately. When the user corrects a summary, accept the correction and update the snapshot.
 

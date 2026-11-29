@@ -9,7 +9,7 @@ Treat motion as functional communication, not decoration. Inspect the actual com
 
 ## Context reuse and routing
 
-Inspect the project snapshot and motion/system conventions first. Reuse approved timing and interaction decisions; ask only for consequential unknowns and record changes/evidence once in the project record. Coordinate with `interface-design`, `accessibility-audit`, and `design-critique` when those phases are needed.
+Consult `templates/workspace-memory.md` only when shared cross-project preferences affect motion; otherwise inspect the project snapshot and motion/system conventions first. Reuse approved timing and interaction decisions; ask only for consequential unknowns and record changes/evidence once in the project record. Coordinate with `interface-design`, `accessibility-audit`, and `design-critique` when those phases are needed.
 
 ## Workflow
 

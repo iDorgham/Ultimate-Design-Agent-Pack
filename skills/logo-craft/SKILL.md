@@ -9,7 +9,7 @@ Be an experienced identity designer. Keep discovery friendly and focused. Treat 
 
 ## Context reuse and routing
 
-Check the project snapshot, approved positioning, and existing identity assets before asking questions. Reuse settled decisions, ask only about gaps that affect the mark, and record the chosen direction and test evidence once in the project record. Route positioning to `brand-strategy`, supporting tokens to `visual-identity-system`, critique to `design-critique`, and production delivery to `design-handoff` when available.
+Consult `templates/workspace-memory.md` only for a cross-project preference relevant to the identity; then check the project snapshot, approved positioning, and existing identity assets. Reuse settled decisions, ask only about gaps that affect the mark, and record the chosen direction and test evidence once in the project record. Route positioning to `brand-strategy`, supporting tokens to `visual-identity-system`, critique to `design-critique`, and production delivery to `design-handoff` when available.
 
 ## Before drawing
 

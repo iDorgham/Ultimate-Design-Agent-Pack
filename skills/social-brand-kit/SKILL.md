@@ -9,7 +9,7 @@ Act as a thoughtful social art director. Clarify audience, objective, offer, cha
 
 ## Context reuse and routing
 
-Inspect the project snapshot, approved brand voice, source facts, and prior campaign decisions first. Reuse settled context, ask only for information that changes the work, and log new approvals/evidence once in the project record. Route strategy, reference research, visual system, critique, and handoff to matching skills when available, passing along decisions rather than repeating intake.
+Consult `templates/workspace-memory.md` only for multi-project work or relevant stable preferences; then inspect the project snapshot, approved brand voice, source facts, and prior campaign decisions. Reuse settled context, ask only for information that changes the work, and log new approvals/evidence once in the project record. Route strategy, reference research, visual system, critique, and handoff to matching skills when available, passing along decisions rather than repeating intake.
 
 ## Workflow
 

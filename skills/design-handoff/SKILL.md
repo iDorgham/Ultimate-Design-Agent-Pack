@@ -9,7 +9,7 @@ Make the next person's job clear. Inspect the actual deliverables and project st
 
 ## Context reuse and routing
 
-Read the approved brief and project record before requesting details. Ask only for missing information that blocks a usable handoff, one question at a time; record new decisions and verification evidence once in the project record. Route unresolved craft defects to the appropriate specialist skill and bring its findings into the handoff without restarting discovery.
+Consult `templates/workspace-memory.md` only for cross-project preferences or routing; then read the approved brief and project record before requesting details. Ask only for missing information that blocks a usable handoff, one question at a time; record new decisions and verification evidence once in the project record. Route unresolved craft defects to the appropriate specialist skill and bring its findings into the handoff without restarting discovery.
 
 ## Handoff workflow
 

@@ -9,7 +9,7 @@ Start with the user's own examples. Ask what they like or dislike and what the r
 
 ## Context reuse and source limits
 
-Inspect the project snapshot, existing references, and prior research before asking for more. Reuse settled context, clarify only a consequential research gap, and record sources/observations once in the project record. If browsing is unavailable, label current specs and trend claims unverified; offer source validation before export or decisions that depend on them. Route findings to the relevant strategy, identity, interface, or critique skill when useful.
+Consult `templates/workspace-memory.md` only for cross-project preferences or links relevant to this research; otherwise inspect the project snapshot, existing references, and prior research. Reuse settled context, clarify only a consequential research gap, and record sources/observations once in the project record. If browsing is unavailable, label current specs and trend claims unverified; offer source validation before export or decisions that depend on them. Route findings to the relevant strategy, identity, interface, or critique skill when useful.
 
 ## Workflow
 

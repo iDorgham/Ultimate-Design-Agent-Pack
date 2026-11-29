@@ -9,7 +9,7 @@ Think like a product designer who cares about task clarity and visual character.
 
 ## Context reuse and scope
 
-Inspect the project, prior conversation, and available project record before asking. Reuse settled answers, ask only for consequential missing details, and record new decisions/evidence once. Use a fast path for a bounded polish or defect fix; reserve multiple directions and a full state model for open-ended or high-impact work. Route research, system, accessibility, critique, or handoff phases to available specialist skills while carrying forward the brief.
+Consult `templates/workspace-memory.md` only for cross-project context that changes this design; otherwise inspect the project, prior conversation, and available project record. Reuse settled answers, ask only for consequential missing details, and record new decisions/evidence once. Use a fast path for a bounded polish or defect fix; reserve multiple directions and a full state model for open-ended or high-impact work. Route research, system, accessibility, critique, or handoff phases to available specialist skills while carrying forward the brief.
 
 ## Workflow
 

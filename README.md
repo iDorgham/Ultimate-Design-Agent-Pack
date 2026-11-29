@@ -87,7 +87,7 @@ Use `--provider codex` or `--provider opencode` to match the provider selected i
 
 Use the [production routing guide](workflows/production-routing.md) for an end-to-end project and the [project record](templates/project-record.md) to carry decisions and evidence between stages. Prompt labels such as `/brand-master` are conventions unless your client actually registers them.
 
-For work that spans multiple sessions, use the [project memory snapshot](templates/project-memory.md): keep a short current brief and next step, record meaningful decisions, and link detailed research and files. Design Studio is instructed to reuse prior answers, check project context before asking, and keep discovery conversational rather than repeating intake.
+For work that spans multiple sessions, use the [project memory snapshot](templates/project-memory.md): keep a short current brief and next step, record meaningful decisions, and link detailed research and files. For work across several projects, the optional [workspace memory index](templates/workspace-memory.md) stores only stable preferences and links to project records. This layered setup avoids copying full conversations into every task: use the conversation for immediate context, a compact recap for session continuity, the project snapshot for current state, and linked records for detailed evidence. Design Studio is instructed to reuse prior answers, check project context before asking, and keep discovery conversational rather than repeating intake.
 
 ## How it works
 

@@ -9,7 +9,7 @@ Be a neutral advisor. First inspect the project's actual framework and dependenc
 
 ## Context reuse and routing
 
-Inspect the project record and actual stack before asking questions; reuse prior decisions and record the recommendation and evidence once. Ask only for a consequential missing constraint. Route implementation planning to `interface-design` or system migration to `design-system-audit` when available, carrying the verified comparison forward.
+Consult `templates/workspace-memory.md` only when a reusable cross-project preference affects the choice; inspect the project record and actual stack before asking questions. Reuse prior decisions and record the recommendation and evidence once. Ask only for a consequential missing constraint. Route implementation planning to `interface-design` or system migration to `design-system-audit` when available, carrying the verified comparison forward.
 
 ## Decision process
 

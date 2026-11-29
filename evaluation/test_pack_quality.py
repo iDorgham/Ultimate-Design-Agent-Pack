@@ -32,6 +32,15 @@ class PackQualityTests(unittest.TestCase):
             self.assertTrue('natural language routing' in content or 'never require slash command syntax' in content,
                             f'{path}: missing natural-language routing guidance')
             self.assertIn('project snapshot', content, f'{path}: missing context-reuse guidance')
+            self.assertIn('workspace memory', content, f'{path}: missing optional workspace memory guidance')
+
+    def test_workspace_memory_is_compact_and_layered(self):
+        workspace_memory = (ROOT / 'templates' / 'workspace-memory.md').read_text(encoding='utf-8').casefold()
+        self.assertIn('100–150 words', workspace_memory)
+        self.assertIn('do not save full conversations', workspace_memory)
+        studio = (ROOT / 'skills' / 'design-studio' / 'SKILL.md').read_text(encoding='utf-8').casefold()
+        for layer in ('workspace index', 'conversation recap', 'project snapshot', 'evidence log', 'source artifacts'):
+            self.assertIn(layer, studio)
 
     def test_specialist_skills_reuse_context_and_route(self):
         for path in (ROOT / 'skills').glob('*/SKILL.md'):

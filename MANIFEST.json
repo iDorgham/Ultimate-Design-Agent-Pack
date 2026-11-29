@@ -55,6 +55,7 @@
       "files": [
         "command-template.md",
         "project-memory.md",
+        "workspace-memory.md",
         "project-record.md"
       ]
     },
