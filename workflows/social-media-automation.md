@@ -27,3 +27,7 @@ Carry source facts, creative decisions, rights, review status, and the authorize
 ## Step 4: Monthly review
 
 **Goal:** Improve editorial decisions from evidence. **Actions:** Review reach, engagement, conversions and moderation issues against objectives; compare like-for-like periods; record uncertainty and experiments. **Prompt to paste:** “Summarize this month's supplied metrics, separate correlation from causation and propose three testable content changes.” **Exit criteria:** Findings, experiment owners and next review date are agreed.
+
+## Arabic copy
+
+When a campaign or caption must be in Arabic, use the pinned Arabic skill listed in the [master skill index](../knowledge-base/master-skill-index.md#language-and-copy). Pass the approved brand voice, speaker, audience, market, register, terminology and campaign facts into it. Keep artwork copy, captions, CTAs, dialogue, subtitles and alt text as separate outputs. Before delivery, review rendered Arabic for shaping, RTL order, mixed-direction names and prices, wrapping and phone readability. Record the skill version and commit in the project record.

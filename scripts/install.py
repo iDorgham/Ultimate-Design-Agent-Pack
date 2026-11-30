@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 import shutil
+import subprocess
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -103,6 +104,61 @@ def package_skill(src, name, body, destination):
     return operations
 
 
+ARABIC_SKILL_ID = '@mediabubble-adv/arabic-skill'
+# Client -> upstream install preset. T3 Code and unknown hosts are skipped.
+ARABIC_TARGETS = {'claude': 'claude', 'codex': 'codex', 'hermes': 'hermes-agent', 'opencode': 'opencode'}
+PORTABLE_ARABIC_TARGETS = ['claude', 'codex']
+
+
+def confirm_arabic_install(command, assume_yes):
+    """Ask before running third-party code. --yes skips the prompt; a non-interactive run without it declines."""
+    if assume_yes:
+        return True
+    if not sys.stdin.isatty():
+        print(f'  SKIP   non-interactive run; add --yes to run: {" ".join(command)}')
+        return False
+    answer = input(f'  Run upstream installer? {" ".join(command)} [y/N] ')
+    return answer.strip().lower() in ('y', 'yes')
+
+
+def install_arabic_skill(manifest, client, dry_run, assume_yes):
+    """Install the pinned Arabic skill with its upstream installer, after confirmation.
+
+    Failures are reported as warnings; the design pack install still succeeds.
+    """
+    entry = next((e for e in manifest.get('external_skills', []) if e.get('id') == ARABIC_SKILL_ID), None)
+    if entry is None or not entry.get('package'):
+        print('\nArabic skill: no pinned package in MANIFEST.json; skipped.')
+        return
+    if client is None:
+        targets = PORTABLE_ARABIC_TARGETS
+    elif client in ARABIC_TARGETS:
+        targets = [ARABIC_TARGETS[client]]
+    else:
+        print(f'\nArabic skill: not installed for client "{client}"; run the upstream installer manually.')
+        return
+    print(f'\nArabic skill ({entry["package"]}):')
+    npx = shutil.which('npx')
+    for target in targets:
+        command = ['npx', '--yes', entry['package'], 'install', '--target', target]
+        if dry_run:
+            print(f'  PLAN   {" ".join(command)}')
+            continue
+        if not npx:
+            print(f'  WARN   npx not found; install Node.js, then run: {" ".join(command)}')
+            continue
+        if not confirm_arabic_install(command, assume_yes):
+            continue
+        print(f'  RUN    {" ".join(command)}')
+        try:
+            result = subprocess.run(command, check=False)
+        except OSError as exc:
+            print(f'  WARN   could not start npx: {exc}')
+            continue
+        if result.returncode != 0:
+            print(f'  WARN   upstream installer exited {result.returncode}; the design pack is still installed.')
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dir', help='Existing portable destination directory')
@@ -113,6 +169,8 @@ def main(argv=None):
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--force', action='store_true')
     parser.add_argument('--no-skills', action='store_true', help='Suppress external skill listing')
+    parser.add_argument('--no-arabic', action='store_true', help='Do not offer the pinned Arabic skill install')
+    parser.add_argument('--yes', action='store_true', help='Run the pinned Arabic skill installer without prompting')
     args = parser.parse_args(argv)
     if args.client:
         if args.client == 't3' and not args.provider:
@@ -175,6 +233,8 @@ def main(argv=None):
         for skill in manifest.get('external_skills', []):
             print(f"  {skill['id']}: {skill['status']}")
     print(f'\nFiles planned/copied: {copied}; skipped: {skipped}')
+    if not args.no_arabic:
+        install_arabic_skill(manifest, args.client, args.dry_run, args.yes)
     if args.dry_run:
         print('Dry run complete; no files or directories were created.')
 
