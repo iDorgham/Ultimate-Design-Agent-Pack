@@ -99,6 +99,22 @@ Not covered: user scope, slash or command invocation and arguments, same-name co
 Result: pass (project scope: discovery, invocation, reference access)
 ```
 
+### 2026-11-30 OpenClaw 2026.11.12, project scope: not tested (needs a workspace setting)
+
+```text
+Date: 2026-11-30
+Operating system: Windows 11 Pro 10.0.26300
+Client and version: OpenClaw 2026.11.12
+Command: python scripts/install.py --client openclaw --scope project --project-root <scratchpad>/smoke-openclaw; openclaw skills list; openclaw skills info design-studio
+Expected: the project's <workspace>/.agents/skills skills are listed
+Actual: installer wrote 122 files. `openclaw skills list` showed 59 skills from bundled, custodian and extra sources, none from the project. `openclaw skills info design-studio` reported "not found". The OpenClaw workspace is unset (`agents.defaults.workspace`), so OpenClaw does not look in the disposable folder. Setting that value changes your OpenClaw configuration; not done without approval.
+Result: not tested. Needs approval to set the workspace for a trial, then rerun.
+```
+
+### 2026-11-30 Codex, third attempt: still blocked by client policy
+
+Codex 0.172.0 again could not read `.agents/skills/design-studio/references/knowledge-base-art-direction.md`: "Filesystem read was blocked by policy". Result unchanged: **inconclusive**. Not retried further, and no workaround was attempted.
+
 ### Other
 
 User scope for every client, T3 Code with any provider, and the Unix wrapper were not exercised. Results: **not tested**.
