@@ -10,6 +10,9 @@ argument-hint: [brand or product] [audience] [existing colors] [constraints]
 allowed-tools: Read, Write, Edit, Bash
 ---
 
+
+Trigger: /palette-pro
+
 ## Subcommands
 
 Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.

@@ -3,6 +3,9 @@ description: Develop name territories and evaluate them against strategic and pr
 argument-hint: [brand/product] [audience] [language or restrictions]
 ---
 
+
+Trigger: /brand-naming
+
 ## Subcommands
 
 Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
@@ -11,7 +14,6 @@ Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations
 - `/evaluate` — Evaluate supplied or existing candidates against the brief and practical criteria.
 - `/shortlist` — Compare candidates and provide a reasoned shortlist with checks still needed.
 
-Trigger: /brand-naming
 
 ## Natural-language routing and project context
 

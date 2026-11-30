@@ -567,9 +567,9 @@ def main(argv=None):
         for path, reason in report.failed:
             print(f'  {path}: {reason}')
         print('Some files could not be installed; see FAILED entries above.', file=sys.stderr)
-    print(f'\nFiles planned/copied: {copied}; skipped: {skipped}')
-    if not args.no_arabic:
-        install_arabic_skill(manifest, args.client, args.dry_run, args.yes)
+    if not args.no_arabic and not report.failed:
+        for client in clients or [None]:
+            install_arabic_skill(manifest, client, args.dry_run, args.yes)
     if args.dry_run:
         print('Dry run complete; no files or directories were created.')
     return 1 if report.failed else 0

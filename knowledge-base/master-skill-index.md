@@ -65,7 +65,7 @@ Install commands below are deliberately marked unverified: the names supplied in
 
 | Skill | Identifier | Install command | What it does | Status |
 |---|---|---|---|---|
-| Awesome Arabic Skill | `@mediabubble-adv/arabic-skill` | `npx @mediabubble-adv/arabic-skill@1.2.9 install --target claude` (or `codex`, `hermes-agent`, `opencode`) | Masri-first Arabic content: briefs, writing, humanizing and audit for captions, CTAs, dialogue and alt text. Upstream: `https://github.com/mediabubble-adv/arabic-skill`, pinned at commit `f673b5e`, MIT. Keep the upstream copyright notice with any copied text. | Source pinned and checked on GitHub; install runs from `install.py` (see README). Review rendered RTL layouts before use. |
+| Awesome Arabic Skill | `@mediabubble-adv/arabic-skill` | `npx @mediabubble-adv/arabic-skill@1.2.9 install --target claude` (or `codex`, `hermes-agent`, `opencode`) | Masri-first Arabic content: briefs, writing, humanizing and audit for captions, CTAs, dialogue and alt text. [Upstream repository](https://github.com/mediabubble-adv/arabic-skill), pinned at commit `f673b5e`, MIT. Keep the upstream copyright notice with any copied text. | Source pinned and checked on GitHub; install runs from `install.py` (see README). Review rendered RTL layouts before use. |
 
 ## Skills Awaiting Verification
 
@@ -83,3 +83,9 @@ For manual workflows, use the [Cook review rounds](../tutorials/how-to-use-cook.
 - [ ] Verify canonical registry source and exact install command for `@webapp-testing`.
 - [ ] Verify canonical registry source and exact install command for `@scrollcraft`.
 - [ ] Confirm whether Mobbin is a product, reference source, or installable skill before adding any package identifier.
+
+For media plans use `skills/creative-direction/SKILL.md`, `skills/higgsfield-production/SKILL.md` and `skills/magnific-production/SKILL.md` through the production workflow.
+
+## Built-in campaign planning
+
+Use [Campaign Planning](../skills/campaign-planning/SKILL.md) and [Content Studio](../commands/content-studio.md) for campaign objectives, dated calendars, placement briefs, workload, scoped revisions, and production handoffs. The [12-topic question library](campaign-question-bank.md) supports selective intake. These files ship with the pack; they require no external skill registry. The Python helper validates and exports authored plans, not generated media or published content.

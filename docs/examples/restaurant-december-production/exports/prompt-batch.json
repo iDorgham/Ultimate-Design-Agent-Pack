@@ -1,0 +1,220 @@
+[
+  {
+    "id": "I01/S01",
+    "method": "capture",
+    "refs": [
+      "brand-dna",
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] Three-quarter tabletop portrait; keep the plate rim visible, lemon crisp and steam side-lit against dark wood.\n\nbrand-dna: [Fictional assumption] Warm, direct hospitality with a charcoal, cream and copper palette; not an approved brand system.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I02/S01",
+    "method": "capture",
+    "refs": [
+      "brand-dna",
+      "chef",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] Waist-up chef at the pass; relaxed hands finish a plate, with warm window light and quiet background.\n\nbrand-dna: [Fictional assumption] Warm, direct hospitality with a charcoal, cream and copper palette; not an approved brand system.\n\nchef: [Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I03/S01",
+    "method": "capture",
+    "refs": [
+      "brand-dna",
+      "venue",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] Level wide view from the assumed doorway; preserve table spacing and window geometry, with no unverified signage.\n\nbrand-dna: [Fictional assumption] Warm, direct hospitality with a charcoal, cream and copper palette; not an approved brand system.\n\nvenue: [Fictional assumption] A Cairo restaurant entrance, dining room and terrace with dark wood, cream tile and fixed window geometry; scout and rights-check a real location before use.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I04/S01",
+    "method": "capture",
+    "refs": [
+      "chef",
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] Macro detail of fingertips releasing herbs over a cream plate; keep grains, garnish and skin anatomy natural.\n\nchef: [Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I05/S01",
+    "method": "capture",
+    "refs": [
+      "brand-dna",
+      "terrace",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] Table-height view of two cream place settings beside olive planters; leave upper space for verified copy.\n\nbrand-dna: [Fictional assumption] Warm, direct hospitality with a charcoal, cream and copper palette; not an approved brand system.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I06/S01",
+    "method": "capture",
+    "refs": [
+      "chef",
+      "dish",
+      "terrace",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] Medium side view of a server setting down the signature plate; hands clear of garnish, movement left to right.\n\nchef: [Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I07/S01",
+    "method": "capture",
+    "refs": [
+      "brand-dna",
+      "venue",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] One place setting beside a window; retain quiet upper space for the verified reservation CTA.\n\nbrand-dna: [Fictional assumption] Warm, direct hospitality with a charcoal, cream and copper palette; not an approved brand system.\n\nvenue: [Fictional assumption] A Cairo restaurant entrance, dining room and terrace with dark wood, cream tile and fixed window geometry; scout and rights-check a real location before use.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I08/S01",
+    "method": "capture",
+    "refs": [
+      "dish",
+      "terrace",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n4:5 portrait still\n\n[Fictional assumption] Restrained overhead of shared cream plates, lemon and linen; preserve natural portions and tactile shadows.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V01/S01",
+    "method": "capture",
+    "refs": [
+      "chef",
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Tight follow of the chef hand carrying herbs into side light; cut precisely on contact.\n\nchef: [Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V01/S02",
+    "method": "capture",
+    "refs": [
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Low slider push from rim to steam; rack focus from ceramic to lemon, keeping motion continuous.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V01/S03",
+    "method": "capture",
+    "refs": [
+      "dish",
+      "venue",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Hold table height as the plate lands; finish locked off with upper space for approved text.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nvenue: [Fictional assumption] A Cairo restaurant entrance, dining room and terrace with dark wood, cream tile and fixed window geometry; scout and rights-check a real location before use.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V02/S01",
+    "method": "capture",
+    "refs": [
+      "venue",
+      "terrace",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Locked wide at the assumed entrance; door opens toward the terrace, with no unverified signage.\n\nvenue: [Fictional assumption] A Cairo restaurant entrance, dining room and terrace with dark wood, cream tile and fixed window geometry; scout and rights-check a real location before use.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V02/S02",
+    "method": "capture",
+    "refs": [
+      "terrace",
+      "venue",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Track left to right beside the server toward the assumed terrace table; stop before any unseen area.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\nvenue: [Fictional assumption] A Cairo restaurant entrance, dining room and terrace with dark wood, cream tile and fixed window geometry; scout and rights-check a real location before use.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V02/S03",
+    "method": "capture",
+    "refs": [
+      "dish",
+      "terrace",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Medium two-top setting; a hand sets down the plate and the camera finishes locked off.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V03/S01",
+    "method": "capture",
+    "refs": [
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Close table-height movement as linen is straightened beside the plate; warm side light.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V03/S02",
+    "method": "capture",
+    "refs": [
+      "chef",
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Follow a server hand placing a glass; keep the plate in focus and avoid brand marks.\n\nchef: [Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V03/S03",
+    "method": "capture",
+    "refs": [
+      "venue",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Settle on the table and leave the upper third quiet for approved bilingual copy.\n\nvenue: [Fictional assumption] A Cairo restaurant entrance, dining room and terrace with dark wood, cream tile and fixed window geometry; scout and rights-check a real location before use.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V04/S01",
+    "method": "capture",
+    "refs": [
+      "chef",
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Medium portrait of the assumed chef finishing a plate, then looking toward the table; natural pause.\n\nchef: [Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V04/S02",
+    "method": "capture",
+    "refs": [
+      "chef",
+      "terrace",
+      "dish",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Gentle follow from pass to assumed terrace table; preserve continuity of apron, plate and light.\n\nchef: [Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\ndish: [Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V04/S03",
+    "method": "capture",
+    "refs": [
+      "terrace",
+      "style"
+    ],
+    "prompt": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.\n\n9:16 vertical video\n\n[Fictional assumption] Finish on a quiet table hold with negative space for approved bilingual CTA and no fabricated proof.\n\nterrace: [Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.\n\nstyle: [Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "provider_prompt": ""
+  }
+]

@@ -1,0 +1,1 @@
+[Fictional assumption] A December social campaign for the fictional restaurant Nahr & Ember, showing a warm chef-led dining experience and an assumed weekday booking offer. All venue, menu, price, availability and performance details in this fixture are illustrative assumptions, not client-approved claims.

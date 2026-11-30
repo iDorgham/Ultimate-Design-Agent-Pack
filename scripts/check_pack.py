@@ -19,7 +19,7 @@ def check(root=ROOT):
         actual = {
             p.relative_to(root / group).as_posix()
             for p in (root / group).rglob('*')
-            if p.is_file()
+            if p.is_file() and '__pycache__' not in p.parts and p.suffix not in ('.pyc', '.pyo')
         }
         listed = manifest['directories'].get(group, {}).get('files', [])
         if len(listed) != len(set(listed)):

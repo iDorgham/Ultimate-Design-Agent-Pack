@@ -78,3 +78,11 @@ Ask only for the next decision that meaningfully changes the work. Play back a c
 ## Handoff
 
 Deliver the approved brief, decisions, reference observations, actual source files or paths, formats, validation evidence, limitations, and prioritized follow-ups. Separate completed work from optional next steps and finish with one useful question.
+
+## Media production
+
+- `/brainstorm` — Explore artistic directions using `skills/creative-direction/SKILL.md`.
+- `/plan` — For a dated marketing month, load `commands/content-studio.md`, `skills/campaign-planning/SKILL.md`, and `workflows/monthly-content-planning.md`. Reuse the project snapshot and approved Brand DNA, connect every placement to its objective and evidence, and report counts, workload, localization gaps, and dependency impact separately. For a standalone media set, retain `workflows/creative-production.md`.
+Route specialist requests to `commands/photo-studio.md`, `commands/video-studio.md`, `commands/character-library.md` or `commands/media-tools.md`.
+
+Use `knowledge-base/campaign-question-bank.md` selectively for unanswered consequential decisions; keep permanent Brand DNA separate from campaign-specific offers and corrections. A calendar or written brief is not rendered artwork, generated footage, or a published placement.

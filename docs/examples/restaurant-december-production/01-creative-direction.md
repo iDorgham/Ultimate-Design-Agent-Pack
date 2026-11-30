@@ -1,0 +1,1 @@
+[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.

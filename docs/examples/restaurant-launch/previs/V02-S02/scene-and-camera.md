@@ -1,0 +1,1 @@
+Block table and plate to measured scale, set camera at rim height for food or chest height for service. Keyframe start and end over six seconds. Export a proxy motion clip at delivery aspect ratio. Inspect parallax against the scout.

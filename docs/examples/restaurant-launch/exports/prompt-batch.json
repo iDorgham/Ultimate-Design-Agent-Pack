@@ -1,0 +1,141 @@
+[
+  {
+    "id": "I01/S01",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "dish"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n4:5 portrait still\n\nThree-quarter tabletop portrait; rim fully visible, crisp lemon and side-lit steam against the dark counter.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\ndish: Preserve the cream plate, lemon garnish, ingredient portions and orientation.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I02/S01",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "chef"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n4:5 portrait still\n\nWaist-up chef framed between counter and window, eyes down, relaxed hands tying the apron.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\nchef: Use approved chef reference views; fixed dark apron and rolled sleeves.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I03/S01",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "venue"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n4:5 portrait still\n\nLevel wide view from the actual doorway with straight verticals; preserve table spacing and window geometry.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\nvenue: Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I04/S01",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "dish",
+      "chef"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n4:5 portrait still\n\nTight macro of the chef's fingertips releasing salt; focus on grains over the near edge of the plate.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\ndish: Preserve the cream plate, lemon garnish, ingredient portions and orientation.\n\nchef: Use approved chef reference views; fixed dark apron and rolled sleeves.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I05/S01",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "venue"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n4:5 portrait still\n\nTable-height view of two linen place settings beside the window; leave quiet upper space for booking copy.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\nvenue: Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "I06/S01",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "dish",
+      "chef",
+      "venue"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n4:5 portrait still\n\nMedium side view of the chef setting the dish down from left to right, both hands clear of the garnish.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\ndish: Preserve the cream plate, lemon garnish, ingredient portions and orientation.\n\nchef: Use approved chef reference views; fixed dark apron and rolled sleeves.\n\nvenue: Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V01/S01",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "chef",
+      "dish"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n9:16 vertical video\n\nTight on the chef's hand; follow salt falling into the key light and settle on the garnish. Cut on contact.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\nchef: Use approved chef reference views; fixed dark apron and rolled sleeves.\n\ndish: Preserve the cream plate, lemon garnish, ingredient portions and orientation.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V01/S02",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "dish"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n9:16 vertical video\n\nLow slider push from near rim to steam; rack focus from ceramic to lemon. Cut on steam filling frame.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\ndish: Preserve the cream plate, lemon garnish, ingredient portions and orientation.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V01/S03",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "dish",
+      "venue"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n9:16 vertical video\n\nHold table height as the plate lands, then let the fork enter. End on the first bite against the window light.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\ndish: Preserve the cream plate, lemon garnish, ingredient portions and orientation.\n\nvenue: Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V02/S01",
+    "method": "capture",
+    "refs": [
+      "style",
+      "continuity",
+      "venue"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n9:16 vertical video\n\nLocked wide at entrance; guest opens door, warm room appears. Cut on door swing.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\nvenue: Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V02/S02",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "venue",
+      "chef"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n9:16 vertical video\n\nTrack left to right beside server toward the window table, focus held on the place setting; stop before revealing unseen corridor.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\nvenue: Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.\n\nchef: Use approved chef reference views; fixed dark apron and rolled sleeves.",
+    "provider_prompt": ""
+  },
+  {
+    "id": "V02/S03",
+    "method": "generation",
+    "refs": [
+      "style",
+      "continuity",
+      "venue",
+      "dish"
+    ],
+    "prompt": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.\n\n9:16 vertical video\n\nMedium two-place setting; a hand sets down the signature dish. Leave the upper third clear and finish locked off.\n\nstyle: Soft shadows, warm highlights and tactile surfaces.\n\ncontinuity: Keep afternoon light camera left, service movement left to right and linen unchanged.\n\nvenue: Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.\n\ndish: Preserve the cream plate, lemon garnish, ingredient portions and orientation.",
+    "provider_prompt": ""
+  }
+]

@@ -44,7 +44,7 @@ class OwnershipTests(unittest.TestCase):
             result = run_native(target)
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertEqual(mine.read_text(encoding='utf-8'), 'mine')
-            self.assertIn(f'CONFLICT {mine}', result.stdout)
+            self.assertIn(os.path.normcase(f'CONFLICT {mine}'), os.path.normcase(result.stdout))
             data = json.loads((target / '.agents' / 'skills' / OWNERSHIP).read_text(encoding='utf-8'))
             self.assertNotIn('brand-master/SKILL.md', data['files'])
             self.assertIn('skipped: 1', result.stdout)
@@ -156,7 +156,7 @@ class UninstallTests(unittest.TestCase):
             edited.write_text('my edit', encoding='utf-8')
             result = run_uninstall(target)
             self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertIn(f'KEEP (modified) {edited}', result.stdout)
+            self.assertIn(os.path.normcase(f'KEEP (modified) {edited}'), os.path.normcase(result.stdout))
             self.assertEqual(edited.read_text(encoding='utf-8'), 'my edit')
             remaining = {p.relative_to(skills).as_posix() for p in skills.rglob('*') if p.is_file()}
             self.assertEqual(remaining, {'brand-master/SKILL.md', OWNERSHIP})

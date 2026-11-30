@@ -1,0 +1,1169 @@
+{
+  "schema_version": 1,
+  "campaign": {
+    "id": "fictional-cairo-table-dec-2026",
+    "title": "[Fictional assumption] December table stories",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-24",
+    "timezone": "Africa/Cairo",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "brief": "[Fictional assumption] A December social campaign for the fictional restaurant Nahr & Ember, showing a warm chef-led dining experience and an assumed weekday booking offer. All venue, menu, price, availability and performance details in this fixture are illustrative assumptions, not client-approved claims.",
+    "direction": "[Fictional assumption] Human-height hospitality, dark wood, cream ceramics and a Cairo winter afternoon. Preserve the terrace geometry and the chef's approved wardrobe when real references exist. Exact offer lettering is a post-production decision pending evidence.",
+    "objective": "[Fictional assumption] Encourage prospective Cairo diners to consider a December reservation.",
+    "audience": "[Fictional assumption] Cairo residents and visitors who are curious about chef-led casual dining and can review a bilingual social post.",
+    "offer": "[Fictional assumption] December set menu at EGP 680 per guest; price and availability require owner confirmation.",
+    "cta": "[Fictional assumption] Reserve a table",
+    "destination": "https://example.invalid/nahr-and-ember/reserve",
+    "kpi": {
+      "name": "[Fictional assumption] Reservation-intent clicks",
+      "definition": "[Fictional assumption] Clicks on the authored reservation destination attributed to this campaign during its scheduled window.",
+      "source": "[Fictional assumption] A future analytics export; no live source was queried.",
+      "window": "[Fictional assumption] 2026-12-01 through 2026-12-24",
+      "baseline": "[Fictional assumption] Not supplied",
+      "target": "[Fictional assumption] Not approved"
+    },
+    "assumptions": [
+      "[Fictional assumption] Nahr & Ember, its menu, chef, terrace, offer, EGP 680 price, destination and booking availability are invented for acceptance testing.",
+      "[Fictional assumption] The Cairo location is illustrative and does not identify a real venue or prove access, rights or opening hours.",
+      "[Fictional assumption] One chef-led capture afternoon on 2026-12-01 has 240 available minutes, including 30 minutes of setup and continuity checks.",
+      "[Fictional assumption] Capture and design effort values are planning-minute estimates, never provider prices or a feasibility guarantee.",
+      "[Fictional assumption] English copy is authored for bookkeeping; Arabic entries are requested language variants and are not claimed as final localized artwork.",
+      "[Fictional assumption] Approval statuses are sample planning states and do not constitute client, rights-holder or platform approval."
+    ],
+    "capacity": {
+      "shoot_minutes": 240,
+      "design_minutes": 360,
+      "sessions": [
+        {
+          "id": "S01",
+          "date": "2026-12-01",
+          "minutes": 240,
+          "location": "[Fictional assumption] Nahr & Ember kitchen and terrace, Cairo",
+          "talent": [
+            "[Fictional assumption] chef",
+            "[Fictional assumption] server",
+            "[Fictional assumption] guest hands"
+          ]
+        }
+      ]
+    }
+  },
+  "references": {
+    "brand-dna": "[Fictional assumption] Warm, direct hospitality with a charcoal, cream and copper palette; not an approved brand system.",
+    "venue": "[Fictional assumption] A Cairo restaurant entrance, dining room and terrace with dark wood, cream tile and fixed window geometry; scout and rights-check a real location before use.",
+    "terrace": "[Fictional assumption] A small terrace with olive planters and two-top tables; proportions and access are unverified.",
+    "chef": "[Fictional assumption] Chef reference: dark apron, rolled sleeves and calm hands; no real person's likeness or release is supplied.",
+    "dish": "[Fictional assumption] Cream ceramic plate with charred vegetables, herbs and lemon; recipe, ingredients and dietary claims are unverified.",
+    "style": "[Fictional assumption] Soft winter side light, tactile surfaces, restrained contrast and human-height camera; illustrative visual direction only.",
+    "offer-price": "[Fictional assumption] EGP 680 set-menu price used only to exercise dependency impact; owner, date, tax, availability and terms are unverified."
+  },
+  "assets": [
+    {
+      "id": "I01",
+      "type": "image",
+      "title": "[Fictional assumption] Signature plate",
+      "purpose": "[Fictional assumption] Give the campaign a food-led opening frame.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 12,
+      "design_minutes": 18,
+      "dependencies": [
+        "dish",
+        "offer-price"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Three-quarter plate portrait with visible rim, lemon and side-lit steam.",
+          "prompt": "[Fictional assumption] Three-quarter tabletop portrait; keep the plate rim visible, lemon crisp and steam side-lit against dark wood.",
+          "refs": [
+            "brand-dna",
+            "dish",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "type": "image",
+      "title": "[Fictional assumption] Chef at the pass",
+      "purpose": "[Fictional assumption] Introduce the maker behind the assumed menu.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 18,
+      "design_minutes": 20,
+      "dependencies": [
+        "chef"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Waist-up chef at the pass, eyes down, hands finishing a plate.",
+          "prompt": "[Fictional assumption] Waist-up chef at the pass; relaxed hands finish a plate, with warm window light and quiet background.",
+          "refs": [
+            "brand-dna",
+            "chef",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "type": "image",
+      "title": "[Fictional assumption] Room before service",
+      "purpose": "[Fictional assumption] Establish the assumed place and arrival mood.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 16,
+      "design_minutes": 18,
+      "dependencies": [
+        "venue"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Level doorway view with straight verticals, quiet tables and window geometry.",
+          "prompt": "[Fictional assumption] Level wide view from the assumed doorway; preserve table spacing and window geometry, with no unverified signage.",
+          "refs": [
+            "brand-dna",
+            "venue",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "type": "image",
+      "title": "[Fictional assumption] Finishing detail",
+      "purpose": "[Fictional assumption] Show preparation through a tactile close-up.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 14,
+      "design_minutes": 18,
+      "dependencies": [
+        "chef",
+        "dish"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Tight detail of fingertips releasing herbs over the plate.",
+          "prompt": "[Fictional assumption] Macro detail of fingertips releasing herbs over a cream plate; keep grains, garnish and skin anatomy natural.",
+          "refs": [
+            "chef",
+            "dish",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "type": "image",
+      "title": "[Fictional assumption] Terrace for two",
+      "purpose": "[Fictional assumption] Invite a pair to imagine an evening reservation.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 20,
+      "design_minutes": 20,
+      "dependencies": [
+        "terrace"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Table-height two-top on the assumed terrace with quiet upper space.",
+          "prompt": "[Fictional assumption] Table-height view of two cream place settings beside olive planters; leave upper space for verified copy.",
+          "refs": [
+            "brand-dna",
+            "terrace",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "type": "image",
+      "title": "[Fictional assumption] The handoff",
+      "purpose": "[Fictional assumption] Connect the chef's work to hospitality.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 18,
+      "design_minutes": 20,
+      "dependencies": [
+        "chef",
+        "dish",
+        "terrace"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Medium side view of a plate being set down with hands clear of the garnish.",
+          "prompt": "[Fictional assumption] Medium side view of a server setting down the signature plate; hands clear of garnish, movement left to right.",
+          "refs": [
+            "chef",
+            "dish",
+            "terrace",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "I07",
+      "type": "image",
+      "title": "[Fictional assumption] Window seat",
+      "purpose": "[Fictional assumption] Provide a calm booking frame with room for a CTA.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 16,
+      "design_minutes": 18,
+      "dependencies": [
+        "venue",
+        "offer-price"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] One place setting beside the assumed window with negative space above.",
+          "prompt": "[Fictional assumption] One place setting beside a window; retain quiet upper space for the verified reservation CTA.",
+          "refs": [
+            "brand-dna",
+            "venue",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "I08",
+      "type": "image",
+      "title": "[Fictional assumption] Shared plates",
+      "purpose": "[Fictional assumption] Close the still series on generous table detail.",
+      "format": "4:5 portrait still",
+      "session_id": "S01",
+      "capture_minutes": 16,
+      "design_minutes": 18,
+      "dependencies": [
+        "dish",
+        "terrace"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Overhead crop of shared plates, lemon and linen with no unverified claims.",
+          "prompt": "[Fictional assumption] Restrained overhead of shared cream plates, lemon and linen; preserve natural portions and tactile shadows.",
+          "refs": [
+            "dish",
+            "terrace",
+            "style"
+          ],
+          "method": "capture"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "type": "video",
+      "title": "[Fictional assumption] First finish",
+      "purpose": "[Fictional assumption] Build appetite through the assumed chef ritual.",
+      "format": "9:16 vertical video",
+      "seconds": 15,
+      "edit": "[Fictional assumption] Carry the room tone under the finishing action; hold the final frame for verified copy.",
+      "session_id": "S01",
+      "capture_minutes": 24,
+      "design_minutes": 42,
+      "dependencies": [
+        "chef",
+        "dish",
+        "offer-price"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Hand enters the key light with herbs; cut on contact.",
+          "prompt": "[Fictional assumption] Tight follow of the chef hand carrying herbs into side light; cut precisely on contact.",
+          "refs": [
+            "chef",
+            "dish",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 4
+        },
+        {
+          "id": "S02",
+          "description": "[Fictional assumption] Slider push from plate rim to steam with a gentle rack focus.",
+          "prompt": "[Fictional assumption] Low slider push from rim to steam; rack focus from ceramic to lemon, keeping motion continuous.",
+          "refs": [
+            "dish",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 6
+        },
+        {
+          "id": "S03",
+          "description": "[Fictional assumption] Plate lands and the frame holds for a clean finish.",
+          "prompt": "[Fictional assumption] Hold table height as the plate lands; finish locked off with upper space for approved text.",
+          "refs": [
+            "dish",
+            "venue",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "type": "video",
+      "title": "[Fictional assumption] Terrace arrival",
+      "purpose": "[Fictional assumption] Make the assumed terrace feel approachable.",
+      "format": "9:16 vertical video",
+      "seconds": 15,
+      "edit": "[Fictional assumption] Use a J-cut from street ambience to terrace room tone; reserve the final two seconds for verified booking copy.",
+      "session_id": "S01",
+      "capture_minutes": 26,
+      "design_minutes": 44,
+      "dependencies": [
+        "terrace",
+        "venue"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Door opens toward the assumed terrace; cut on the swing.",
+          "prompt": "[Fictional assumption] Locked wide at the assumed entrance; door opens toward the terrace, with no unverified signage.",
+          "refs": [
+            "venue",
+            "terrace",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 4
+        },
+        {
+          "id": "S02",
+          "description": "[Fictional assumption] Track beside a server toward a two-top; stop at the verified edge.",
+          "prompt": "[Fictional assumption] Track left to right beside the server toward the assumed terrace table; stop before any unseen area.",
+          "refs": [
+            "terrace",
+            "venue",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 6
+        },
+        {
+          "id": "S03",
+          "description": "[Fictional assumption] Dish lands on a two-top and the camera settles.",
+          "prompt": "[Fictional assumption] Medium two-top setting; a hand sets down the plate and the camera finishes locked off.",
+          "refs": [
+            "dish",
+            "terrace",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "type": "video",
+      "title": "[Fictional assumption] Table rhythm",
+      "purpose": "[Fictional assumption] Show the assumed service sequence in a short loop.",
+      "format": "9:16 vertical video",
+      "seconds": 15,
+      "edit": "[Fictional assumption] Match cuts on hand movement and leave a quiet end frame for the assumed set-menu line.",
+      "session_id": "S01",
+      "capture_minutes": 28,
+      "design_minutes": 44,
+      "dependencies": [
+        "chef",
+        "dish"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Linen is straightened beside the plate.",
+          "prompt": "[Fictional assumption] Close table-height movement as linen is straightened beside the plate; warm side light.",
+          "refs": [
+            "dish",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 4
+        },
+        {
+          "id": "S02",
+          "description": "[Fictional assumption] Server hand enters with a glass and exits cleanly.",
+          "prompt": "[Fictional assumption] Follow a server hand placing a glass; keep the plate in focus and avoid brand marks.",
+          "refs": [
+            "chef",
+            "dish",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 6
+        },
+        {
+          "id": "S03",
+          "description": "[Fictional assumption] Wide table hold transitions to the assumed CTA space.",
+          "prompt": "[Fictional assumption] Settle on the table and leave the upper third quiet for approved bilingual copy.",
+          "refs": [
+            "venue",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "type": "video",
+      "title": "[Fictional assumption] Evening handoff",
+      "purpose": "[Fictional assumption] Close on a human invitation to reserve.",
+      "format": "9:16 vertical video",
+      "seconds": 15,
+      "edit": "[Fictional assumption] Let a genuine room-tone recording lead into the handoff; do not publish an unverified price or destination.",
+      "session_id": "S01",
+      "capture_minutes": 30,
+      "design_minutes": 46,
+      "dependencies": [
+        "chef",
+        "terrace",
+        "offer-price"
+      ],
+      "shots": [
+        {
+          "id": "S01",
+          "description": "[Fictional assumption] Chef looks toward the table after finishing the plate.",
+          "prompt": "[Fictional assumption] Medium portrait of the assumed chef finishing a plate, then looking toward the table; natural pause.",
+          "refs": [
+            "chef",
+            "dish",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 4
+        },
+        {
+          "id": "S02",
+          "description": "[Fictional assumption] Camera follows the plate toward the terrace table.",
+          "prompt": "[Fictional assumption] Gentle follow from pass to assumed terrace table; preserve continuity of apron, plate and light.",
+          "refs": [
+            "chef",
+            "terrace",
+            "dish",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 6
+        },
+        {
+          "id": "S03",
+          "description": "[Fictional assumption] Final table hold leaves room for a verified reservation line.",
+          "prompt": "[Fictional assumption] Finish on a quiet table hold with negative space for approved bilingual CTA and no fabricated proof.",
+          "refs": [
+            "terrace",
+            "style"
+          ],
+          "method": "capture",
+          "seconds": 5
+        }
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "id": "P01",
+      "date": "2026-12-01",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] December begins at the plate",
+      "purpose": "[Fictional assumption] Open with food appetite.",
+      "audience": "[Fictional assumption] Curious Cairo diners.",
+      "message": "[Fictional assumption] A warm plate is waiting.",
+      "proof": "[Fictional assumption] Authored dish reference only; recipe and availability unverified.",
+      "cta": "[Fictional assumption] Reserve a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I01"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] A warm plate is waiting. Reserve a table."
+      },
+      "status": "approved",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P02",
+      "date": "2026-12-03",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] Meet the maker",
+      "purpose": "[Fictional assumption] Add human context.",
+      "audience": "[Fictional assumption] Curious Cairo diners.",
+      "message": "[Fictional assumption] The assumed kitchen starts with calm hands.",
+      "proof": "[Fictional assumption] Fictional chef direction; likeness and release unverified.",
+      "cta": "[Fictional assumption] Discover the table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I02"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Meet the maker behind the table."
+      },
+      "status": "approved",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P03",
+      "date": "2026-12-05",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] Room before service",
+      "purpose": "[Fictional assumption] Establish place.",
+      "audience": "[Fictional assumption] Diners planning a December evening.",
+      "message": "[Fictional assumption] Leave room for the evening.",
+      "proof": "[Fictional assumption] Fictional venue direction; access and geometry unverified.",
+      "cta": "[Fictional assumption] See the room",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I03"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Leave room for the evening."
+      },
+      "status": "approved",
+      "dependencies": [
+        "terrace"
+      ]
+    },
+    {
+      "id": "P04",
+      "date": "2026-12-07",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] A final touch",
+      "purpose": "[Fictional assumption] Show preparation detail.",
+      "audience": "[Fictional assumption] Food-curious diners.",
+      "message": "[Fictional assumption] Small details make the table feel ready.",
+      "proof": "[Fictional assumption] Fictional food and chef references only.",
+      "cta": "[Fictional assumption] Save the idea",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I04"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Small details make the table feel ready."
+      },
+      "status": "review",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P05",
+      "date": "2026-12-09",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] Two places",
+      "purpose": "[Fictional assumption] Invite dinner planning.",
+      "audience": "[Fictional assumption] Couples and friends in Cairo.",
+      "message": "[Fictional assumption] Set aside an evening for two.",
+      "proof": "[Fictional assumption] Fictional terrace direction only.",
+      "cta": "[Fictional assumption] Reserve a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I05"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Set aside an evening for two."
+      },
+      "status": "approved",
+      "dependencies": [
+        "terrace"
+      ]
+    },
+    {
+      "id": "P06",
+      "date": "2026-12-11",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] The handoff",
+      "purpose": "[Fictional assumption] Connect chef and guest.",
+      "audience": "[Fictional assumption] Diners who value hospitality.",
+      "message": "[Fictional assumption] From the pass to your table.",
+      "proof": "[Fictional assumption] Fictional service moment; staffing unverified.",
+      "cta": "[Fictional assumption] See the handoff",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I06"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] From the pass to your table."
+      },
+      "status": "approved",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P07",
+      "date": "2026-12-13",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] Window seat",
+      "purpose": "[Fictional assumption] Leave space for booking copy.",
+      "audience": "[Fictional assumption] Diners comparing December options.",
+      "message": "[Fictional assumption] A quiet seat can change the evening.",
+      "proof": "[Fictional assumption] Fictional venue direction only.",
+      "cta": "[Fictional assumption] Hold the idea",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I07"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] A quiet seat can change the evening."
+      },
+      "status": "draft",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P08",
+      "date": "2026-12-15",
+      "channel": "instagram",
+      "format": "image",
+      "title": "[Fictional assumption] Shared plates",
+      "purpose": "[Fictional assumption] Close the still sequence.",
+      "audience": "[Fictional assumption] Groups planning a meal.",
+      "message": "[Fictional assumption] Bring the table together.",
+      "proof": "[Fictional assumption] Fictional dish direction only; portions unverified.",
+      "cta": "[Fictional assumption] Plan a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I08"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Bring the table together."
+      },
+      "status": "review",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P09",
+      "date": "2026-12-02",
+      "channel": "instagram",
+      "format": "carousel",
+      "title": "[Fictional assumption] From kitchen to table",
+      "purpose": "[Fictional assumption] Sequence three stills into a service story.",
+      "audience": "[Fictional assumption] Food-curious Cairo diners.",
+      "message": "[Fictional assumption] Follow the assumed plate from finish to table.",
+      "proof": "[Fictional assumption] Three authored production assets; no live evidence.",
+      "cta": "[Fictional assumption] Reserve a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I01",
+        "I02",
+        "I03"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] From kitchen to table."
+      },
+      "status": "approved",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P10",
+      "date": "2026-12-06",
+      "channel": "instagram",
+      "format": "carousel",
+      "title": "[Fictional assumption] An evening in three frames",
+      "purpose": "[Fictional assumption] Move from detail to place.",
+      "audience": "[Fictional assumption] Diners considering a shared meal.",
+      "message": "[Fictional assumption] Detail, place, invitation.",
+      "proof": "[Fictional assumption] Authored still sequence only.",
+      "cta": "[Fictional assumption] Explore the table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I04",
+        "I05",
+        "I06"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Detail, place, invitation."
+      },
+      "status": "review",
+      "dependencies": [
+        "terrace"
+      ]
+    },
+    {
+      "id": "P11",
+      "date": "2026-12-10",
+      "channel": "instagram",
+      "format": "carousel",
+      "title": "[Fictional assumption] The shared table",
+      "purpose": "[Fictional assumption] Show variety without a price claim.",
+      "audience": "[Fictional assumption] Groups planning a meal.",
+      "message": "[Fictional assumption] Leave room for everyone.",
+      "proof": "[Fictional assumption] Fictional food styling only.",
+      "cta": "[Fictional assumption] Save for later",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I07",
+        "I08",
+        "I01"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Leave room for everyone."
+      },
+      "status": "draft",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P12",
+      "date": "2026-12-14",
+      "channel": "instagram",
+      "format": "carousel",
+      "title": "[Fictional assumption] Hands make the meal",
+      "purpose": "[Fictional assumption] Close on the makers and details.",
+      "audience": "[Fictional assumption] Diners who notice craft.",
+      "message": "[Fictional assumption] Craft appears in the small gestures.",
+      "proof": "[Fictional assumption] Fictional chef direction only.",
+      "cta": "[Fictional assumption] See the process",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I02",
+        "I04",
+        "I06"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Craft appears in the small gestures."
+      },
+      "status": "blocked",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P13",
+      "date": "2026-12-04",
+      "channel": "instagram",
+      "format": "reel",
+      "title": "[Fictional assumption] First finish",
+      "purpose": "[Fictional assumption] Turn the finishing ritual into motion.",
+      "audience": "[Fictional assumption] Short-form food viewers.",
+      "message": "[Fictional assumption] Watch the plate come together.",
+      "proof": "[Fictional assumption] Four-second beat plan; no finished video exists.",
+      "cta": "[Fictional assumption] Reserve a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "V01"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Watch the plate come together."
+      },
+      "status": "approved",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P14",
+      "date": "2026-12-08",
+      "channel": "instagram",
+      "format": "reel",
+      "title": "[Fictional assumption] Terrace arrival",
+      "purpose": "[Fictional assumption] Preview the assumed arrival.",
+      "audience": "[Fictional assumption] Diners looking for an approachable room.",
+      "message": "[Fictional assumption] Step into the assumed evening.",
+      "proof": "[Fictional assumption] Motion board only; venue access unverified.",
+      "cta": "[Fictional assumption] See the terrace",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "V02"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Step into the assumed evening."
+      },
+      "status": "review",
+      "dependencies": [
+        "terrace"
+      ]
+    },
+    {
+      "id": "P15",
+      "date": "2026-12-16",
+      "channel": "instagram",
+      "format": "reel",
+      "title": "[Fictional assumption] Table rhythm",
+      "purpose": "[Fictional assumption] Make service feel human.",
+      "audience": "[Fictional assumption] Hospitality-minded diners.",
+      "message": "[Fictional assumption] A table is a sequence of gestures.",
+      "proof": "[Fictional assumption] Motion board only; no live result exists.",
+      "cta": "[Fictional assumption] Save the feeling",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "V03"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] A table is a sequence of gestures."
+      },
+      "status": "draft",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P16",
+      "date": "2026-12-20",
+      "channel": "instagram",
+      "format": "reel",
+      "title": "[Fictional assumption] Evening handoff",
+      "purpose": "[Fictional assumption] Finish with an invitation.",
+      "audience": "[Fictional assumption] Diners ready to consider a reservation.",
+      "message": "[Fictional assumption] The assumed table is ready when you are.",
+      "proof": "[Fictional assumption] Authored treatment only; offer and destination unverified.",
+      "cta": "[Fictional assumption] Reserve a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "V04"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] The assumed table is ready when you are."
+      },
+      "status": "approved",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P17",
+      "date": "2026-12-03",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] Room, plate, seat",
+      "purpose": "[Fictional assumption] Build a three-frame sequence.",
+      "audience": "[Fictional assumption] Story viewers planning a meal.",
+      "message": "[Fictional assumption] Three glimpses of the assumed table.",
+      "proof": "[Fictional assumption] Three still assets; no live result.",
+      "cta": "[Fictional assumption] Tap to reserve",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I03",
+        "I05",
+        "I07"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Three glimpses of the assumed table."
+      },
+      "status": "approved",
+      "dependencies": [
+        "terrace"
+      ]
+    },
+    {
+      "id": "P18",
+      "date": "2026-12-05",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] Hands, heat, table",
+      "purpose": "[Fictional assumption] Pair detail frames with a CTA.",
+      "audience": "[Fictional assumption] Food-curious story viewers.",
+      "message": "[Fictional assumption] Follow the assumed preparation.",
+      "proof": "[Fictional assumption] Authored still direction only.",
+      "cta": "[Fictional assumption] Learn more",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I04",
+        "I06",
+        "I08"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Follow the assumed preparation."
+      },
+      "status": "review",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P19",
+      "date": "2026-12-07",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] The first course of the story",
+      "purpose": "[Fictional assumption] Pace three stills for discovery.",
+      "audience": "[Fictional assumption] New story viewers.",
+      "message": "[Fictional assumption] Start with a close look.",
+      "proof": "[Fictional assumption] Fictional asset sequence only.",
+      "cta": "[Fictional assumption] Keep exploring",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I01",
+        "I02",
+        "I04"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Start with a close look."
+      },
+      "status": "draft",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P20",
+      "date": "2026-12-09",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] A seat for the evening",
+      "purpose": "[Fictional assumption] Make a pair booking feel tangible.",
+      "audience": "[Fictional assumption] Couples and friends.",
+      "message": "[Fictional assumption] Picture the assumed terrace table.",
+      "proof": "[Fictional assumption] Fictional terrace direction only.",
+      "cta": "[Fictional assumption] Reserve a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I05",
+        "I07",
+        "I08"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Picture the assumed terrace table."
+      },
+      "status": "approved",
+      "dependencies": [
+        "terrace"
+      ]
+    },
+    {
+      "id": "P21",
+      "date": "2026-12-11",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] Craft in sequence",
+      "purpose": "[Fictional assumption] Show maker and place together.",
+      "audience": "[Fictional assumption] Diners who value process.",
+      "message": "[Fictional assumption] The assumed kitchen meets the table.",
+      "proof": "[Fictional assumption] Authored production direction only.",
+      "cta": "[Fictional assumption] See the craft",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I02",
+        "I03",
+        "I06"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] The assumed kitchen meets the table."
+      },
+      "status": "review",
+      "dependencies": [
+        "chef"
+      ]
+    },
+    {
+      "id": "P22",
+      "date": "2026-12-13",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] Shared evening",
+      "purpose": "[Fictional assumption] Prompt a saved plan.",
+      "audience": "[Fictional assumption] Groups deciding where to meet.",
+      "message": "[Fictional assumption] Save a place for the group.",
+      "proof": "[Fictional assumption] Fictional dish and terrace references only.",
+      "cta": "[Fictional assumption] Save for later",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I01",
+        "I05",
+        "I08"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] Save a place for the group."
+      },
+      "status": "draft",
+      "dependencies": [
+        "offer-price"
+      ]
+    },
+    {
+      "id": "P23",
+      "date": "2026-12-17",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] From detail to room",
+      "purpose": "[Fictional assumption] Revisit the visual direction.",
+      "audience": "[Fictional assumption] Returning story viewers.",
+      "message": "[Fictional assumption] The assumed evening is in the details.",
+      "proof": "[Fictional assumption] No live performance or venue proof is supplied.",
+      "cta": "[Fictional assumption] Review the table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I03",
+        "I04",
+        "I07"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] The assumed evening is in the details."
+      },
+      "status": "blocked",
+      "dependencies": [
+        "terrace"
+      ]
+    },
+    {
+      "id": "P24",
+      "date": "2026-12-21",
+      "channel": "instagram",
+      "format": "story",
+      "title": "[Fictional assumption] Final table note",
+      "purpose": "[Fictional assumption] Close the scheduled preview.",
+      "audience": "[Fictional assumption] Diners making late-December plans.",
+      "message": "[Fictional assumption] A final invitation to consider the table.",
+      "proof": "[Fictional assumption] Offer, availability and destination remain unverified.",
+      "cta": "[Fictional assumption] Reserve a table",
+      "destination": "https://example.invalid/nahr-and-ember/reserve",
+      "asset_ids": [
+        "I02",
+        "I06",
+        "I08"
+      ],
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "copy": {
+        "en": "[Fictional assumption] A final invitation to consider the table."
+      },
+      "status": "approved",
+      "dependencies": [
+        "offer-price"
+      ]
+    }
+  ]
+}

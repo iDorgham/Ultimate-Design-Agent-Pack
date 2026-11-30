@@ -67,7 +67,7 @@ class InstallerSafetyTests(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0)
             report = result.stdout + result.stderr
             self.assertIn('FAILED', report)
-            self.assertIn(str(locked), report.split('FAILED', 1)[1])
+            self.assertIn(os.path.normcase(str(locked)), os.path.normcase(report.split('FAILED', 1)[1]))
             self.assertNotEqual(other.read_text(encoding='utf-8'), 'stale')
 
 
@@ -79,7 +79,7 @@ class InstallerSafetyTests(unittest.TestCase):
             self.assertTrue((Path(temp) / '.agents/skills/design-studio/SKILL.md').is_file())
             self.assertTrue((Path(temp) / '.claude/skills/design-studio/SKILL.md').is_file())
             target = str(Path(temp) / '.agents' / 'skills' / 'design-studio' / 'SKILL.md')
-            self.assertEqual(result.stdout.count(target), 1)
+            self.assertEqual(os.path.normcase(result.stdout).count(os.path.normcase(target)), 1)
 
     def test_t3_cannot_be_combined_with_other_clients(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -1,0 +1,1 @@
+Obtain real references and usage permissions. Review a dish frame for fidelity before animation. Capture clean room tone and genuine signage. Insert verified booking URL and logo in the edit. Review each crop on a phone.

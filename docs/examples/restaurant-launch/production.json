@@ -1,0 +1,242 @@
+{
+  "brief": "Illustrative restaurant campaign for prospective dinner guests. Six 4:5 stills and two 15-second vertical reels. Reference descriptions are proposed; obtain actual venue, chef and dish images before production.",
+  "direction": "Warm late-afternoon service. Keep the camera at human height except for the ingredient insert. Soft directional light from the left; linen, cream ceramic and dark wood. Leave exact lettering to post.",
+  "counts": {
+    "image": 6,
+    "video": 2
+  },
+  "references": {
+    "brand": "Sample campaign premise: personal hospitality and freshly prepared food.",
+    "venue": "Match the actual entrance, window mullions, table spacing and counter. Scout both sides of the doorway.",
+    "chef": "Use approved chef reference views; fixed dark apron and rolled sleeves.",
+    "dish": "Preserve the cream plate, lemon garnish, ingredient portions and orientation.",
+    "style": "Soft shadows, warm highlights and tactile surfaces.",
+    "continuity": "Keep afternoon light camera left, service movement left to right and linen unchanged."
+  },
+  "deliverables": [
+    {
+      "id": "I01",
+      "type": "image",
+      "title": "Signature dish",
+      "purpose": "Lead menu post",
+      "format": "4:5 portrait still",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Three-quarter tabletop portrait; rim fully visible, crisp lemon and side-lit steam against the dark counter.",
+          "prompt": "Three-quarter tabletop portrait; rim fully visible, crisp lemon and side-lit steam against the dark counter.",
+          "refs": [
+            "style",
+            "continuity",
+            "dish"
+          ],
+          "method": "generation"
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "type": "image",
+      "title": "Chef at work",
+      "purpose": "Introduce the maker",
+      "format": "4:5 portrait still",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Waist-up chef framed between counter and window, eyes down, relaxed hands tying the apron.",
+          "prompt": "Waist-up chef framed between counter and window, eyes down, relaxed hands tying the apron.",
+          "refs": [
+            "style",
+            "continuity",
+            "chef"
+          ],
+          "method": "generation"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "type": "image",
+      "title": "Dining room",
+      "purpose": "Establish place",
+      "format": "4:5 portrait still",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Level wide view from the actual doorway with straight verticals; preserve table spacing and window geometry.",
+          "prompt": "Level wide view from the actual doorway with straight verticals; preserve table spacing and window geometry.",
+          "refs": [
+            "style",
+            "continuity",
+            "venue"
+          ],
+          "method": "generation"
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "type": "image",
+      "title": "Finishing detail",
+      "purpose": "Show preparation",
+      "format": "4:5 portrait still",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Tight macro of the chef's fingertips releasing salt; focus on grains over the near edge of the plate.",
+          "prompt": "Tight macro of the chef's fingertips releasing salt; focus on grains over the near edge of the plate.",
+          "refs": [
+            "style",
+            "continuity",
+            "dish",
+            "chef"
+          ],
+          "method": "generation"
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "type": "image",
+      "title": "Two places",
+      "purpose": "Invite dinner plans",
+      "format": "4:5 portrait still",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Table-height view of two linen place settings beside the window; leave quiet upper space for booking copy.",
+          "prompt": "Table-height view of two linen place settings beside the window; leave quiet upper space for booking copy.",
+          "refs": [
+            "style",
+            "continuity",
+            "venue"
+          ],
+          "method": "generation"
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "type": "image",
+      "title": "The handoff",
+      "purpose": "Connect food and hospitality",
+      "format": "4:5 portrait still",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Medium side view of the chef setting the dish down from left to right, both hands clear of the garnish.",
+          "prompt": "Medium side view of the chef setting the dish down from left to right, both hands clear of the garnish.",
+          "refs": [
+            "style",
+            "continuity",
+            "dish",
+            "chef",
+            "venue"
+          ],
+          "method": "generation"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "type": "video",
+      "title": "The first bite",
+      "purpose": "Build appetite",
+      "format": "9:16 vertical video",
+      "seconds": 15,
+      "edit": "Start with kitchen ambience, carry salt sound across the cut and finish on a clean plate hold.",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Tight on the chef's hand; follow salt falling into the key light and settle on the garnish. Cut on contact.",
+          "prompt": "Tight on the chef's hand; follow salt falling into the key light and settle on the garnish. Cut on contact.",
+          "method": "generation",
+          "refs": [
+            "style",
+            "continuity",
+            "chef",
+            "dish"
+          ],
+          "seconds": 4
+        },
+        {
+          "id": "S02",
+          "description": "Low slider push from near rim to steam; rack focus from ceramic to lemon. Cut on steam filling frame.",
+          "prompt": "Low slider push from near rim to steam; rack focus from ceramic to lemon. Cut on steam filling frame.",
+          "method": "generation",
+          "refs": [
+            "style",
+            "continuity",
+            "dish"
+          ],
+          "seconds": 6,
+          "previs": "Block table and plate to measured scale, set camera at rim height for food or chest height for service. Keyframe start and end over six seconds. Export a proxy motion clip at delivery aspect ratio. Inspect parallax against the scout."
+        },
+        {
+          "id": "S03",
+          "description": "Hold table height as the plate lands, then let the fork enter. End on the first bite against the window light.",
+          "prompt": "Hold table height as the plate lands, then let the fork enter. End on the first bite against the window light.",
+          "method": "generation",
+          "refs": [
+            "style",
+            "continuity",
+            "dish",
+            "venue"
+          ],
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "type": "video",
+      "title": "Your table is ready",
+      "purpose": "Prompt a booking",
+      "format": "9:16 vertical video",
+      "seconds": 15,
+      "edit": "Bridge exterior to room tone with a J-cut. Hold the final two seconds for verified booking copy.",
+      "shots": [
+        {
+          "id": "S01",
+          "description": "Locked wide at entrance; guest opens door, warm room appears. Cut on door swing.",
+          "prompt": "Locked wide at entrance; guest opens door, warm room appears. Cut on door swing.",
+          "method": "capture",
+          "refs": [
+            "style",
+            "continuity",
+            "venue"
+          ],
+          "seconds": 4
+        },
+        {
+          "id": "S02",
+          "description": "Track left to right beside server toward the window table, focus held on the place setting; stop before revealing unseen corridor.",
+          "prompt": "Track left to right beside server toward the window table, focus held on the place setting; stop before revealing unseen corridor.",
+          "method": "generation",
+          "refs": [
+            "style",
+            "continuity",
+            "venue",
+            "chef"
+          ],
+          "seconds": 6,
+          "previs": "Block table and plate to measured scale, set camera at rim height for food or chest height for service. Keyframe start and end over six seconds. Export a proxy motion clip at delivery aspect ratio. Inspect parallax against the scout."
+        },
+        {
+          "id": "S03",
+          "description": "Medium two-place setting; a hand sets down the signature dish. Leave the upper third clear and finish locked off.",
+          "prompt": "Medium two-place setting; a hand sets down the signature dish. Leave the upper third clear and finish locked off.",
+          "method": "generation",
+          "refs": [
+            "style",
+            "continuity",
+            "venue",
+            "dish"
+          ],
+          "seconds": 5
+        }
+      ]
+    }
+  ],
+  "handoff": "Obtain real references and usage permissions. Review a dish frame for fidelity before animation. Capture clean room tone and genuine signage. Insert verified booking URL and logo in the edit. Review each crop on a phone."
+}

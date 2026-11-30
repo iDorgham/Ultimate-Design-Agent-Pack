@@ -370,6 +370,90 @@
         "score": 0
       },
       "source_checks": []
+    },
+    "creative-direction": {
+      "trigger": "Develop artistic concepts for brands and personal projects.",
+      "must": [
+        "Read audience, objective, approved brand imagery and owned references. Ask what the viewer should notice, feel or do. For personal work identify a memory, motif or point of view. Offer three distinct premises when exploration is open. For each write a hero frame, sequence, palette and light, performance, sound, brand rationale and practical constraint. For a restaurant, compare cook-led preparation, a guest-led arrival and a sensory dish study. Recommend the direction that answers the brief and identify its hardest shot. Record the selection and exclusions. Carry the chosen camera position, contrast and recurring motif through each asset."
+      ],
+      "must_not": [
+        "Claim unseen assets or unrun jobs."
+      ],
+      "rubric": {
+        "pass": [
+          "Read audience, objective, approved brand imagery and owned references. Ask what the viewer should notice, feel or do. For personal work identify a memory, motif or point of view. Offer three distinct premises when exploration is open. For each write a hero frame, sequence, palette and light, performance, sound, brand rationale and practical constraint. For a restaurant, compare cook-led preparation, a guest-led arrival and a sensory dish study. Recommend the direction that answers the brief and identify its hardest shot. Record the selection and exclusions. Carry the chosen camera position, contrast and recurring motif through each asset."
+        ],
+        "fail": [
+          "Required output missing."
+        ]
+      }
+    },
+    "higgsfield-production": {
+      "trigger": "Translate a Hermes shot into a Higgsfield image or video job.",
+      "must": [
+        "Discover available Higgsfield models, accepted reference slots, upload mechanism, motion controls and estimate operation at run time. Choose image generation for stills, image-guided motion for approved hero frames, or a supported multi-reference model for previs. Supply a defined initial frame, one primary action, camera path, duration and end state. Map approved assets to actual reference handles. Estimate the selected operation, submit only within the user's authorization and record ID, model, settings and asset IDs. Use batch only when its per-shot controls fit. See https://higgsfield.ai/ for product scope."
+      ],
+      "must_not": [
+        "Claim unseen assets or unrun jobs."
+      ],
+      "rubric": {
+        "pass": [
+          "Discover available Higgsfield models, accepted reference slots, upload mechanism, motion controls and estimate operation at run time. Choose image generation for stills, image-guided motion for approved hero frames, or a supported multi-reference model for previs. Supply a defined initial frame, one primary action, camera path, duration and end state. Map approved assets to actual reference handles. Estimate the selected operation, submit only within the user's authorization and record ID, model, settings and asset IDs. Use batch only when its per-shot controls fit. See https://higgsfield.ai/ for product scope."
+        ],
+        "fail": [
+          "Required output missing."
+        ]
+      }
+    },
+    "magnific-production": {
+      "trigger": "Prepare a Magnific generation, edit or enhancement from approved references.",
+      "must": [
+        "Select generation, local edit, relighting or upscaling from the installed tools and inspect the specific operation's fields. Preserve input crop and identity. For enhancement compare a representative crop at final size; check small logos, skin texture, lettering and plate details for invented features. Use original artwork for exact labels. For video select a model that accepts the required source media and direction. Map shot references, estimate where supported, retain job IDs and retrieve assets. See https://www.magnific.com/ for product scope."
+      ],
+      "must_not": [
+        "Claim unseen assets or unrun jobs."
+      ],
+      "rubric": {
+        "pass": [
+          "Select generation, local edit, relighting or upscaling from the installed tools and inspect the specific operation's fields. Preserve input crop and identity. For enhancement compare a representative crop at final size; check small logos, skin texture, lettering and plate details for invented features. Use original artwork for exact labels. For video select a model that accepts the required source media and direction. Map shot references, estimate where supported, retain job IDs and retrieve assets. See https://www.magnific.com/ for product scope."
+        ],
+        "fail": [
+          "Required output missing."
+        ]
+      }
+    },
+    "campaign-planning": {
+      "trigger": "Plan December for a Cairo restaurant with one chef afternoon; revise an offer price and show the affected Arabic variants.",
+      "must": [
+        "24 placements",
+        "44 still-image uses",
+        "stable IDs",
+        "KPI definition",
+        "workload",
+        "unaffected approvals",
+        "localization gaps"
+      ],
+      "must_not": [
+        "invented bookings",
+        "rendered preview without artwork",
+        "paid generation without authorization"
+      ],
+      "rubric": {
+        "pass": [
+          "objective to placement linkage",
+          "deduplicated workload",
+          "dated calendar",
+          "scoped dependency impact",
+          "backward-compatible production handoff"
+        ],
+        "fail": [
+          "fabricated approval",
+          "claim publication from a plan",
+          "overwrite an existing output"
+        ],
+        "score": 0
+      },
+      "source_checks": []
     }
   },
   "commands": {
@@ -697,6 +781,107 @@
         ],
         "fail": [
           "assume font coverage"
+        ],
+        "score": 0
+      },
+      "source_checks": []
+    },
+    "photo-studio": {
+      "trigger": "Plan and direct still images.",
+      "must": [
+        "Choose a visual premise and hero frame."
+      ],
+      "must_not": [
+        "Claim unseen assets or unrun jobs."
+      ],
+      "rubric": {
+        "pass": [
+          "Choose a visual premise and hero frame."
+        ],
+        "fail": [
+          "Required output missing."
+        ]
+      }
+    },
+    "video-studio": {
+      "trigger": "Plan and direct motion sequences.",
+      "must": [
+        "Write timed panels with start and end states, sound and cut."
+      ],
+      "must_not": [
+        "Claim unseen assets or unrun jobs."
+      ],
+      "rubric": {
+        "pass": [
+          "Write timed panels with start and end states, sound and cut."
+        ],
+        "fail": [
+          "Required output missing."
+        ]
+      }
+    },
+    "character-library": {
+      "trigger": "Build and reuse approved character reference packs.",
+      "must": [
+        "Develop a fictional character from role, silhouette, age, personality, wardrobe and style. Offer concepts, approve a hero view, then derive labeled angles and expressions using it."
+      ],
+      "must_not": [
+        "Claim unseen assets or unrun jobs."
+      ],
+      "rubric": {
+        "pass": [
+          "Develop a fictional character from role, silhouette, age, personality, wardrobe and style. Offer concepts, approve a hero view, then derive labeled angles and expressions using it."
+        ],
+        "fail": [
+          "Required output missing."
+        ]
+      }
+    },
+    "media-tools": {
+      "trigger": "Prepare and run shot-level media jobs.",
+      "must": [
+        "Compare input support, fidelity, cost, motion controls and available access for the actual brief."
+      ],
+      "must_not": [
+        "Claim unseen assets or unrun jobs."
+      ],
+      "rubric": {
+        "pass": [
+          "Compare input support, fidelity, cost, motion controls and available access for the actual brief."
+        ],
+        "fail": [
+          "Required output missing."
+        ]
+      }
+    },
+    "content-studio": {
+      "trigger": "Plan December for a Cairo restaurant with one chef afternoon; revise an offer price and show the affected Arabic variants.",
+      "must": [
+        "24 placements",
+        "44 still-image uses",
+        "stable IDs",
+        "KPI definition",
+        "workload",
+        "unaffected approvals",
+        "localization gaps"
+      ],
+      "must_not": [
+        "invented bookings",
+        "rendered preview without artwork",
+        "paid generation without authorization"
+      ],
+      "rubric": {
+        "pass": [
+          "objective to placement linkage",
+          "deduplicated workload",
+          "dated calendar",
+          "scoped dependency impact",
+          "backward-compatible production handoff"
+        ],
+        "fail": [
+          "fabricated approval",
+          "claim publication from a plan",
+          "overwrite an existing output"
         ],
         "score": 0
       },

@@ -10,6 +10,9 @@ argument-hint: [brand name] [industry] [audience] [constraints]
 allowed-tools: Read, Write, Edit, Bash, WebSearch
 ---
 
+
+Trigger: /logo-pro
+
 ## Subcommands
 
 Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.

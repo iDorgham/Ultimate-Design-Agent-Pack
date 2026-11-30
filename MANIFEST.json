@@ -9,23 +9,30 @@
         "brand-master.md",
         "brand-naming.md",
         "brand-voice.md",
+        "character-library.md",
+        "content-studio.md",
         "design-studio.md",
         "logo-pro-concepts.md",
         "logo-pro-stress-test.md",
         "logo-pro.md",
+        "media-tools.md",
         "palette-pro.md",
+        "photo-studio.md",
         "ui-design.md",
         "ui-flow.md",
         "ui-selector.md",
+        "video-studio.md",
         "visual-system.md"
       ]
     },
     "workflows": {
       "target": ".workflows",
       "files": [
-        "complete-branding-project.md",
         "brand-dna-pipeline.md",
+        "complete-branding-project.md",
+        "creative-production.md",
         "logo-design-leon-lin.md",
+        "monthly-content-planning.md",
         "production-routing.md",
         "social-media-automation.md",
         "ui-ux-professional.md",
@@ -37,11 +44,15 @@
       "files": [
         "agent-skill-installation.md",
         "anti-slop-ban-list.md",
-        "brand-dna-application.md",
         "art-direction.md",
+        "brand-dna-application.md",
+        "campaign-question-bank.md",
+        "cinema-craft.md",
         "codex-tool-routing.md",
         "command-routing.md",
         "master-skill-index.md",
+        "photo-craft.md",
+        "previs-cases.md",
         "ui-library-decision-tree.md",
         "video-references.md"
       ]
@@ -57,13 +68,17 @@
     "templates": {
       "target": ".skills/templates",
       "files": [
-        "command-template.md",
-        "project-memory.md",
-        "workspace-memory.md",
-        "project-record.md",
         "brand-dna-record.md",
         "brand-dna.json",
-        "brand-dna.schema.json"
+        "brand-dna.schema.json",
+        "build-character-pack.py",
+        "campaign-brief.md",
+        "command-template.md",
+        "plan-campaign.py",
+        "project-memory.md",
+        "project-record.md",
+        "render-production.py",
+        "workspace-memory.md"
       ]
     },
     "skills": {
@@ -72,13 +87,17 @@
         "accessibility-audit/SKILL.md",
         "brand-dna-extraction/SKILL.md",
         "brand-strategy/SKILL.md",
+        "campaign-planning/SKILL.md",
+        "creative-direction/SKILL.md",
         "design-critique/SKILL.md",
         "design-handoff/SKILL.md",
         "design-library-selector/SKILL.md",
         "design-studio/SKILL.md",
         "design-system-audit/SKILL.md",
+        "higgsfield-production/SKILL.md",
         "interface-design/SKILL.md",
         "logo-craft/SKILL.md",
+        "magnific-production/SKILL.md",
         "motion-craft/SKILL.md",
         "social-brand-kit/SKILL.md",
         "visual-identity-system/SKILL.md",
@@ -88,7 +107,9 @@
     "examples": {
       "target": ".skills/examples",
       "files": [
-        "production-journeys.md"
+        "production-journeys.md",
+        "restaurant-campaign.json",
+        "restaurant-production.json"
       ]
     },
     "evaluation": {

@@ -3,6 +3,9 @@ description: Design a web or app interface from user task through visual directi
 argument-hint: [screen/flow] [users] [framework or constraints]
 ---
 
+
+Trigger: /ui-design
+
 ## Subcommands
 
 Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.
@@ -12,7 +15,6 @@ Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations
 - `/build` — Implement the requested interface in the existing stack and validate relevant behavior.
 - `/review` — Review the current interface for usability, accessibility, and responsive issues.
 
-Trigger: /ui-design
 
 ## Natural-language routing and project context
 

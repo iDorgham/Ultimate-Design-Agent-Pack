@@ -10,6 +10,9 @@ argument-hint: [product] [brand context] [platform] [constraints]
 allowed-tools: Read, Write, Edit, Bash, WebSearch
 ---
 
+
+Trigger: /visual-system
+
 ## Subcommands
 
 Follow `knowledge-base/command-routing.md`. Use `/help` to list these operations; with no subcommand, follow the full prompt below.

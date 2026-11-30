@@ -1,0 +1,178 @@
+{
+  "selected_placement_count": 24,
+  "placements_by_format": {
+    "carousel": 4,
+    "image": 8,
+    "reel": 4,
+    "story": 8
+  },
+  "still_image_uses": 44,
+  "finished_video_uses": 4,
+  "unique_image_assets": 8,
+  "unique_video_assets": 4,
+  "localized_still_artboard_uses": 88,
+  "capture_minutes": 238.0,
+  "design_minutes": 326.0,
+  "session_allocation": [
+    {
+      "id": "S01",
+      "date": "2026-12-01",
+      "location": "[Fictional assumption] Nahr & Ember kitchen and terrace, Cairo",
+      "estimated_capture_minutes": 238.0,
+      "session_minutes": 240.0,
+      "remaining_minutes": 2.0
+    }
+  ],
+  "capacity": {
+    "shoot_minutes": 240,
+    "design_minutes": 360
+  },
+  "capacity_warnings": [],
+  "feasibility": "estimated_only; no modeled capacity warning",
+  "missing_localization": [
+    {
+      "placement_id": "P01",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P09",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P02",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P17",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P13",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P03",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P18",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P10",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P04",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P19",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P14",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P05",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P20",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P11",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P06",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P21",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P07",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P22",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P12",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P08",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P15",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P23",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P16",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "placement_id": "P24",
+      "languages": [
+        "ar"
+      ]
+    }
+  ]
+}

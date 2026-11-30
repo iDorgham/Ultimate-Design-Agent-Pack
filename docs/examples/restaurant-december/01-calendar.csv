@@ -1,0 +1,25 @@
+date,id,channel,format,title,languages,approval_state
+2026-12-01,P01,instagram,image,[Fictional assumption] December begins at the plate,en;ar,approved
+2026-12-02,P09,instagram,carousel,[Fictional assumption] From kitchen to table,en;ar,approved
+2026-12-03,P02,instagram,image,[Fictional assumption] Meet the maker,en;ar,approved
+2026-12-03,P17,instagram,story,"[Fictional assumption] Room, plate, seat",en;ar,approved
+2026-12-04,P13,instagram,reel,[Fictional assumption] First finish,en;ar,approved
+2026-12-05,P03,instagram,image,[Fictional assumption] Room before service,en;ar,approved
+2026-12-05,P18,instagram,story,"[Fictional assumption] Hands, heat, table",en;ar,review
+2026-12-06,P10,instagram,carousel,[Fictional assumption] An evening in three frames,en;ar,review
+2026-12-07,P04,instagram,image,[Fictional assumption] A final touch,en;ar,review
+2026-12-07,P19,instagram,story,[Fictional assumption] The first course of the story,en;ar,draft
+2026-12-08,P14,instagram,reel,[Fictional assumption] Terrace arrival,en;ar,review
+2026-12-09,P05,instagram,image,[Fictional assumption] Two places,en;ar,approved
+2026-12-09,P20,instagram,story,[Fictional assumption] A seat for the evening,en;ar,approved
+2026-12-10,P11,instagram,carousel,[Fictional assumption] The shared table,en;ar,draft
+2026-12-11,P06,instagram,image,[Fictional assumption] The handoff,en;ar,approved
+2026-12-11,P21,instagram,story,[Fictional assumption] Craft in sequence,en;ar,review
+2026-12-13,P07,instagram,image,[Fictional assumption] Window seat,en;ar,draft
+2026-12-13,P22,instagram,story,[Fictional assumption] Shared evening,en;ar,draft
+2026-12-14,P12,instagram,carousel,[Fictional assumption] Hands make the meal,en;ar,blocked
+2026-12-15,P08,instagram,image,[Fictional assumption] Shared plates,en;ar,review
+2026-12-16,P15,instagram,reel,[Fictional assumption] Table rhythm,en;ar,draft
+2026-12-17,P23,instagram,story,[Fictional assumption] From detail to room,en;ar,blocked
+2026-12-20,P16,instagram,reel,[Fictional assumption] Evening handoff,en;ar,approved
+2026-12-21,P24,instagram,story,[Fictional assumption] Final table note,en;ar,approved

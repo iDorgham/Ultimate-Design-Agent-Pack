@@ -1,0 +1,1 @@
+Illustrative restaurant campaign for prospective dinner guests. Six 4:5 stills and two 15-second vertical reels. Reference descriptions are proposed; obtain actual venue, chef and dish images before production.

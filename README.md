@@ -1,5 +1,3 @@
-![Hermes Design Pack. 14 skills, 13 commands, 7 workflows.](docs/assets/hermes-cover.svg)
-
 # Hermes Design Pack
 
 **Bring your agent a rough brief. Leave with design decisions you can build from.** Give it a checkout screen, a logo sketch, or a campaign goal. The pack guides it through the work your brief calls for, from comparing visual directions to checking the selected design and documenting the handoff.
@@ -125,7 +123,12 @@ Send `/logo-pro /help` to see its menu. Send `/logo-pro` with a brief to use its
 
 | Command | Available subcommands (plus `/help`) |
 |---|---|
-| `/design-studio` | `/route`, `/status`, `/handoff` |
+| `/design-studio` | `/route`, `/status`, `/handoff`, `/brainstorm`, `/plan` |
+| `/content-studio` | `/brainstorm`, `/plan`, `/calendar`, `/preview`, `/workload`, `/select`, `/briefs`, `/designs`, `/scripts`, `/humanize`, `/storyboards`, `/prompts`, `/review`, `/revise`, `/export`, `/results`, `/status`, `/help` |
+| `/photo-studio` | `/concept`, `/shot-list`, `/prompts`, `/review` |
+| `/video-studio` | `/storyboard`, `/previs`, `/shot-list`, `/prompts`, `/review` |
+| `/character-library` | `/create`, `/import`, `/find`, `/use`, `/revise` |
+| `/media-tools` | `/compare`, `/prepare`, `/generate`, `/status` |
 | `/brand-master` | `/brief`, `/directions`, `/review` |
 | `/brand-naming` | `/territories`, `/evaluate`, `/shortlist` |
 | `/brand-voice` | `/define`, `/examples`, `/review` |
@@ -156,6 +159,8 @@ python -m unittest discover -s tests -v
 python -m unittest discover -s evaluation -p 'test_*.py' -v
 ```
 
+For the same checks plus prompt trigger/question and executable-mode contracts, run `python scripts/run_qa.py`. It saves UTF-8 logs and a machine-readable summary under ignored `release-artifacts/qa/`.
+
 Describe the environments and checks actually used. Keep references, licenses, compatibility claims, and limitations accurate.
 
 ## License
@@ -165,3 +170,22 @@ Released under the [MIT License](LICENSE).
 ---
 
 Created by [Dorgham](https://github.com/iDorgham) · [Website](https://dorgham.me)
+
+## Plan a photo or video production
+
+Ask Design Studio to “plan six stills and two 15-second films using our restaurant and chef.” Choose a brand or personal direction. The [creative production workflow](workflows/creative-production.md) creates a shot folder, prompt batch, timed boards and reference records. Try the [worked restaurant brief](examples/restaurant-production.json) locally with Python 3.9+: `python templates/render-production.py examples/restaurant-production.json restaurant-launch`. Use a new folder for each revision.
+
+Browse the rendered [deliverables sheet](docs/examples/restaurant-launch/02-deliverables.csv), [first reel storyboard](docs/examples/restaurant-launch/videos/V01/storyboard.md), and [shot prompt batch](docs/examples/restaurant-launch/exports/prompt-batch.json).
+
+## Plan a marketing month
+
+Load [Content Studio](commands/content-studio.md) or ask Design Studio: “Plan December for more weekday bookings, and show what we can capture in one afternoon.” The [monthly workflow](workflows/monthly-content-planning.md) connects the campaign objective, approved claims, dated placements, production assets, localization, workload, and changes. Start with the [campaign brief](templates/campaign-brief.md); the agent retrieves only relevant questions from the [12-topic question library](knowledge-base/campaign-question-bank.md).
+
+The Python helper validates an **authored plan** and exports documents; it does not invent creative strategy or render media. Try the fictional [Cairo restaurant campaign](examples/restaurant-campaign.json):
+
+```bash
+python templates/plan-campaign.py examples/restaurant-campaign.json december-campaign
+python templates/render-production.py december-campaign/exports/production.json december-production
+```
+
+The example reconciles 24 placements, 44 still-image uses, and 4 video uses. Unique assets, language variants, and estimated capture/design effort are reported separately. Both commands need new output folders. The outputs are a written campaign plan and production documents—not finished artwork, footage, or published posts. [Filters, dependency impact, schema and limitations](docs/reference/campaign-planner.md).
