@@ -10,7 +10,7 @@ A cell changes from **not tested** only when [the smoke-test log](client-smoke-t
 | Target | Project scope | User scope | Discovery | Explicit invocation | Reference access | Collision behavior |
 |---|---|---|---|---|---|---|
 | Hermes Agent | not tested | not tested | not tested | not tested | not tested | not tested |
-| Claude Code | not tested | not tested | not tested | not tested | not tested | not tested |
+| Claude Code | pass: v2.1.332, Windows 11, headless ([log](client-smoke-test-log.md)) | not tested | pass (headless) | pass (headless Skill tool); slash and arguments not tested | pass (installed copy only) | installer pass; client precedence not determined |
 | OpenAI Codex | not tested | not tested | not tested | not tested | not tested | not tested |
 | OpenCode | not tested | not tested | not tested | not tested | not tested | not tested |
 | T3 Code with Claude | not tested | not supported | not tested | not tested | not tested | not tested |
@@ -23,6 +23,6 @@ A cell changes from **not tested** only when [the smoke-test log](client-smoke-t
 These cover the installer, not the clients. Run `python -m unittest discover -s tests` and `python scripts/check_pack.py`.
 
 - Dry run writes nothing; install, repeat, skip, `--force` with backups; ownership file, conflicts, uninstall and restore.
-- Project scope for every adapter; user scope for Claude Code, OpenCode and Hermes using a temporary home directory.
+- Project scope for every adapter; user scope for Claude Code, Codex, OpenCode and Hermes using a temporary home directory.
 - Packaging is self-contained: skill metadata, bundled references, no leftover repository paths.
 - The Windows wrapper matches the Python installer. The Unix wrapper test is skipped where bash cannot find Python and remains **not tested** on Unix.

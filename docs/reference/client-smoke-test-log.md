@@ -36,4 +36,36 @@ Result: pass | fail | not tested
 
 ## Entries
 
-No real-client entries have been recorded. Known environment limits when this log was created: the OpenCode executable could not start on the Windows development machine and the Hermes executable was absent, so those rows stay **not tested**.
+### 2026-11-30 Claude Code, project scope: pass (headless)
+
+```text
+Date: 2026-11-30
+Operating system: Windows 11 Pro 10.0.26300
+Client and version: Claude Code 2.1.332, headless `claude -p`
+Scope and workspace path: project; disposable folder in the system temp directory, outside the pack checkout
+Command: python scripts/install.py --client claude --scope project --project-root <temp>; then claude -p in <temp>
+Expected: installed skills are discovered, a skill can be invoked, an included reference can be read, uninstall removes pack files
+Actual:
+  - Discovery: asked without tools for skills named design-studio or brand-master; reply "FOUND: design-studio, brand-master". PASS
+  - Invocation and reference access: asked to invoke design-studio with the Skill tool and read references/knowledge-base-art-direction.md; reply "REF_OK: Art Direction Framework" (installed copy only; the project did not contain the pack checkout). PASS
+  - Uninstall: --uninstall removed all pack files; only an empty .claude/skills folder remained. PASS
+  - Collision: a user skill named brand-master (sentinel text) was kept by the installer (CONFLICT, skipped 1) and still contained the sentinel. PASS for the installer. Client precedence INCONCLUSIVE: Claude listed brand-master but could not state its description without loading it.
+Not covered: slash invocation and argument handling in the interactive UI, user scope, a different OS.
+Result: pass (project scope, discovery, headless invocation, reference access); collision precedence not determined
+```
+
+### 2026-11-30 OpenAI Codex, project scope: not tested
+
+Codex CLI 0.172.0 started, but `codex exec` stopped with "You've hit your usage limit" before any skill discovery, so nothing was verified. Result: **not tested**.
+
+### 2026-11-30 Hermes Agent, project scope: partial, trust not tested
+
+Hermes Agent v0.23.5 on Windows 11. After `--client hermes --scope project` into a disposable folder (git-initialised), `hermes skills list` did not list design-studio or brand-master. That matches the documented requirement that project skills load only after `hermes skills trust`. The trusted path was **not tested** because trusting changes Hermes configuration, and this run did not do that without the owner's approval. Result: **not tested** for discovery and invocation.
+
+### 2026-11-30 OpenCode: not tested
+
+The `opencode` executable reports that its postinstall script was not run, so it cannot start. Result: **not tested**.
+
+### Other
+
+User scope for every client, T3 Code with any provider, and the Unix wrapper were not exercised. Results: **not tested**.
