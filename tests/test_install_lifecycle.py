@@ -242,5 +242,60 @@ class UninstallTests(unittest.TestCase):
             self.assertEqual(pack_files(target / '.agents' / 'skills'), [])
 
 
+def run_user(home, *args):
+    import os
+    env = dict(os.environ, HOME=str(home), USERPROFILE=str(home))
+    command = [sys.executable, str(INSTALLER), '--scope', 'user', '--no-skills', *args]
+    return subprocess.run(command, capture_output=True, text=True, env=env)
+
+
+class UserScopeTests(unittest.TestCase):
+    def test_user_scope_installs_under_fake_home(self):
+        for client, relative in (('claude', '.claude/skills'), ('opencode', '.agents/skills'), ('hermes', '.hermes/skills')):
+            with self.subTest(client=client), tempfile.TemporaryDirectory(prefix='fake home ') as temp:
+                home = Path(temp)
+                result = run_user(home, '--client', client)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                root = home / relative
+                self.assertTrue((root / 'design-studio' / 'SKILL.md').is_file())
+                self.assertTrue((root / OWNERSHIP).is_file())
+                self.assertEqual({p.name for p in home.iterdir()}, {Path(relative).parts[0]})
+                again = run_user(home, '--client', client, '--uninstall')
+                self.assertEqual(again.returncode, 0, again.stderr)
+                self.assertFalse((root / 'design-studio' / 'SKILL.md').exists())
+
+    def test_user_scope_dry_run_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as temp:
+            result = run_user(Path(temp), '--client', 'claude', '--dry-run')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(list(Path(temp).iterdir()), [])
+
+    def test_unconfirmed_user_root_is_an_error(self):
+        with tempfile.TemporaryDirectory() as temp:
+            result = run_user(Path(temp), '--client', 'codex')
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('User root for codex is not established', result.stderr)
+            self.assertIn('client-skill-roots.md', result.stderr)
+            self.assertEqual(list(Path(temp).iterdir()), [])
+
+    def test_t3_has_no_user_scope(self):
+        with tempfile.TemporaryDirectory() as temp:
+            result = run_user(Path(temp), '--client', 't3', '--provider', 'claude')
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('t3', result.stderr.lower())
+            self.assertEqual(list(Path(temp).iterdir()), [])
+
+    def test_user_scope_rejects_project_root_and_dir(self):
+        with tempfile.TemporaryDirectory() as temp:
+            for extra in (['--project-root', temp], ['--dir', temp]):
+                result = run_user(Path(temp), '--client', 'claude', *extra)
+                self.assertNotEqual(result.returncode, 0, extra)
+                self.assertEqual(list(Path(temp).iterdir()), [], extra)
+
+    def test_user_scope_requires_client(self):
+        with tempfile.TemporaryDirectory() as temp:
+            self.assertNotEqual(run_user(Path(temp)).returncode, 0)
+
+
 if __name__ == '__main__':
     unittest.main()

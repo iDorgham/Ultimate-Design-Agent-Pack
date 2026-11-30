@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 import sys
@@ -118,12 +119,44 @@ def package_skill(src, name, body, destination, client=None):
     return operations
 
 
-def build_operations(client, provider, target, manifest):
+# User-scope skill roots confirmed in official documentation (see docs/reference/client-skill-roots.md).
+# Clients absent from this table have no confirmed user root and must not be guessed.
+USER_ROOTS = {
+    'claude': ('.claude', 'skills'),
+    'opencode': ('.agents', 'skills'),
+    'hermes': ('.hermes', 'skills'),
+}
+
+
+def user_home(env=None):
+    env = os.environ if env is None else env
+    value = env.get('USERPROFILE' if os.name == 'nt' else 'HOME')
+    return Path(value) if value else Path.home()
+
+
+def resolve_user_root(adapter, env, home):
+    """The documented user-level skills directory for a client, or ValueError if not established."""
+    parts = USER_ROOTS.get(adapter)
+    if parts is None:
+        raise ValueError(f'User root for {adapter} is not established; see docs/reference/client-skill-roots.md')
+    return safe_path(Path(home), '/'.join(parts))
+
+
+def native_root(client, provider, target, scope='project', env=None):
+    """The skills directory a native client installs into for the given scope."""
+    if scope == 'user':
+        if client == 't3':
+            raise ValueError('User scope is not supported for t3: it uses the selected provider inside a server workspace; use --scope project')
+        return resolve_user_root(client, env, target)
+    adapter = provider if client == 't3' else client
+    return safe_path(target, '.claude/skills' if adapter == 'claude' else '.agents/skills')
+
+
+def build_operations(client, provider, target, manifest, scope='project'):
     """Enumerate every file operation for a client (None = portable --dir mode)."""
     operations = []
     if client:
-        adapter = provider if client == 't3' else client
-        destination = safe_path(target, '.claude/skills' if adapter == 'claude' else '.agents/skills')
+        destination = native_root(client, provider, target, scope)
         operations = native_skill_operations(destination, manifest, client)
     else:
         for group, info in manifest['directories'].items():
@@ -182,9 +215,9 @@ def read_ownership(root):
 
 
 def skills_root(dest):
-    """The native skills root (.agents/skills or .claude/skills) containing dest, else None."""
+    """The native skills root (.agents/skills, .claude/skills or ~/.hermes/skills) containing dest, else None."""
     for parent in Path(dest).parents:
-        if parent.name == 'skills' and parent.parent.name in ('.agents', '.claude'):
+        if parent.name == 'skills' and parent.parent.name in ('.agents', '.claude', '.hermes'):
             return parent
     return None
 
@@ -395,9 +428,9 @@ def uninstall(root, dry_run, restore_backups=False, record=None):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dir', help='Existing portable destination directory')
-    parser.add_argument('--client', action='append', choices=['claude', 'codex', 'hermes', 'opencode', 't3'], help='Native project-scope adapter; repeat to install several (t3 must be used alone)')
+    parser.add_argument('--client', action='append', choices=['claude', 'codex', 'hermes', 'opencode', 't3'], help='Native adapter; repeat to install several (t3 must be used alone)')
     parser.add_argument('--provider', choices=['claude', 'codex', 'opencode'], help='T3 Code provider whose workspace skill format to install')
-    parser.add_argument('--scope', choices=['project'], help='Native installation scope')
+    parser.add_argument('--scope', choices=['project', 'user'], help='Native installation scope; user scope installs into the documented user skills directory')
     parser.add_argument('--project-root', help='Existing project root for native installation')
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--force', action='store_true')
@@ -409,7 +442,7 @@ def main(argv=None):
     if args.restore_backups and not args.uninstall:
         parser.error('--restore-backups requires --uninstall')
     if args.uninstall and (args.dir or not clients):
-        parser.error('--uninstall requires --client with --scope project and --project-root, and cannot use --dir')
+        parser.error('--uninstall requires --client with --scope project|user, and cannot use --dir')
     if clients:
         if 't3' in clients and len(clients) > 1:
             parser.error('--client t3 cannot be combined with other clients')
@@ -417,9 +450,13 @@ def main(argv=None):
             parser.error('T3 Code uses a selected provider; add --provider claude, codex, or opencode')
         if 't3' not in clients and args.provider:
             parser.error('--provider is only valid with --client t3')
-        if args.dir or args.scope != 'project' or not args.project_root:
-            parser.error('native installation requires --scope project and --project-root, and cannot use --dir')
-        target = Path(args.project_root).resolve()
+        if args.dir or args.scope not in ('project', 'user'):
+            parser.error('native installation requires --scope project or user, and cannot use --dir')
+        if args.scope == 'project' and not args.project_root:
+            parser.error('--scope project requires --project-root')
+        if args.scope == 'user' and args.project_root:
+            parser.error('--scope user cannot be combined with --project-root')
+        target = user_home() if args.scope == 'user' else Path(args.project_root).resolve()
     else:
         if args.scope or args.project_root or args.provider:
             parser.error('--scope, --project-root, and --provider require --client')
@@ -429,8 +466,7 @@ def main(argv=None):
     if args.uninstall:
         roots = []
         for client in clients:
-            adapter = args.provider if client == 't3' else client
-            root = safe_path(target, '.claude/skills' if adapter == 'claude' else '.agents/skills')
+            root = native_root(client, args.provider, target, args.scope)
             if root not in roots:
                 roots.append(root)
         print(f'Hermes Design Pack uninstaller\nTarget: {target}\nMode: {"DRY RUN" if args.dry_run else "UNINSTALL"}')
@@ -444,7 +480,7 @@ def main(argv=None):
     manifest = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
     operations = []
     for client in clients or [None]:
-        operations.extend(build_operations(client, args.provider, target, manifest))
+        operations.extend(build_operations(client, args.provider, target, manifest, args.scope))
     validate_operations(operations, [target])
     print(f'Hermes Design Pack installer\nTarget: {target}\nMode: {"DRY RUN" if args.dry_run else "INSTALL"}')
     if clients == ['t3']:
