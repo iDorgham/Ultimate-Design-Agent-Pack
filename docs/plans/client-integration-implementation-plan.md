@@ -5,7 +5,7 @@ summary: Work packages for safe native installation and client-specific adapters
 
 # Client Integration Implementation Plan
 
-**Status:** Project-scope adapters now package all canonical skills and command prompts as native skills for Claude Code, Codex, Hermes, and OpenCode; T3 supports a selected Claude/Codex/OpenCode provider format in its server workspace. The installer bundles referenced Markdown dependencies and has automated dry-run, skip, backup, and client-path tests. Native discovery/invocation and user-scope installs remain unverified or unimplemented. Dependencies and acceptance evidence are defined in the [compatibility plan](client-compatibility-plan.md) and [verification plan](client-verification-plan.md).
+**Status:** Implemented: native project and user (Claude Code, OpenCode, Hermes) installs, repeatable `--client`, build/validate/apply phases with failure reporting, ownership file with conflict detection, uninstall and `--restore-backups`, and packaging checks in `scripts/check_pack.py`. Not done: Codex user scope (no documented root), the Unix wrapper smoke test, and real-client discovery and invocation evidence. Dependencies and acceptance evidence are in the [compatibility plan](client-compatibility-plan.md) and [verification plan](client-verification-plan.md).
 
 ## 1. Inventory and source contracts
 

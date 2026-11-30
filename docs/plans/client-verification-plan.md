@@ -5,7 +5,7 @@ summary: Reproducible evidence for native adapters and T3 provider integrations.
 
 # Client Integration Verification and Release Plan
 
-**Status:** Installer packaging, safe dry-run, client path selection, repeat/skip/force backup, and manifest checks have automated test coverage. Native client discovery and skill invocation remain unverified. Record date, operating system, client and provider versions, scope, workspace, command, expected result, actual result and sanitized evidence. Never record secrets or private project content.
+**Status:** Installer packaging, dry run, client and user path selection, repeat/skip/force backup, ownership, uninstall/restore, wrapper parity on Windows, and unusual-root checks have automated tests. Native client discovery and skill invocation remain unverified; the [matrix](../reference/client-compatibility-matrix.md) lists every combination as not tested and the [smoke-test log](../reference/client-smoke-test-log.md) holds the checklist and entry template. Record date, operating system, client and provider versions, scope, workspace, command, expected result, actual result and sanitized evidence. Never record secrets or private project content.
 
 ## Automated installer and packaging checks
 
