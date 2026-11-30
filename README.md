@@ -44,6 +44,20 @@ python scripts/install.py --client codex --scope project --project-root "/path/t
 | Claude Code | `--client claude` | `.claude/skills/` |
 | T3 Code | `--client t3` plus `--provider claude`, `codex`, or `opencode` | The selected provider's directory in its **server-side workspace**. Use that workspace as `--project-root`. |
 
+#### Install for your user, uninstall and recover
+
+Add `--client claude`, `--client codex`, `--client opencode` or `--client hermes` with `--scope user` (and no `--project-root`) to install into your own skills folder: `~/.claude/skills`, `~/.agents/skills` (Codex and OpenCode, both of which read it) or `~/.hermes/skills`. `--client opencode --scope user` writes `~/.agents/skills`, which Codex also reads. T3 Code uses project scope only. `CLAUDE_CONFIG_DIR` is not honoured by `--scope user` (the Claude Code docs do not state an override), so installs go to `~/.claude/skills`. [Documented roots](docs/reference/client-skill-roots.md). You can repeat `--client` to install several clients in one run.
+
+The installer records what it wrote in `.hermes-pack-owned.json` inside each skills folder. An existing skill with the same name that the pack did not write is reported as `CONFLICT` and skipped; `--force` backs it up first. Skills installed before this file existed show as `CONFLICT` on every run, because nothing records them as pack-owned and, without `--force`, they are skipped and never recorded. If you are upgrading an earlier native install, run once with `--force`: it backs the old files up and records them, and later runs are clean. Clients that share a skills folder (Codex, Hermes and OpenCode all use `.agents/skills` in project scope) share one ownership file with no per-client field, so uninstalling one of them removes the pack for every client using that folder.
+
+```bash
+python scripts/install.py --client codex --scope project --project-root "/path/to/your/project" --uninstall --dry-run
+python scripts/install.py --client codex --scope project --project-root "/path/to/your/project" --uninstall
+python scripts/install.py --client codex --scope project --project-root "/path/to/your/project" --uninstall --restore-backups
+```
+
+`--uninstall` removes only files that are unchanged since installation and keeps anything you edited. While backups from a `--force` install remain on disk, the ownership file stays (with no owned files) so `--restore-backups` can put the originals back. Older `.commands/`, `.workflows/` and `.skills/` portable copies are never removed automatically; compare and delete them yourself after testing. After installing or uninstalling, restart or refresh the client as its documentation describes.
+
 Open the target project and select the **Design Studio** skill using your client's skill picker or invocation syntax. Hermes may request repository trust. File-level packaging is tested. Live discovery and invocation across clients and T3 providers remain provisional. If discovery fails, open the installed `design-studio/SKILL.md` in the agent's context. [Installation reference](knowledge-base/agent-skill-installation.md) · [Client verification](docs/plans/client-verification-plan.md)
 
 #### Codex invocation
@@ -59,7 +73,7 @@ For another operation, say it in words: `$logo-pro Develop three logo concepts f
 <details>
 <summary>Python and shell alternatives</summary>
 
-Use `python3` where required. From the checkout, `bash install.sh` on Unix or `.\install.bat` in PowerShell accepts the same arguments as the Python installer. The Bash wrapper still needs a Unix smoke test.
+Use `python3` where required. From the checkout, `bash install.sh` on Unix or `.\install.bat` in PowerShell accepts the same arguments as the Python installer. The Bash wrapper still needs a Unix smoke test; see the [compatibility matrix](docs/reference/client-compatibility-matrix.md) and [smoke-test log](docs/reference/client-smoke-test-log.md).
 
 </details>
 

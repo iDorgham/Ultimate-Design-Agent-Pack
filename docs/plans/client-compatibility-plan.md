@@ -5,7 +5,7 @@ summary: Planned native integration for Hermes, Claude Code, Codex, OpenCode and
 
 # Client Compatibility and Integration Plan
 
-**Status:** Project-scoped native package generation is implemented for Claude Code, Codex, Hermes, and OpenCode; T3 Code uses a selected provider's adapter. On 30 November 2026, the Codex project install was refreshed and checked: 26 skill folders, 122 installed files, and all bundled references present. Automated Codex packaging tests cover tool-routing and workflow references. Live Codex discovery and invocation remain unverified. User-scope installation is not implemented. Existing portable files remain the manual fallback.
+**Status:** Project-scoped native package generation is implemented for Claude Code, Codex, Hermes, and OpenCode; T3 Code uses a selected provider's adapter. User scope is implemented for Claude Code (`~/.claude/skills`), Codex and OpenCode (`~/.agents/skills`) and Hermes (`~/.hermes/skills`) from documented roots, including the Codex `$HOME/.agents/skills` user location confirmed on 30 November 2026 ([roots](../reference/client-skill-roots.md)). The installer records pack-owned files, detects same-name conflicts, and supports uninstall with backup restore. Automated tests cover installer behavior and packaging. Live client discovery and invocation remain unverified; see the [compatibility matrix](../reference/client-compatibility-matrix.md). Existing portable files remain the manual fallback.
 
 ## Capability map
 
