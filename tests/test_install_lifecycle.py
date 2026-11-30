@@ -297,5 +297,41 @@ class UserScopeTests(unittest.TestCase):
             self.assertNotEqual(run_user(Path(temp)).returncode, 0)
 
 
+class PackagingIntegrityTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import check_pack
+        import install
+        cls.check_pack = check_pack
+        cls.install = install
+
+    def test_every_native_adapter_package_is_self_contained(self):
+        for adapter in self.check_pack.NATIVE_ADAPTERS:
+            with self.subTest(adapter=adapter):
+                self.assertEqual(self.check_pack.check_native_packaging(adapter), [])
+
+    def test_design_studio_is_one_skill_and_command_collision_resolved(self):
+        manifest = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
+        ops = self.install.build_operations('codex', None, Path(tempfile.gettempdir()), manifest)
+        destinations = [op.dest for op in ops if op.dest.name == 'SKILL.md' and op.dest.parent.name == 'design-studio']
+        self.assertEqual(len(destinations), 1)
+
+    def test_packaging_check_detects_defects(self):
+        from unittest import mock
+        Operation = self.install.Operation
+        base = Path(tempfile.gettempdir()).resolve() / '.agents' / 'skills'
+        bad = [
+            Operation(Path('x'), base / 'one' / 'SKILL.md', b'---\nname: other\ndescription: d\n---\nSee `references/missing.md` and `knowledge-base/art-direction.md`\n', 'codex'),
+            Operation(Path('x'), base / 'two' / 'SKILL.md', b'---\nname: two\n---\nbody\n', 'codex'),
+        ]
+        with mock.patch.object(self.install, 'build_operations', return_value=bad):
+            problems = '\n'.join(self.check_pack.check_native_packaging('codex'))
+        self.assertIn('name does not match its folder', problems)
+        self.assertIn('references missing references/missing.md', problems)
+        self.assertIn('still names repository path knowledge-base/art-direction.md', problems)
+        self.assertIn('two/SKILL.md missing description', problems)
+
+
 if __name__ == '__main__':
     unittest.main()
