@@ -61,6 +61,12 @@ Install commands below are deliberately marked unverified: the names supplied in
 | Pick UI Library | `@pick-ui-library` | `npx skills@latest add TODO/VERIFY-pick-ui-library` | Helps select a component library based on project needs. | UNVERIFIED — TODO |
 | Impeccable | `@impeccable` | `npx skills@latest add TODO/VERIFY-impeccable` | Applied as a design refinement companion; verify capabilities first. | UNVERIFIED — TODO |
 
+## Language and Copy
+
+| Skill | Identifier | Install command | What it does | Status |
+|---|---|---|---|---|
+| Awesome Arabic Skill | `@mediabubble-adv/arabic-skill` | `npx @mediabubble-adv/arabic-skill@1.2.9 install --target claude` (or `codex`, `hermes-agent`, `opencode`) | Masri-first Arabic content: briefs, writing, humanizing and audit for captions, CTAs, dialogue and alt text. Upstream: `https://github.com/mediabubble-adv/arabic-skill`, pinned at commit `f673b5e`, MIT. Keep the upstream copyright notice with any copied text. | Source pinned and checked on GitHub; install runs from `install.py` (see README). Review rendered RTL layouts before use. |
+
 ## Skills Awaiting Verification
 
 The [November 29 video notes](video-references.md#november-29-analysis-notes) offer design exercises that can be used manually. Their repository owners, package names, install commands, command counts, MCP requirements and cross-client compatibility remain provisional. In particular, the notes give different owners for Taste Skill. Before relying on a reported integration, match the package to its maintainer's documentation and check discovery and invocation in the intended client. See the [installation guide](agent-skill-installation.md).
