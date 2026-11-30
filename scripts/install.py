@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Install the files enumerated by the pack manifest."""
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -10,6 +11,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+OWNERSHIP_FILE = '.hermes-pack-owned.json'
 
 Operation = namedtuple('Operation', 'src dest content client')
 
@@ -154,18 +156,73 @@ def validate_operations(ops, target_roots):
         seen[resolved] = data
 
 
+def pack_version():
+    try:
+        return str(json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8')).get('version') or 'unknown')
+    except (OSError, ValueError):
+        return 'unknown'
+
+
+def read_ownership(root):
+    """Return the ownership record for a skills root (empty structure if absent or unreadable)."""
+    empty = {'pack_version': '', 'files': {}, 'backups': []}
+    try:
+        data = json.loads((Path(root) / OWNERSHIP_FILE).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return empty
+    if not isinstance(data, dict):
+        return empty
+    files = data.get('files')
+    backups = data.get('backups')
+    return {
+        'pack_version': str(data.get('pack_version') or ''),
+        'files': dict(files) if isinstance(files, dict) else {},
+        'backups': list(backups) if isinstance(backups, list) else [],
+    }
+
+
+def skills_root(dest):
+    """The native skills root (.agents/skills or .claude/skills) containing dest, else None."""
+    for parent in Path(dest).parents:
+        if parent.name == 'skills' and parent.parent.name in ('.agents', '.claude'):
+            return parent
+    return None
+
+
+def relative_to_root(path, root):
+    return Path(path).relative_to(root).as_posix()
+
+
 def apply_operations(ops, force, dry_run):
-    """Perform operations, continuing after per-file OSErrors; returns a Report."""
+    """Perform operations, continuing after per-file OSErrors; returns a Report.
+
+    Native operations (op.client set) are tracked in a per-skills-root ownership file;
+    an existing destination not listed there is a conflict (skipped unless force).
+    """
     report = Report()
     done = set()
+    ownership = {}
+    changes = {}
     for op in ops:
         dest = op.dest
         if dest in done:
             continue
         done.add(dest)
+        root = skills_root(dest) if op.client else None
+        owned = True
+        if root is not None:
+            if root not in ownership:
+                ownership[root] = read_ownership(root)
+            owned = relative_to_root(dest, root) in ownership[root]['files']
+        conflict = dest.exists() and not owned
+        if conflict:
+            print(f'CONFLICT {dest}')
         if dest.exists() and not force:
-            print(f'SKIP   {dest} (exists; use --force)')
-            report.skipped.append((dest, 'exists; use --force'))
+            if conflict:
+                report.skipped.append((dest, 'conflict; not pack-owned; use --force'))
+            else:
+                print(f'SKIP   {dest} (exists; use --force)')
+                report.skipped.append((dest, 'exists; use --force'))
             continue
         print(f'{"PLAN" if dry_run else "COPY":6} {dest}')
         if dry_run and dest.exists() and force:
@@ -173,6 +230,7 @@ def apply_operations(ops, force, dry_run):
         if not dry_run:
             try:
                 dest.parent.mkdir(parents=True, exist_ok=True)
+                backup = None
                 if dest.exists():
                     stamp = datetime.now().strftime('%Y%m%d%H%M%S%f')
                     backup = dest.with_name(f'{dest.name}.bak.{stamp}')
@@ -183,11 +241,27 @@ def apply_operations(ops, force, dry_run):
                     shutil.copy2(op.src, dest)
                 else:
                     dest.write_bytes(op.content)
+                if root is not None:
+                    change = changes.setdefault(root, {'files': {}, 'backups': []})
+                    change['files'][relative_to_root(dest, root)] = hashlib.sha256(operation_bytes(op)).hexdigest()
+                    if backup is not None:
+                        change['backups'].append(relative_to_root(backup, root))
             except OSError as exc:
                 print(f'FAILED {dest}: {exc}')
                 report.failed.append((dest, str(exc)))
                 continue
         report.written.append((dest, 'planned' if dry_run else 'written'))
+    if not dry_run:
+        for root, change in changes.items():
+            record = ownership[root]
+            record['files'].update(change['files'])
+            record['backups'].extend(b for b in change['backups'] if b not in record['backups'])
+            record['pack_version'] = pack_version()
+            try:
+                (root / OWNERSHIP_FILE).write_text(json.dumps(record, indent=2, sort_keys=True) + '\n', encoding='utf-8')
+            except OSError as exc:
+                print(f'FAILED {root / OWNERSHIP_FILE}: {exc}')
+                report.failed.append((root / OWNERSHIP_FILE, str(exc)))
     return report
 
 
