@@ -54,9 +54,19 @@ Not covered: slash invocation and argument handling in the interactive UI, user 
 Result: pass (project scope, discovery, headless invocation, reference access); collision precedence not determined
 ```
 
-### 2026-11-30 OpenAI Codex, project scope: not tested
+### 2026-11-30 OpenAI Codex 0.172.0, project scope: inconclusive (blocked by client policy)
 
-Codex CLI 0.172.0 started, but `codex exec` stopped with "You've hit your usage limit" before any skill discovery, so nothing was verified. A second attempt later the same day hit the same limit. Result: **not tested**.
+```text
+Date: 2026-11-30, 17:51 local
+Operating system: Windows 11 Pro 10.0.26300
+Client and version: Codex CLI 0.172.0, `codex exec --sandbox read-only`
+Scope and workspace path: project; disposable git repository in the system scratchpad
+Command: python scripts/install.py --client codex --scope project --project-root <scratchpad>/smoke-codex; codex exec "<prompt>" inside it
+Expected: skills in .agents/skills are discovered, a skill loads, an included reference can be read
+Actual: the earlier usage-limit block had cleared. Codex's own shell tool was rejected by client policy ("blocked by policy") when it tried to read .agents/skills/design-studio/SKILL.md, and it replied "CODEX_FAIL: Unable to read the skill file". The run did not show whether the skills were listed. The installer step succeeded (122 files).
+Not covered: discovery, invocation, reference access, user scope.
+Result: inconclusive. The failure came from Codex's command policy, not from the installed files. Not counted as a pass or a fail for the pack; a retry needs the policy to allow reading files in this project.
+```
 
 ### 2026-11-30 Hermes Agent, project scope: discovery pass, invocation not recorded
 
