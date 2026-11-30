@@ -119,6 +119,11 @@ The owner approved temporarily setting `agents.defaults.workspace` to a disposab
 - `openclaw config set` then crashed with "Out of memory: HashMap::Initialize". Whether it wrote anything could not be checked.
 Result: **not tested**. The workspace setting needs checking by the owner before any trial is rerun.
 
+### 2026-11-30 OpenClaw, workspace set by owner: config changed, pack not installed there
+
+Owner asked for `D:\Work\AI\Projects` as the OpenClaw workspace. The config was readable on retry. Previous value: unset. Now `openclaw config get agents.defaults.workspace` returns `D:/Work/AI/Projects`. `openclaw skills info design-studio` reports not found, because the pack is not installed in that folder. Installing it there would write `.agents/skills` into a folder that holds many projects, so it has not been done without a separate yes.
+Result: **not tested**. Reset with `openclaw config set agents.defaults.workspace <value>` to a value you choose, or unset it.
+
 ### 2026-11-30 Codex, third attempt: still blocked by client policy
 
 Codex 0.172.0 again could not read `.agents/skills/design-studio/references/knowledge-base-art-direction.md`: "Filesystem read was blocked by policy". Result unchanged: **inconclusive**. Not retried further, and no workaround was attempted.
