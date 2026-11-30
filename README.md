@@ -36,7 +36,7 @@ python scripts/install.py --client codex --scope project --project-root "/path/t
 
 | Client | Installer choice | Where the skills go in the project |
 |---|---|---|
-| Codex, Hermes Agent, OpenCode | `--client codex`, `--client hermes`, or `--client opencode` | `.agents/skills/` |
+| Codex, Hermes Agent, OpenCode, OpenClaw | `--client codex`, `--client hermes`, `--client opencode`, or `--client openclaw` | `.agents/skills/` |
 | Claude Code | `--client claude` | `.claude/skills/` |
 | T3 Code | `--client t3` plus `--provider claude`, `codex`, or `opencode` | The selected provider's directory in its **server-side workspace**. Use that workspace as `--project-root`. |
 

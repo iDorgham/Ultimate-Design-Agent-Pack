@@ -272,7 +272,7 @@ def run_user(home, *args):
 
 class UserScopeTests(unittest.TestCase):
     def test_user_scope_installs_under_fake_home(self):
-        for client, relative in (('claude', '.claude/skills'), ('codex', '.agents/skills'), ('opencode', '.agents/skills'), ('hermes', '.hermes/skills')):
+        for client, relative in (('claude', '.claude/skills'), ('codex', '.agents/skills'), ('opencode', '.agents/skills'), ('hermes', '.hermes/skills'), ('openclaw', '.agents/skills')):
             with self.subTest(client=client), tempfile.TemporaryDirectory(prefix='fake home ') as temp:
                 home = Path(temp)
                 result = run_user(home, '--client', client)

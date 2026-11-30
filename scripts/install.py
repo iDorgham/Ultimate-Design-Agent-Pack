@@ -126,6 +126,7 @@ USER_ROOTS = {
     'codex': ('.agents', 'skills'),
     'opencode': ('.agents', 'skills'),
     'hermes': ('.hermes', 'skills'),
+    'openclaw': ('.agents', 'skills'),
 }
 
 
@@ -443,7 +444,7 @@ def main(argv=None):
     make_output_safe()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dir', help='Existing portable destination directory')
-    parser.add_argument('--client', action='append', choices=['claude', 'codex', 'hermes', 'opencode', 't3'], help='Native adapter; repeat to install several (t3 must be used alone)')
+    parser.add_argument('--client', action='append', choices=['claude', 'codex', 'hermes', 'opencode', 'openclaw', 't3'], help='Native adapter; repeat to install several (t3 must be used alone)')
     parser.add_argument('--provider', choices=['claude', 'codex', 'opencode'], help='T3 Code provider whose workspace skill format to install')
     parser.add_argument('--scope', choices=['project', 'user'], help='Native installation scope; user scope installs into the documented user skills directory')
     parser.add_argument('--project-root', help='Existing project root for native installation')

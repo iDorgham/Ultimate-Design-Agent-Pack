@@ -60,7 +60,7 @@ def check(root=ROOT):
 
 REPO_PATH = re.compile(r'`((?:knowledge-base|workflows|templates|commands|skills|tutorials|examples)/[^`\s]+\.(?:md|json|py|sh|ps1))`')
 INSTALLED_REFERENCE = re.compile(r'`(references/[^`\s]+)`')
-NATIVE_ADAPTERS = ('claude', 'codex', 'hermes', 'opencode')
+NATIVE_ADAPTERS = ('claude', 'codex', 'hermes', 'opencode', 'openclaw')
 
 
 def check_native_packaging(adapter, root=ROOT):
