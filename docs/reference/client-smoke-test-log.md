@@ -56,7 +56,7 @@ Result: pass (project scope, discovery, headless invocation, reference access); 
 
 ### 2026-11-30 OpenAI Codex, project scope: not tested
 
-Codex CLI 0.172.0 started, but `codex exec` stopped with "You've hit your usage limit" before any skill discovery, so nothing was verified. Result: **not tested**.
+Codex CLI 0.172.0 started, but `codex exec` stopped with "You've hit your usage limit" before any skill discovery, so nothing was verified. A second attempt later the same day hit the same limit. Result: **not tested**.
 
 ### 2026-11-30 Hermes Agent, project scope: discovery pass, invocation not recorded
 
@@ -75,9 +75,19 @@ Not covered: explicit invocation, arguments, reference access, user scope, proje
 Result: pass for trusted project discovery; invocation not tested
 ```
 
-### 2026-11-30 OpenCode: not tested
+### 2026-11-30 OpenCode 1.19.6, project scope: pass (headless)
 
-The `opencode` executable reports that its postinstall script was not run, so it cannot start. Result: **not tested**.
+```text
+Date: 2026-11-30
+Operating system: Windows 11 Pro 10.0.26300
+Client and version: OpenCode 1.19.6, run through the platform binary (opencode-windows-x64/bin/opencode.exe) because the installed npm wrapper reports "postinstall script was not run"; no global package was modified
+Scope and workspace path: project; disposable git repository in the system temp directory
+Command: python scripts/install.py --client opencode --scope project --project-root <temp>; opencode run "<prompt>" inside <temp>
+Expected: skills in .agents/skills are discovered, a skill loads, an included reference can be read
+Actual: OpenCode called its Skill tool for "design-studio", then read .agents/skills/design-studio/references/knowledge-base-art-direction.md, and replied "OPENCODE_OK: design-studio, brand-master; # Art Direction Framework". PASS
+Not covered: user scope, slash or command invocation and arguments, same-name collision precedence, the npm wrapper (it did not start on this machine).
+Result: pass (project scope: discovery, invocation, reference access)
+```
 
 ### Other
 
