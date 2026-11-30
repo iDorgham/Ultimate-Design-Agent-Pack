@@ -425,7 +425,17 @@ def uninstall(root, dry_run, restore_backups=False, record=None):
     return report
 
 
+def make_output_safe():
+    """Never crash on printing a non-ASCII path when the console or pipe uses a legacy code page."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(errors='backslashreplace')
+        except (AttributeError, ValueError):
+            pass
+
+
 def main(argv=None):
+    make_output_safe()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dir', help='Existing portable destination directory')
     parser.add_argument('--client', action='append', choices=['claude', 'codex', 'hermes', 'opencode', 't3'], help='Native adapter; repeat to install several (t3 must be used alone)')

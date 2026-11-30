@@ -1,5 +1,7 @@
 import hashlib
 import json
+import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -331,6 +333,74 @@ class PackagingIntegrityTests(unittest.TestCase):
         self.assertIn('references missing references/missing.md', problems)
         self.assertIn('still names repository path knowledge-base/art-direction.md', problems)
         self.assertIn('two/SKILL.md missing description', problems)
+
+
+def tree_hashes(root):
+    return {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(root.rglob('*')) if p.is_file()}
+
+
+class WrapperAndRootTests(unittest.TestCase):
+    def native_args(self, target):
+        return ['--client', 'codex', '--scope', 'project', '--project-root', str(target), '--no-skills']
+
+    def direct_tree(self):
+        with tempfile.TemporaryDirectory() as temp:
+            result = subprocess.run([sys.executable, str(INSTALLER), *self.native_args(temp)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            return tree_hashes(Path(temp))
+
+    def test_unix_wrapper_matches_python_installer(self):
+        bash = shutil.which('bash')
+        if not bash:
+            self.skipTest('bash is not available')
+        with tempfile.TemporaryDirectory() as temp:
+            wrapper = (ROOT / 'install.sh').as_posix()
+            probe = subprocess.run([bash, '-c', 'command -v python3 || command -v python'], capture_output=True, text=True)
+            if probe.returncode != 0:
+                self.skipTest('bash cannot find Python 3')
+            args = ['--client', 'codex', '--scope', 'project', '--project-root', Path(temp).as_posix(), '--no-skills']
+            result = subprocess.run([bash, wrapper, *args], capture_output=True, text=True)
+            if result.returncode != 0 and 'Python' in result.stdout + result.stderr and not tree_hashes(Path(temp)):
+                self.skipTest(f'bash wrapper could not run Python here: {result.stderr.strip()[:200]}')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(tree_hashes(Path(temp)), self.direct_tree())
+
+    def test_windows_wrapper_matches_python_installer(self):
+        if os.name != 'nt':
+            self.skipTest('Windows only')
+        with tempfile.TemporaryDirectory() as temp:
+            result = subprocess.run(['cmd', '/c', str(ROOT / 'install.bat'), *self.native_args(temp)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
+            self.assertEqual(tree_hashes(Path(temp)), self.direct_tree())
+
+    def test_unicode_and_space_project_root(self):
+        with tempfile.TemporaryDirectory(prefix='مشروع café ') as temp:
+            result = run_native(temp)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue((Path(temp) / '.agents' / 'skills' / 'design-studio' / 'SKILL.md').is_file())
+
+    def test_missing_and_non_directory_project_root_fail_clearly(self):
+        with tempfile.TemporaryDirectory() as temp:
+            missing = Path(temp) / 'nope'
+            result = run_native(missing)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('does not exist', result.stderr)
+            self.assertFalse(missing.exists())
+            a_file = Path(temp) / 'file.txt'
+            a_file.write_text('x', encoding='utf-8')
+            result = run_native(a_file)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('does not exist', result.stderr)
+
+    def test_traversal_in_project_root_is_resolved_before_use(self):
+        with tempfile.TemporaryDirectory() as temp:
+            inner = Path(temp) / 'a' / 'b'
+            inner.mkdir(parents=True)
+            odd = f'{inner}{os.sep}..{os.sep}..{os.sep}a'
+            result = run_native(odd)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue((Path(temp) / 'a' / '.agents' / 'skills' / 'design-studio' / 'SKILL.md').is_file())
+            self.assertFalse((inner / '.agents').exists())
 
 
 if __name__ == '__main__':
