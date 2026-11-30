@@ -145,6 +145,14 @@
       "id": "@scrollcraft",
       "install": "npx skills@latest add TODO/VERIFY-scrollcraft",
       "status": "UNVERIFIED"
+    },
+    {
+      "id": "@mediabubble-adv/arabic-skill",
+      "package": "@mediabubble-adv/arabic-skill@1.2.9",
+      "pinned_commit": "f673b5e",
+      "license": "MIT",
+      "install": "npx @mediabubble-adv/arabic-skill@1.2.9 install --target <client>",
+      "status": "PINNED; upstream install verified by maintainer README, not run by this pack's tests"
     }
   ]
 }
