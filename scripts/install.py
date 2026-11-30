@@ -194,7 +194,7 @@ def apply_operations(ops, force, dry_run):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dir', help='Existing portable destination directory')
-    parser.add_argument('--client', choices=['claude', 'codex', 'hermes', 'opencode', 't3'], help='Native project-scope adapter')
+    parser.add_argument('--client', action='append', choices=['claude', 'codex', 'hermes', 'opencode', 't3'], help='Native project-scope adapter; repeat to install several (t3 must be used alone)')
     parser.add_argument('--provider', choices=['claude', 'codex', 'opencode'], help='T3 Code provider whose workspace skill format to install')
     parser.add_argument('--scope', choices=['project'], help='Native installation scope')
     parser.add_argument('--project-root', help='Existing project root for native installation')
@@ -202,10 +202,13 @@ def main(argv=None):
     parser.add_argument('--force', action='store_true')
     parser.add_argument('--no-skills', action='store_true', help='Suppress external skill listing')
     args = parser.parse_args(argv)
-    if args.client:
-        if args.client == 't3' and not args.provider:
+    clients = list(dict.fromkeys(args.client or []))
+    if clients:
+        if 't3' in clients and len(clients) > 1:
+            parser.error('--client t3 cannot be combined with other clients')
+        if 't3' in clients and not args.provider:
             parser.error('T3 Code uses a selected provider; add --provider claude, codex, or opencode')
-        if args.client != 't3' and args.provider:
+        if 't3' not in clients and args.provider:
             parser.error('--provider is only valid with --client t3')
         if args.dir or args.scope != 'project' or not args.project_root:
             parser.error('native installation requires --scope project and --project-root, and cannot use --dir')
@@ -217,10 +220,12 @@ def main(argv=None):
     if not target.is_dir():
         raise ValueError(f'Target directory does not exist: {target}')
     manifest = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
-    operations = build_operations(args.client, args.provider, target, manifest)
+    operations = []
+    for client in clients or [None]:
+        operations.extend(build_operations(client, args.provider, target, manifest))
     validate_operations(operations, [target])
     print(f'Hermes Design Pack installer\nTarget: {target}\nMode: {"DRY RUN" if args.dry_run else "INSTALL"}')
-    if args.client == 't3':
+    if clients == ['t3']:
         print(f'T3 Code host; provider format: {args.provider}. Target must be the provider session workspace.')
     report = apply_operations(operations, args.force, args.dry_run)
     if not args.no_skills:

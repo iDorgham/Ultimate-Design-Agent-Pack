@@ -71,5 +71,23 @@ class InstallerSafetyTests(unittest.TestCase):
             self.assertNotEqual(other.read_text(encoding='utf-8'), 'stale')
 
 
+    def test_multi_client_dedupes_shared_agents_root(self):
+        with tempfile.TemporaryDirectory() as temp:
+            result = run_installer('--client', 'codex', '--client', 'hermes', '--client', 'opencode', '--client', 'claude',
+                                   '--scope', 'project', '--project-root', temp)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue((Path(temp) / '.agents/skills/design-studio/SKILL.md').is_file())
+            self.assertTrue((Path(temp) / '.claude/skills/design-studio/SKILL.md').is_file())
+            target = str(Path(temp) / '.agents' / 'skills' / 'design-studio' / 'SKILL.md')
+            self.assertEqual(result.stdout.count(target), 1)
+
+    def test_t3_cannot_be_combined_with_other_clients(self):
+        with tempfile.TemporaryDirectory() as temp:
+            result = run_installer('--client', 't3', '--client', 'codex', '--provider', 'claude',
+                                   '--scope', 'project', '--project-root', temp)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('t3', result.stderr)
+
+
 if __name__ == '__main__':
     unittest.main()
