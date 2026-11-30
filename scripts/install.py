@@ -123,6 +123,7 @@ def package_skill(src, name, body, destination, client=None):
 # Clients absent from this table have no confirmed user root and must not be guessed.
 USER_ROOTS = {
     'claude': ('.claude', 'skills'),
+    'codex': ('.agents', 'skills'),
     'opencode': ('.agents', 'skills'),
     'hermes': ('.hermes', 'skills'),
 }
@@ -258,13 +259,17 @@ def apply_operations(ops, force, dry_run):
                 report.skipped.append((dest, 'exists; use --force'))
             continue
         print(f'{"PLAN" if dry_run else "COPY":6} {dest}')
-        if dry_run and dest.exists() and force:
+        if dry_run and dest.exists() and force and not (root is not None and ownership[root]['files'].get(relative_to_root(dest, root)) == hashlib.sha256(dest.read_bytes()).hexdigest()):
             print(f'PLAN   backup existing {dest}')
         if not dry_run:
             try:
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 backup = None
-                if dest.exists():
+                pack_content = False
+                if dest.exists() and root is not None:
+                    recorded = ownership[root]['files'].get(relative_to_root(dest, root))
+                    pack_content = recorded is not None and recorded == hashlib.sha256(dest.read_bytes()).hexdigest()
+                if dest.exists() and not pack_content:
                     stamp = datetime.now().strftime('%Y%m%d%H%M%S%f')
                     backup = dest.with_name(f'{dest.name}.bak.{stamp}')
                     shutil.copy2(dest, backup)

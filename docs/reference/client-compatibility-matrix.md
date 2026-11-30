@@ -11,7 +11,7 @@ A cell changes from **not tested** only when [the smoke-test log](client-smoke-t
 |---|---|---|---|---|---|---|
 | Hermes Agent | not tested | not tested | not tested | not tested | not tested | not tested |
 | Claude Code | not tested | not tested | not tested | not tested | not tested | not tested |
-| OpenAI Codex | not tested | not supported (root not established) | not tested | not tested | not tested | not tested |
+| OpenAI Codex | not tested | not tested | not tested | not tested | not tested | not tested |
 | OpenCode | not tested | not tested | not tested | not tested | not tested | not tested |
 | T3 Code with Claude | not tested | not supported | not tested | not tested | not tested | not tested |
 | T3 Code with Codex | not tested | not supported | not tested | not tested | not tested | not tested |

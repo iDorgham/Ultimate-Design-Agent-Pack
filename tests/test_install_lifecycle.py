@@ -84,11 +84,30 @@ class OwnershipTests(unittest.TestCase):
             mine.parent.mkdir(parents=True)
             mine.write_text('mine', encoding='utf-8')
             self.assertEqual(run_native(target, '--force').returncode, 0)
+            mine.write_text('user edit', encoding='utf-8')
             self.assertEqual(run_native(target, '--force').returncode, 0)
             backups = list(mine.parent.glob('SKILL.md.bak.*'))
             self.assertEqual(len(backups), 2)
             data = json.loads((target / '.agents' / 'skills' / OWNERSHIP).read_text(encoding='utf-8'))
             self.assertEqual(len([b for b in data['backups'] if b.startswith('brand-master/SKILL.md.bak.')]), 2)
+
+    def test_force_does_not_back_up_unmodified_pack_content(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            skills = target / '.agents' / 'skills'
+            mine = skills / 'brand-master' / 'SKILL.md'
+            mine.parent.mkdir(parents=True)
+            mine.write_text('mine', encoding='utf-8')
+            self.assertEqual(run_native(target, '--force').returncode, 0)
+            self.assertEqual(run_native(target, '--force').returncode, 0)
+            backups = list(mine.parent.glob('SKILL.md.bak.*'))
+            self.assertEqual(len(backups), 1)
+            self.assertEqual(backups[0].read_text(encoding='utf-8'), 'mine')
+            data = json.loads((skills / OWNERSHIP).read_text(encoding='utf-8'))
+            self.assertEqual(len([b for b in data['backups'] if b.startswith('brand-master/SKILL.md.bak.')]), 1)
+            result = run_uninstall(target, '--restore-backups')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(mine.read_text(encoding='utf-8'), 'mine')
 
     def test_second_install_skips_owned_files_without_conflict(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -253,7 +272,7 @@ def run_user(home, *args):
 
 class UserScopeTests(unittest.TestCase):
     def test_user_scope_installs_under_fake_home(self):
-        for client, relative in (('claude', '.claude/skills'), ('opencode', '.agents/skills'), ('hermes', '.hermes/skills')):
+        for client, relative in (('claude', '.claude/skills'), ('codex', '.agents/skills'), ('opencode', '.agents/skills'), ('hermes', '.hermes/skills')):
             with self.subTest(client=client), tempfile.TemporaryDirectory(prefix='fake home ') as temp:
                 home = Path(temp)
                 result = run_user(home, '--client', client)
@@ -273,12 +292,12 @@ class UserScopeTests(unittest.TestCase):
             self.assertEqual(list(Path(temp).iterdir()), [])
 
     def test_unconfirmed_user_root_is_an_error(self):
-        with tempfile.TemporaryDirectory() as temp:
-            result = run_user(Path(temp), '--client', 'codex')
-            self.assertNotEqual(result.returncode, 0)
-            self.assertIn('User root for codex is not established', result.stderr)
-            self.assertIn('client-skill-roots.md', result.stderr)
-            self.assertEqual(list(Path(temp).iterdir()), [])
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import install
+        with self.assertRaises(ValueError) as caught:
+            install.resolve_user_root('nonexistent', {}, Path(tempfile.gettempdir()))
+        self.assertIn('User root for nonexistent is not established', str(caught.exception))
+        self.assertIn('client-skill-roots.md', str(caught.exception))
 
     def test_t3_has_no_user_scope(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -360,7 +379,8 @@ class WrapperAndRootTests(unittest.TestCase):
                 self.skipTest('bash cannot find Python 3')
             args = ['--client', 'codex', '--scope', 'project', '--project-root', Path(temp).as_posix(), '--no-skills']
             result = subprocess.run([bash, wrapper, *args], capture_output=True, text=True)
-            if result.returncode != 0 and 'Python' in result.stdout + result.stderr and not tree_hashes(Path(temp)):
+            output = result.stdout + result.stderr
+            if result.returncode != 0 and 'Python was not found; run without arguments to install from the Microsoft Store' in output:
                 self.skipTest(f'bash wrapper could not run Python here: {result.stderr.strip()[:200]}')
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertEqual(tree_hashes(Path(temp)), self.direct_tree())

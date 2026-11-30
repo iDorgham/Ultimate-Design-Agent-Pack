@@ -5,7 +5,7 @@ summary: Planned native integration for Hermes, Claude Code, Codex, OpenCode and
 
 # Client Compatibility and Integration Plan
 
-**Status:** Project-scoped native package generation is implemented for Claude Code, Codex, Hermes, and OpenCode; T3 Code uses a selected provider's adapter. User scope is implemented for Claude Code (`~/.claude/skills`), OpenCode (`~/.agents/skills`) and Hermes (`~/.hermes/skills`) from documented roots; Codex user scope is refused until Codex documents a root ([roots](../reference/client-skill-roots.md)). The installer records pack-owned files, detects same-name conflicts, and supports uninstall with backup restore. Automated tests cover installer behavior and packaging. Live client discovery and invocation remain unverified; see the [compatibility matrix](../reference/client-compatibility-matrix.md). Existing portable files remain the manual fallback.
+**Status:** Project-scoped native package generation is implemented for Claude Code, Codex, Hermes, and OpenCode; T3 Code uses a selected provider's adapter. User scope is implemented for Claude Code (`~/.claude/skills`), Codex and OpenCode (`~/.agents/skills`) and Hermes (`~/.hermes/skills`) from documented roots, including the Codex `$HOME/.agents/skills` user location confirmed on 30 November 2026 ([roots](../reference/client-skill-roots.md)). The installer records pack-owned files, detects same-name conflicts, and supports uninstall with backup restore. Automated tests cover installer behavior and packaging. Live client discovery and invocation remain unverified; see the [compatibility matrix](../reference/client-compatibility-matrix.md). Existing portable files remain the manual fallback.
 
 ## Capability map
 
