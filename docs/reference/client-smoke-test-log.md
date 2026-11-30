@@ -58,9 +58,22 @@ Result: pass (project scope, discovery, headless invocation, reference access); 
 
 Codex CLI 0.172.0 started, but `codex exec` stopped with "You've hit your usage limit" before any skill discovery, so nothing was verified. Result: **not tested**.
 
-### 2026-11-30 Hermes Agent, project scope: partial, trust not tested
+### 2026-11-30 Hermes Agent, project scope: discovery pass, invocation not recorded
 
-Hermes Agent v0.23.5 on Windows 11. After `--client hermes --scope project` into a disposable folder (git-initialised), `hermes skills list` did not list design-studio or brand-master. That matches the documented requirement that project skills load only after `hermes skills trust`. The trusted path was **not tested** because trusting changes Hermes configuration, and this run did not do that without the owner's approval. Result: **not tested** for discovery and invocation.
+```text
+Date: 2026-11-30
+Operating system: Windows 11 Pro 10.0.26300
+Client and version: Hermes Agent v0.23.5
+Scope and workspace path: project; disposable git repository in the system temp directory
+Command: python scripts/install.py --client hermes --scope project --project-root <temp>; hermes skills trust <temp>; hermes skills list (run inside <temp>)
+Expected: project skills load only after trust
+Actual:
+  - Before trust: `hermes skills list` did not show design-studio or brand-master. PASS (matches documented trust requirement)
+  - After trust: Hermes reported "26 project skill(s) will load"; `hermes skills list` showed brand-master, design-studio, logo-pro, logo-pro-concepts and logo-pro-stress-test as enabled project skills. PASS
+  - Interactive session: the repository owner started `hermes` in the folder and reported seeing the pack's commands. This is a user report without captured output; which names, slash invocation, argument handling and reference access were not recorded.
+Not covered: explicit invocation, arguments, reference access, user scope, project versus profile precedence with a same-named skill.
+Result: pass for trusted project discovery; invocation not tested
+```
 
 ### 2026-11-30 OpenCode: not tested
 

@@ -9,7 +9,7 @@ A cell changes from **not tested** only when [the smoke-test log](client-smoke-t
 
 | Target | Project scope | User scope | Discovery | Explicit invocation | Reference access | Collision behavior |
 |---|---|---|---|---|---|---|
-| Hermes Agent | not tested | not tested | not tested | not tested | not tested | not tested |
+| Hermes Agent | pass after `hermes skills trust`: v0.23.5, Windows 11 ([log](client-smoke-test-log.md)) | not tested | pass (trusted project) | not tested | not tested | not tested |
 | Claude Code | pass: v2.1.332, Windows 11, headless ([log](client-smoke-test-log.md)) | not tested | pass (headless) | pass (headless Skill tool); slash and arguments not tested | pass (installed copy only) | installer pass; client precedence not determined |
 | OpenAI Codex | not tested | not tested | not tested | not tested | not tested | not tested |
 | OpenCode | not tested | not tested | not tested | not tested | not tested | not tested |
