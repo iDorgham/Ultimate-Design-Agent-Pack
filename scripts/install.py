@@ -300,19 +300,21 @@ def latest_backup(relative, backups, root):
     return max(candidates)[1] if candidates else None
 
 
-def uninstall(root, dry_run, restore_backups=False):
+def uninstall(root, dry_run, restore_backups=False, record=None):
     """Remove unmodified pack-owned files under a skills root; returns a Report.
 
     written = removed (or restored) paths, skipped = kept paths, failed = errors.
     """
     root = Path(root)
     report = Report()
-    record = load_ownership_strict(root)
+    if record is None:
+        record = load_ownership_strict(root)
     if record is None:
         print(f'Nothing to uninstall in {root}')
         return report
     remaining = dict(record['files'])
     removed = []
+    restored = set()
     for relative, digest in sorted(record['files'].items()):
         path = safe_path(root, relative)
         if not path.is_file():
@@ -339,6 +341,28 @@ def uninstall(root, dry_run, restore_backups=False):
             if not dry_run:
                 try:
                     shutil.copy2(root / backup, path)
+                    restored.add(relative)
+                except OSError as exc:
+                    print(f'FAILED {path}: {exc}')
+                    report.failed.append((path, str(exc)))
+    if restore_backups:
+        # Originals removed by an earlier plain uninstall: restore when nothing sits at the original path.
+        originals = []
+        for backup in record['backups']:
+            match = re.fullmatch(r'(.+)\.bak\.\d+', backup)
+            if match and match.group(1) not in originals:
+                originals.append(match.group(1))
+        for relative in originals:
+            path = safe_path(root, relative)
+            backup = latest_backup(relative, record['backups'], root)
+            if relative in restored or relative in remaining or path.exists() or backup is None:
+                continue
+            print(f'{"PLAN RESTORE" if dry_run else "RESTORE"} {path} from {root / backup}')
+            if not dry_run:
+                try:
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(root / backup, path)
+                    restored.add(relative)
                 except OSError as exc:
                     print(f'FAILED {path}: {exc}')
                     report.failed.append((path, str(exc)))
@@ -354,8 +378,11 @@ def uninstall(root, dry_run, restore_backups=False):
             parent = parent.parent
     ownership_path = root / OWNERSHIP_FILE
     try:
-        if remaining:
+        live = [b for b in record['backups'] if (root / b).is_file() and not any(
+            re.fullmatch(r'(.+)\.bak\.\d+', b) and re.fullmatch(r'(.+)\.bak\.\d+', b).group(1) == r for r in restored)]
+        if remaining or live:
             record['files'] = remaining
+            record['backups'] = live
             ownership_path.write_text(json.dumps(record, indent=2, sort_keys=True) + '\n', encoding='utf-8')
         else:
             ownership_path.unlink()
@@ -407,9 +434,10 @@ def main(argv=None):
             if root not in roots:
                 roots.append(root)
         print(f'Hermes Design Pack uninstaller\nTarget: {target}\nMode: {"DRY RUN" if args.dry_run else "UNINSTALL"}')
+        records = {root: load_ownership_strict(root) for root in roots}
         failed = False
         for root in roots:
-            failed |= bool(uninstall(root, args.dry_run, args.restore_backups).failed)
+            failed |= bool(uninstall(root, args.dry_run, args.restore_backups, records[root]).failed)
         if args.dry_run:
             print('Dry run complete; no files or directories were changed.')
         return 1 if failed else 0

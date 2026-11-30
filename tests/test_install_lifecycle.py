@@ -183,6 +183,44 @@ class UninstallTests(unittest.TestCase):
             self.assertIn(OWNERSHIP, result.stderr)
             self.assertEqual({p for p in skills.rglob('*') if p.is_file()}, before)
 
+    def test_plain_uninstall_keeps_record_while_backups_remain(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            skills = target / '.agents' / 'skills'
+            mine = skills / 'brand-master' / 'SKILL.md'
+            mine.parent.mkdir(parents=True)
+            mine.write_text('original', encoding='utf-8')
+            self.assertEqual(run_native(target, '--force').returncode, 0)
+            plain = run_uninstall(target)
+            self.assertEqual(plain.returncode, 0, plain.stderr)
+            self.assertFalse(mine.exists())
+            self.assertEqual(len(list(mine.parent.glob('SKILL.md.bak.*'))), 1)
+            data = json.loads((skills / OWNERSHIP).read_text(encoding='utf-8'))
+            self.assertEqual(data['files'], {})
+            self.assertEqual(len(data['backups']), 1)
+            result = run_uninstall(target, '--restore-backups')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(mine.read_text(encoding='utf-8'), 'original')
+            self.assertFalse((skills / OWNERSHIP).exists())
+            self.assertEqual(len(list(mine.parent.glob('SKILL.md.bak.*'))), 1)
+            again = run_uninstall(target, '--restore-backups')
+            self.assertIn('Nothing to uninstall', again.stdout)
+
+    def test_corrupt_second_root_aborts_before_any_delete(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            self.assertEqual(run_native(target).returncode, 0)
+            claude = subprocess.run([sys.executable, str(INSTALLER), '--client', 'claude', '--scope', 'project', '--project-root', str(target), '--no-skills'], capture_output=True, text=True)
+            self.assertEqual(claude.returncode, 0, claude.stderr)
+            (target / '.claude' / 'skills' / OWNERSHIP).write_text('{bad', encoding='utf-8')
+            before = {p for p in (target / '.agents' / 'skills').rglob('*') if p.is_file()}
+            result = run_uninstall(target, clients=('codex', 'claude'))
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('ERROR:', result.stderr)
+            self.assertNotIn('Traceback', result.stderr)
+            self.assertIn(OWNERSHIP, result.stderr)
+            self.assertEqual({p for p in (target / '.agents' / 'skills').rglob('*') if p.is_file()}, before)
+
     def test_no_ownership_file_is_nothing_to_uninstall(self):
         with tempfile.TemporaryDirectory() as temp:
             result = run_uninstall(Path(temp))
