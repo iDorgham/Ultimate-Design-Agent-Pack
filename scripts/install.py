@@ -265,6 +265,106 @@ def apply_operations(ops, force, dry_run):
     return report
 
 
+def load_ownership_strict(root):
+    """Return the ownership record for root, None if absent; raise ValueError if unreadable or malformed."""
+    path = Path(root) / OWNERSHIP_FILE
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, ValueError) as exc:
+        raise ValueError(f'Cannot read {path}: {exc}; nothing was removed') from exc
+    files = data.get('files') if isinstance(data, dict) else None
+    backups = data.get('backups', []) if isinstance(data, dict) else None
+    if not isinstance(files, dict) or not isinstance(backups, list):
+        raise ValueError(f'Malformed ownership file {path}; nothing was removed')
+    for relative in [*files, *backups]:
+        if not isinstance(relative, str) or not relative:
+            raise ValueError(f'Malformed ownership entry in {path}; nothing was removed')
+        try:
+            safe_path(root, relative)
+        except ValueError as exc:
+            raise ValueError(f'Unsafe ownership entry in {path}: {exc}; nothing was removed') from exc
+    if not all(isinstance(digest, str) for digest in files.values()):
+        raise ValueError(f'Malformed ownership hashes in {path}; nothing was removed')
+    return {'pack_version': str(data.get('pack_version') or ''), 'files': dict(files), 'backups': list(backups)}
+
+
+def latest_backup(relative, backups, root):
+    """Most recent recorded, existing backup of the original path `relative`, or None."""
+    candidates = []
+    for backup in backups:
+        match = re.fullmatch(r'(.+)\.bak\.(\d+)', backup)
+        if match and match.group(1) == relative and (root / backup).is_file():
+            candidates.append((int(match.group(2)), backup))
+    return max(candidates)[1] if candidates else None
+
+
+def uninstall(root, dry_run, restore_backups=False):
+    """Remove unmodified pack-owned files under a skills root; returns a Report.
+
+    written = removed (or restored) paths, skipped = kept paths, failed = errors.
+    """
+    root = Path(root)
+    report = Report()
+    record = load_ownership_strict(root)
+    if record is None:
+        print(f'Nothing to uninstall in {root}')
+        return report
+    remaining = dict(record['files'])
+    removed = []
+    for relative, digest in sorted(record['files'].items()):
+        path = safe_path(root, relative)
+        if not path.is_file():
+            del remaining[relative]
+            continue
+        if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            print(f'KEEP (modified) {path}')
+            report.skipped.append((path, 'modified'))
+            continue
+        print(f'{"PLAN REMOVE" if dry_run else "REMOVE"} {path}')
+        backup = latest_backup(relative, record['backups'], root) if restore_backups else None
+        if not dry_run:
+            try:
+                path.unlink()
+            except OSError as exc:
+                print(f'FAILED {path}: {exc}')
+                report.failed.append((path, str(exc)))
+                continue
+        del remaining[relative]
+        removed.append(path)
+        report.written.append((path, 'planned' if dry_run else 'removed'))
+        if backup is not None:
+            print(f'{"PLAN RESTORE" if dry_run else "RESTORE"} {path} from {root / backup}')
+            if not dry_run:
+                try:
+                    shutil.copy2(root / backup, path)
+                except OSError as exc:
+                    print(f'FAILED {path}: {exc}')
+                    report.failed.append((path, str(exc)))
+    if dry_run:
+        return report
+    for path in removed:
+        parent = path.parent
+        while parent != root and root in parent.parents:
+            try:
+                parent.rmdir()
+            except OSError:
+                break
+            parent = parent.parent
+    ownership_path = root / OWNERSHIP_FILE
+    try:
+        if remaining:
+            record['files'] = remaining
+            ownership_path.write_text(json.dumps(record, indent=2, sort_keys=True) + '\n', encoding='utf-8')
+        else:
+            ownership_path.unlink()
+    except OSError as exc:
+        print(f'FAILED {ownership_path}: {exc}')
+        report.failed.append((ownership_path, str(exc)))
+    return report
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dir', help='Existing portable destination directory')
@@ -274,9 +374,15 @@ def main(argv=None):
     parser.add_argument('--project-root', help='Existing project root for native installation')
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--force', action='store_true')
+    parser.add_argument('--uninstall', action='store_true', help='Remove unmodified pack-owned native skills selected by --client')
+    parser.add_argument('--restore-backups', action='store_true', help='With --uninstall, restore the latest recorded backup over each removed original')
     parser.add_argument('--no-skills', action='store_true', help='Suppress external skill listing')
     args = parser.parse_args(argv)
     clients = list(dict.fromkeys(args.client or []))
+    if args.restore_backups and not args.uninstall:
+        parser.error('--restore-backups requires --uninstall')
+    if args.uninstall and (args.dir or not clients):
+        parser.error('--uninstall requires --client with --scope project and --project-root, and cannot use --dir')
     if clients:
         if 't3' in clients and len(clients) > 1:
             parser.error('--client t3 cannot be combined with other clients')
@@ -293,6 +399,20 @@ def main(argv=None):
         target = Path(args.dir or '.').resolve()
     if not target.is_dir():
         raise ValueError(f'Target directory does not exist: {target}')
+    if args.uninstall:
+        roots = []
+        for client in clients:
+            adapter = args.provider if client == 't3' else client
+            root = safe_path(target, '.claude/skills' if adapter == 'claude' else '.agents/skills')
+            if root not in roots:
+                roots.append(root)
+        print(f'Hermes Design Pack uninstaller\nTarget: {target}\nMode: {"DRY RUN" if args.dry_run else "UNINSTALL"}')
+        failed = False
+        for root in roots:
+            failed |= bool(uninstall(root, args.dry_run, args.restore_backups).failed)
+        if args.dry_run:
+            print('Dry run complete; no files or directories were changed.')
+        return 1 if failed else 0
     manifest = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
     operations = []
     for client in clients or [None]:

@@ -98,5 +98,111 @@ class OwnershipTests(unittest.TestCase):
             self.assertIn('SKIP', second.stdout)
 
 
+def run_uninstall(target, *args, clients=('codex',)):
+    command = [sys.executable, str(INSTALLER)]
+    for client in clients:
+        command += ['--client', client]
+    command += ['--scope', 'project', '--project-root', str(target), '--no-skills', '--uninstall', *args]
+    return subprocess.run(command, capture_output=True, text=True)
+
+
+def pack_files(skills):
+    return [p for p in skills.rglob('*') if p.is_file() and 'mine' not in p.relative_to(skills).parts]
+
+
+class UninstallTests(unittest.TestCase):
+    def test_uninstall_removes_unchanged_pack_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            skills = target / '.agents' / 'skills'
+            mine = skills / 'mine' / 'SKILL.md'
+            mine.parent.mkdir(parents=True)
+            mine.write_text('user skill', encoding='utf-8')
+            self.assertEqual(run_native(target).returncode, 0)
+            result = run_uninstall(target)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(pack_files(skills), [])
+            self.assertEqual(mine.read_text(encoding='utf-8'), 'user skill')
+            self.assertFalse((skills / OWNERSHIP).exists())
+            self.assertEqual([p.name for p in skills.iterdir()], ['mine'])
+
+    def test_uninstall_keeps_user_edited_file(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            skills = target / '.agents' / 'skills'
+            self.assertEqual(run_native(target).returncode, 0)
+            edited = skills / 'brand-master' / 'SKILL.md'
+            edited.write_text('my edit', encoding='utf-8')
+            result = run_uninstall(target)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn(f'KEEP (modified) {edited}', result.stdout)
+            self.assertEqual(edited.read_text(encoding='utf-8'), 'my edit')
+            remaining = {p.relative_to(skills).as_posix() for p in skills.rglob('*') if p.is_file()}
+            self.assertEqual(remaining, {'brand-master/SKILL.md', OWNERSHIP})
+            data = json.loads((skills / OWNERSHIP).read_text(encoding='utf-8'))
+            self.assertEqual(set(data['files']), {'brand-master/SKILL.md'})
+
+    def test_uninstall_dry_run_changes_nothing(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            skills = target / '.agents' / 'skills'
+            self.assertEqual(run_native(target).returncode, 0)
+            (skills / 'brand-master' / 'SKILL.md').write_text('my edit', encoding='utf-8')
+            before = {p: p.read_bytes() for p in skills.rglob('*') if p.is_file()}
+            dirs = {p for p in skills.rglob('*') if p.is_dir()}
+            result = run_uninstall(target, '--dry-run')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn('REMOVE', result.stdout)
+            self.assertIn('KEEP (modified)', result.stdout)
+            self.assertEqual({p: p.read_bytes() for p in skills.rglob('*') if p.is_file()}, before)
+            self.assertEqual({p for p in skills.rglob('*') if p.is_dir()}, dirs)
+
+    def test_restore_backups_recovers_original(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            skills = target / '.agents' / 'skills'
+            mine = skills / 'brand-master' / 'SKILL.md'
+            mine.parent.mkdir(parents=True)
+            mine.write_text('original', encoding='utf-8')
+            self.assertEqual(run_native(target, '--force').returncode, 0)
+            self.assertNotEqual(mine.read_text(encoding='utf-8'), 'original')
+            result = run_uninstall(target, '--restore-backups')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn('RESTORE', result.stdout)
+            self.assertEqual(mine.read_text(encoding='utf-8'), 'original')
+
+    def test_corrupt_ownership_file_fails_and_deletes_nothing(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            skills = target / '.agents' / 'skills'
+            self.assertEqual(run_native(target).returncode, 0)
+            (skills / OWNERSHIP).write_text('{not json', encoding='utf-8')
+            before = {p for p in skills.rglob('*') if p.is_file()}
+            result = run_uninstall(target)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn(OWNERSHIP, result.stderr)
+            self.assertEqual({p for p in skills.rglob('*') if p.is_file()}, before)
+
+    def test_no_ownership_file_is_nothing_to_uninstall(self):
+        with tempfile.TemporaryDirectory() as temp:
+            result = run_uninstall(Path(temp))
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn('Nothing to uninstall', result.stdout)
+
+    def test_uninstall_argument_validation(self):
+        with tempfile.TemporaryDirectory() as temp:
+            for args in (['--uninstall', '--dir', temp], ['--uninstall'], ['--client', 'codex', '--scope', 'project', '--project-root', temp, '--restore-backups']):
+                result = subprocess.run([sys.executable, str(INSTALLER), *args], capture_output=True, text=True)
+                self.assertNotEqual(result.returncode, 0, args)
+
+    def test_shared_root_clients_are_uninstalled_once(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            self.assertEqual(run_native(target).returncode, 0)
+            result = run_uninstall(target, clients=('codex', 'hermes'))
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(pack_files(target / '.agents' / 'skills'), [])
+
+
 if __name__ == '__main__':
     unittest.main()
