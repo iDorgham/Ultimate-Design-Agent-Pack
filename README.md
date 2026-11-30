@@ -26,6 +26,10 @@ python scripts/install.py --dir "/path/to/your/project"
 
 The first line previews the destination files. Run the second after checking that path. Open the destination in your agent and load `.commands/design-studio.md` to begin. The installer skips existing files by default. Use `--force` for an intentional update with backups.
 
+### Arabic content skill
+
+The installer can also set up the pinned [Awesome Arabic Skill](https://github.com/mediabubble-adv/arabic-skill) (v1.2.9, MIT) through its own installer. It asks before running that third-party command. Portable installs cover Claude and Codex; `--client claude|codex|hermes|opencode` covers that client only. T3 Code needs the upstream installer by hand. Options: `--dry-run` shows the planned command, `--yes` runs without prompting, and `--no-arabic` skips the offer. A failure prints a warning and does not stop the design pack install.
+
 ### Native project skills
 
 Choose this if you want your client to discover the pack as named skills. From the same checkout, preview the adapter for your client, then repeat the command without `--dry-run` to install.
