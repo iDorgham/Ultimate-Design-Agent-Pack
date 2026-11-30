@@ -11,7 +11,7 @@ A cell changes from **not tested** only when [the smoke-test log](client-smoke-t
 |---|---|---|---|---|---|---|
 | Hermes Agent | pass after `hermes skills trust`: v0.23.5, Windows 11 ([log](client-smoke-test-log.md)) | not tested | pass (trusted project) | not tested | not tested | not tested |
 | Claude Code | pass: v2.1.332, Windows 11, headless ([log](client-smoke-test-log.md)) | not tested | pass (headless) | pass (headless Skill tool); slash and arguments not tested | pass (installed copy only) | installer pass; client precedence not determined |
-| OpenAI Codex | not tested | not tested | not tested | not tested | not tested | not tested |
+| OpenAI Codex | inconclusive: 0.172.0, Windows 11, client policy blocked file read ([log](client-smoke-test-log.md)) | not tested | not tested | not tested | not tested | not tested |
 | OpenCode | pass: v1.19.6, Windows 11, headless ([log](client-smoke-test-log.md)) | not tested | pass (headless) | pass (headless skill tool); commands and arguments not tested | pass | not tested |
 | T3 Code with Claude | not tested | not supported | not tested | not tested | not tested | not tested |
 | T3 Code with Codex | not tested | not supported | not tested | not tested | not tested | not tested |
