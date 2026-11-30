@@ -5,10 +5,23 @@ import json
 import re
 import shutil
 import sys
+from collections import namedtuple
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+Operation = namedtuple('Operation', 'src dest content client')
+
+
+class Report:
+    """Outcome of apply_operations; written/skipped/failed entries are (path, reason)."""
+
+    def __init__(self):
+        self.written = []
+        self.skipped = []
+        self.failed = []
+        self.backups = []
 
 
 def safe_path(base, relative):
@@ -35,7 +48,7 @@ def frontmatter_value(frontmatter, key):
     return match.group(1).strip().strip('"\'') if match else ''
 
 
-def native_skill_operations(destination, manifest):
+def native_skill_operations(destination, manifest, client=None):
     """Package canonical skills and command prompts as native skills."""
     operations = []
     skill_files = manifest['directories']['skills']['files']
@@ -43,7 +56,7 @@ def native_skill_operations(destination, manifest):
         src = safe_path(ROOT / 'skills', relative)
         name = Path(relative).parent.name
         body = src.read_text(encoding='utf-8')
-        operations.extend(package_skill(src, name, body, destination))
+        operations.extend(package_skill(src, name, body, destination, client))
 
     # Commands and skills are both native, discoverable procedures for these clients.
     # design-studio already exists as a richer skill and the two command/skill names collide.
@@ -64,11 +77,11 @@ def native_skill_operations(destination, manifest):
             + body.strip()
         )
         body = f'---\nname: {name}\ndescription: {description}\n---\n\n{body.strip()}\n'
-        operations.extend(package_skill(src, name, body, destination))
+        operations.extend(package_skill(src, name, body, destination, client))
     return operations
 
 
-def package_skill(src, name, body, destination):
+def package_skill(src, name, body, destination, client=None):
     """Create a skill and bundle local Markdown references it explicitly names."""
     operations = []
     reference_map = {}
@@ -96,11 +109,86 @@ def package_skill(src, name, body, destination):
         for linked, installed in reference_map.items():
             content = content.replace(f'`{linked}`', f'`{installed}`')
         ref_dest = safe_path(destination, f'{name}/{reference_map[original]}')
-        operations.append((reference, ref_dest, content.encode('utf-8')))
+        operations.append(Operation(reference, ref_dest, content.encode('utf-8'), client))
     content = body.encode('utf-8')
     skill_dest = safe_path(destination, f'{name}/SKILL.md')
-    operations.append((src, skill_dest, content))
+    operations.append(Operation(src, skill_dest, content, client))
     return operations
+
+
+def build_operations(client, provider, target, manifest):
+    """Enumerate every file operation for a client (None = portable --dir mode)."""
+    operations = []
+    if client:
+        adapter = provider if client == 't3' else client
+        destination = safe_path(target, '.claude/skills' if adapter == 'claude' else '.agents/skills')
+        operations = native_skill_operations(destination, manifest, client)
+    else:
+        for group, info in manifest['directories'].items():
+            source_dir = safe_path(ROOT, group)
+            destination = safe_path(target, info['target'])
+            for name in info['files']:
+                src = safe_path(source_dir, name)
+                dest = safe_path(destination, name)
+                if not src.is_file():
+                    raise ValueError(f'Manifest file missing: {src}')
+                operations.append(Operation(src, dest, None, None))
+    return operations
+
+
+def operation_bytes(op):
+    return op.content if op.content is not None else op.src.read_bytes()
+
+
+def validate_operations(ops, target_roots):
+    """Refuse destinations that leave their roots and conflicting duplicate destinations."""
+    roots = [Path(root).resolve() for root in target_roots]
+    seen = {}
+    for op in ops:
+        resolved = Path(op.dest).resolve()
+        if not any(resolved.is_relative_to(root) for root in roots):
+            raise ValueError(f'Destination escapes install root: {op.dest}')
+        data = operation_bytes(op)
+        if resolved in seen and seen[resolved] != data:
+            raise ValueError(f'Manifest contains conflicting content for destination: {op.dest}')
+        seen[resolved] = data
+
+
+def apply_operations(ops, force, dry_run):
+    """Perform operations, continuing after per-file OSErrors; returns a Report."""
+    report = Report()
+    done = set()
+    for op in ops:
+        dest = op.dest
+        if dest in done:
+            continue
+        done.add(dest)
+        if dest.exists() and not force:
+            print(f'SKIP   {dest} (exists; use --force)')
+            report.skipped.append((dest, 'exists; use --force'))
+            continue
+        print(f'{"PLAN" if dry_run else "COPY":6} {dest}')
+        if dry_run and dest.exists() and force:
+            print(f'PLAN   backup existing {dest}')
+        if not dry_run:
+            try:
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                if dest.exists():
+                    stamp = datetime.now().strftime('%Y%m%d%H%M%S%f')
+                    backup = dest.with_name(f'{dest.name}.bak.{stamp}')
+                    shutil.copy2(dest, backup)
+                    report.backups.append(backup)
+                    print(f'BACKUP {backup}')
+                if op.content is None:
+                    shutil.copy2(op.src, dest)
+                else:
+                    dest.write_bytes(op.content)
+            except OSError as exc:
+                print(f'FAILED {dest}: {exc}')
+                report.failed.append((dest, str(exc)))
+                continue
+        report.written.append((dest, 'planned' if dry_run else 'written'))
+    return report
 
 
 def main(argv=None):
@@ -129,59 +217,30 @@ def main(argv=None):
     if not target.is_dir():
         raise ValueError(f'Target directory does not exist: {target}')
     manifest = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
-    operations = []
-    if args.client:
-        adapter = args.provider if args.client == 't3' else args.client
-        destination = safe_path(target, '.claude/skills' if adapter == 'claude' else '.agents/skills')
-        operations = native_skill_operations(destination, manifest)
-    else:
-        for group, info in manifest['directories'].items():
-            source_dir = safe_path(ROOT, group)
-            destination = safe_path(target, info['target'])
-            for name in info['files']:
-                src = safe_path(source_dir, name)
-                dest = safe_path(destination, name)
-                if not src.is_file():
-                    raise ValueError(f'Manifest file missing: {src}')
-                operations.append((src, dest, None))
-    if len({dest for _, dest, _ in operations}) != len(operations):
-        raise ValueError('Manifest contains duplicate destination paths')
-    copied = skipped = 0
+    operations = build_operations(args.client, args.provider, target, manifest)
+    validate_operations(operations, [target])
     print(f'Hermes Design Pack installer\nTarget: {target}\nMode: {"DRY RUN" if args.dry_run else "INSTALL"}')
     if args.client == 't3':
         print(f'T3 Code host; provider format: {args.provider}. Target must be the provider session workspace.')
-    for src, dest, content in operations:
-        if dest.exists() and not args.force:
-            print(f'SKIP   {dest} (exists; use --force)')
-            skipped += 1
-            continue
-        print(f'{"PLAN" if args.dry_run else "COPY":6} {dest}')
-        if args.dry_run and dest.exists() and args.force:
-            print(f'PLAN   backup existing {dest}')
-        if not args.dry_run:
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            if dest.exists():
-                stamp = datetime.now().strftime('%Y%m%d%H%M%S%f')
-                backup = dest.with_name(f'{dest.name}.bak.{stamp}')
-                shutil.copy2(dest, backup)
-                print(f'BACKUP {backup}')
-            if content is None:
-                shutil.copy2(src, dest)
-            else:
-                dest.write_bytes(content)
-        copied += 1
+    report = apply_operations(operations, args.force, args.dry_run)
     if not args.no_skills:
         print('\nExternal skill references (verify sources before installation):')
         for skill in manifest.get('external_skills', []):
             print(f"  {skill['id']}: {skill['status']}")
-    print(f'\nFiles planned/copied: {copied}; skipped: {skipped}')
+    print(f'\nFiles planned/copied: {len(report.written)}; skipped: {len(report.skipped)}')
+    if report.failed:
+        print(f'\nFAILED ({len(report.failed)}):')
+        for path, reason in report.failed:
+            print(f'  {path}: {reason}')
+        print('Some files could not be installed; see FAILED entries above.', file=sys.stderr)
     if args.dry_run:
         print('Dry run complete; no files or directories were created.')
+    return 1 if report.failed else 0
 
 
 if __name__ == '__main__':
     try:
-        main()
+        sys.exit(main())
     except (OSError, ValueError, KeyError, TypeError) as exc:
         print(f'ERROR: {exc}', file=sys.stderr)
         sys.exit(1)
