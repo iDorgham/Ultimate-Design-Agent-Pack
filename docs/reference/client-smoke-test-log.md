@@ -111,6 +111,14 @@ Actual: installer wrote 122 files. `openclaw skills list` showed 59 skills from 
 Result: not tested. Needs approval to set the workspace for a trial, then rerun.
 ```
 
+### 2026-11-30 OpenClaw, approved workspace trial: aborted, state unverified
+
+The owner approved temporarily setting `agents.defaults.workspace` to a disposable folder. The attempt did not complete:
+- `openclaw config get` could not read the config: "SQLite read-only worker exited with code 3221225773".
+- The config path OpenClaw reported is under another account's profile (`C:\Users\G5-B8\.openclaw\openclaw.json`), which this session cannot read, and not this account's home. No attempt was made to read or change it.
+- `openclaw config set` then crashed with "Out of memory: HashMap::Initialize". Whether it wrote anything could not be checked.
+Result: **not tested**. The workspace setting needs checking by the owner before any trial is rerun.
+
 ### 2026-11-30 Codex, third attempt: still blocked by client policy
 
 Codex 0.172.0 again could not read `.agents/skills/design-studio/references/knowledge-base-art-direction.md`: "Filesystem read was blocked by policy". Result unchanged: **inconclusive**. Not retried further, and no workaround was attempted.
